@@ -1,4 +1,5 @@
 [build]
+  command = "node nevmet/publish-irrigation.mjs"
   publish = "nevmet/dist"
 
 [functions]
@@ -7,6 +8,11 @@
 [[redirects]]
   from = "/api/news/:source"
   to = "/.netlify/functions/news/:source"
+  status = 200
+
+[[redirects]]
+  from = "/history-data/aliante/:period"
+  to = "/history-data/Aliante/:period.html"
   status = 200
 
 [[redirects]]

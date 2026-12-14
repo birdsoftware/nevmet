@@ -107,9 +107,22 @@ function table(section) {
     : `<tr><th scope="row">${label}</th><td>—</td>${section.stats.map(values => `<td>${display(values[i], i === 4 ? 3 : 2)}</td>`).join('')}</tr>`).join('')}</tfoot></table></div>`;
 }
 
-function irrigationSection({ daily, totals }) {
+export function irrigationSection({ daily, totals }) {
+  const start = Date.parse(daily[0][0]);
+  const end = start + daily.length * day;
+  const dates = daily.map(([date]) => ({ stamp: Date.parse(date) + day / 2 }));
+  const charts = ['Reference ETo', 'Crop water need'].map((title, metric) => {
+    const values = daily.map(row => row[metric + 1] == null ? null : row[metric + 1] / 100);
+    if (!values.some(number)) return '';
+    return `<h3>${title}</h3>` + chart({
+      title: title + ' daily totals', axis: title + ' (in/day)', style: 'bars',
+      barWidth: Math.min(36, 440 / daily.length),
+      series: [{ plot: true, op: 'sum', values }],
+    }, dates, start, end);
+  }).join('');
   return `<section id="irrigation"><h2>Evapotranspiration and crop water need</h2>
-    <p>Daily values come from the Aliante VisualWeather reports. Totals use the published weekly figure when the dates match exactly, or sum the rounded daily values available for this week.</p>
+    <p>Daily values come from Aliante’s VisualWeather reports. Totals use the published weekly figure when the dates match exactly, or sum the rounded daily values for this period. The table identifies missing days with a dash.</p>
+    ${charts}
     <div class="table-wrap"><table><thead><tr><th scope="col">Date</th><th scope="col">Reference ETo (in)</th><th scope="col">Crop water need (in)</th></tr></thead>
     <tbody>${daily.map(([date, eto, crop]) => `<tr><th scope="row">${esc(date)}</th><td>${display(eto == null ? null : eto / 100, 2)}</td><td>${display(crop == null ? null : crop / 100, 2)}</td></tr>`).join('')}</tbody>
     <tfoot><tr><th scope="row">Total</th>${totals.map(total => `<td>${display(total.inches, 2)} (${total.days}/${daily.length} days)</td>`).join('')}</tr></tfoot>
