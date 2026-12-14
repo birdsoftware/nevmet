@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Southern Nevada weather station reports, evapotranspiration, and water conservation research.">
+  <meta name="theme-color" content="#102b27">
+  <title>NevMet | Southern Nevada Weather & Water</title>
+  <link rel="icon" href="/assets/nevmet-nevada-icon.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="/home-view"><img src="/assets/nevmet-nevada-network.png" alt="NevMet home" width="540" height="144"></a>
+      <nav aria-label="Main navigation">
+        <a href="/home-view" aria-current="page">Overview</a><a href="/stations">Stations</a><a href="/history">Historical data</a><a href="/guide">Guide</a><a href="/about">About</a><a href="/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="shell hero-content">
+        <p class="eyebrow">Southern Nevada weather station network</p>
+        <h1>Weather and water<br> in Southern Nevada.</h1>
+        <p class="intro">Explore local weather and evapotranspiration reports from five monitoring stations across the Las Vegas Valley.</p>
+        <div class="actions"><a class="button primary" href="/stations">Explore stations</a><button class="button outline" type="button" data-locate>Find my nearest station</button></div>
+        <p class="location-status" data-location role="status"></p>
+      </div>
+    </section>
+    <section class="shell dashboard" aria-labelledby="monitor-title">
+      <div class="section-heading"><div><p class="eyebrow">Weather &amp; water</p><h2 id="monitor-title">Station monitor</h2></div><a class="quiet-link" href="/stations">All station reports</a></div>
+      <div class="monitor">
+        <div class="report-panel">
+          <div class="panel-head">
+            <div><p class="eyebrow">Station report</p><h3 id="station-name">Aliante</h3><p id="station-coords" class="muted"></p></div>
+            <div class="monitor-controls">
+              <label for="monitor-station" class="period">Station<select id="monitor-station"></select></label>
+              <label for="period" class="period">Report period<select id="period"><option value="Weekly">Weekly</option><option value="Monthly">Monthly</option></select></label>
+            </div>
+          </div>
+          <figure><figcaption><span id="graph-title">Station observations</span><span id="report-date" class="report-date"></span></figcaption><a id="graph-link" target="_blank" rel="noopener" hidden><img id="report-graph" width="640" height="480" decoding="async" alt=""></a><p id="graph-error">Loading station observations…</p></figure>
+          <div class="report-footer"><span>Latest available observations</span><a id="station-reports" class="quiet-link" href="/stations?station=Aliante">Browse station reports</a></div>
+        </div>
+        <aside class="station-panel" aria-labelledby="station-picker-heading">
+          <p class="eyebrow">Las Vegas Valley</p><h3 id="station-picker-heading">Monitoring stations</h3>
+          <div id="station-picker" class="station-picker"></div>
+          <a class="quiet-link" href="/stations#station-map">View full station map</a>
+        </aside>
+      </div>
+    </section>
+    <section class="shell guide-callout" aria-labelledby="guide-heading">
+      <div><h2 id="guide-heading">NevMet guide</h2><p>Learn how the station network measures weather and water use across the Las Vegas Valley.</p></div>
+      <a class="quiet-link" href="/guide">View the guide</a>
+    </section>
+    <section class="news-section"><div class="shell">
+      <div class="section-heading"><div><p class="eyebrow">From around the web</p><h2>Environment news</h2></div></div>
+      <div id="news" class="news-grid"></div>
+    </div></section>
+    <noscript><p class="shell">Enable JavaScript to select stations and load reports.</p></noscript>
+  </main>
+  <footer><div class="shell footer-inner">
+    <div><a class="brand" href="/home-view"><img src="/assets/nevmet-nevada-network.png" alt="NevMet home" width="540" height="144"></a><p>Nevada Evapotranspiration Monitoring and Education Tool</p></div>
+    <div><strong>Station supporters</strong><ul class="supporters">
+      <li><a href="https://www.redrockcountryclub.com/">Red Rock Country Club</a></li>
+      <li><a href="https://dragonridge.com/">DragonRidge</a></li>
+      <li><a href="https://extension.unr.edu/master-gardeners/program.aspx?ID=13">University of Nevada Cooperative Extension</a></li>
+      <li><a href="https://www.theclubatsunrise.com/">The Club at Sunrise</a></li>
+      <li><a href="https://www.aliantegolf.com/">Aliante Golf Course</a></li>
+    </ul></div>
+  </div></footer>
+</body>
+</html>
