@@ -46,6 +46,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("reports", nargs="?", type=Path, default=Path("C:/Campbellsci/VisualWeather/Reports"))
     parser.add_argument("--since", default="2025-12-13", help="First daily value to import (YYYY-MM-DD)")
+    parser.add_argument("--merge", action="store_true", help="Keep dates from previous imports")
     args = parser.parse_args()
     output = Path(__file__).with_name("aliante-irrigation.json")
     daily, ranks, weekly, conflicts = {}, {}, {}, set()
@@ -72,6 +73,10 @@ def main():
                     ranks[key, metric] = rank
     if not daily:
         parser.error("No daily values found in the requested period")
+    if args.merge and output.exists():
+        previous = json.loads(output.read_text(encoding="utf-8"))
+        daily = {**previous["daily"], **daily}
+        weekly = {**previous["weekly"], **weekly}
     temporary = output.with_suffix(".tmp")
     temporary.write_text(json.dumps({"daily": daily, "weekly": weekly}, sort_keys=True) + "\n", encoding="utf-8")
     temporary.replace(output)
