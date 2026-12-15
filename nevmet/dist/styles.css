@@ -113,3 +113,26 @@ footer{background:var(--dark);color:#e2eee6;padding-block:2.5rem}
 @media(max-width:700px){.et107-visuals,.et107-sensors{grid-template-columns:1fr}.et107-equipment{width:min(100%,24rem);justify-self:center}}
 @media(max-width:760px){.monitor,.report-layout{grid-template-columns:1fr}.footer-inner{flex-direction:column;gap:1.3rem}.hero{background-image:linear-gradient(90deg,#0e2925f7,#13312bbb),url("/assets/valley.jpg")}}
 @media(max-width:515px){.shell{width:calc(100% - 2rem)}.header-inner{padding-block:.65rem;gap:.35rem;flex-wrap:wrap}.header nav{gap:.12rem;width:100%}nav a{padding:.58rem .58rem}.news-grid,.people{grid-template-columns:1fr}.section-heading,.report-footer{align-items:start;flex-direction:column;gap:.55rem}.panel-head{align-items:start}.hero h1 br{display:none}.filters>label{width:100%}}
+.tech-toolbar{display:flex;align-items:start;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+.tech-toolbar p,.tech-sensors p{color:var(--muted)}
+.tech-shared{padding:.85rem 1rem;margin-bottom:1rem;background:#f7efd6;border:1px solid #dcc88e;border-radius:.65rem}
+.tech-stations small{color:var(--muted)}
+.tech-stations,.tech-grid{display:grid;gap:1rem}
+.tech-stations{grid-template-columns:repeat(auto-fit,minmax(155px,1fr))}
+.tech-stations button{display:grid;text-align:left;gap:.4rem;padding:1rem;border-radius:.75rem;background:white;border:1px solid var(--line);color:inherit}
+.tech-stations button[aria-pressed=true]{outline:2px solid #287252;background:#eef5ef}
+.tech-stations button:focus-visible{outline:3px solid #154967;outline-offset:3px}
+.tech-status{width:fit-content;padding:.15rem .5rem;border-radius:.4rem;background:#e2f0e5;color:#185432}
+.tech-status.alert{background:#f9e3dc;color:#852f19}
+.tech-status.watch{background:#f7efd6;color:#6b4910}
+.tech-heading,.tech-sensors{margin-top:1.5rem}
+.tech-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));margin-top:.65rem}
+.tech-grid .directory,.tech-sensors{min-width:0;align-self:start}
+.tech-grid canvas{display:block;width:100%;height:auto;margin-top:.6rem}
+.tech-legend{display:flex;flex-wrap:wrap;gap:.25rem .9rem;font-size:.9rem}
+.tech-legend span:first-child{color:#174d84}
+.tech-legend span:last-child{color:#773f79}
+.tech-grid p,.tech-sensors p{margin-top:.45rem}
+.tech-sensors details,.tech-grid details{margin-top:.8rem}
+.tech-login{display:grid;gap:.8rem;max-width:420px;margin:auto}
+.tech-login input{min-width:0;padding:.65rem;border:1px solid var(--line);border-radius:.5rem}

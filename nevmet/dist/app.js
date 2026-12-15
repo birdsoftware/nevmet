@@ -427,6 +427,11 @@ document.querySelectorAll('nav a').forEach(link => {
   else link.removeAttribute('aria-current');
 });
 switch (route) {
+  case '/technician':
+    page('Station health', 'Monitor collection, power, and sensor readings across the NevMet network.', '<div class="shell page-body" id="technician">Loading station diagnostics…</div>');
+    import('./technician.js').then(({ showTechnician }) => showTechnician(document.querySelector('#technician')))
+      .catch(() => { document.querySelector('#technician').textContent = 'Station diagnostics could not be loaded.'; });
+    break;
   case '/home-view': home(); break;
   case '/stations': directory(); break;
   case '/history': historyView(); break;

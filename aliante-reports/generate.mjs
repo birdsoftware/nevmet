@@ -30,7 +30,7 @@ const mean = values => values.reduce((sum, value) => sum + value, 0) / values.le
 const isNumber = Number.isFinite;
 const clamp = (value, min, max) => Math.max(min, Math.min(value, max));
 
-function csvFields(line) {
+export function csvFields(line) {
   return Array.from(line.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g), match =>
     match[1]?.replaceAll('""', '"') ?? match[2]);
 }

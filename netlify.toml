@@ -21,6 +21,11 @@
   status = 200
 
 [[redirects]]
+  from = "/technician"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
   from = "/stations"
   to = "/index.html"
   status = 200
