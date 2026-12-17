@@ -4,7 +4,7 @@ import { createServer } from 'node:http';
 import { extname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { feeds, news } from './news.mjs';
-import { technicianSnapshot } from './technician.mjs';
+import { stations, technicianSnapshot } from './technician.mjs';
 import { handleTechnician } from './technician-access.mjs';
 
 const root = fileURLToPath(new URL('./dist', import.meta.url));
@@ -14,7 +14,7 @@ const exportRoot = process.env.NEVMET_EXPORT_ROOT ?? 'C:/Campbellsci/VisualWeath
 const stationOffset = Number(process.env.NEVMET_STATION_UTC_OFFSET ?? -8);
 const batteryLimits = JSON.parse(process.env.NEVMET_BATTERY_LIMITS ?? '{}');
 if (!batteryLimits || Array.isArray(batteryLimits) || typeof batteryLimits !== 'object'
-    || Object.entries(batteryLimits).some(([id, value]) => !['Aliante', 'Dragon', 'Red_Rock', 'Sunrise'].includes(id)
+    || Object.entries(batteryLimits).some(([id, value]) => !stations.some(([station]) => station === id)
       || !Number.isFinite(value) || value <= 0 || value > 20)) throw new Error('Invalid NEVMET_BATTERY_LIMITS.');
 if (!Number.isFinite(stationOffset) || stationOffset < -12 || stationOffset > 14) throw new Error('Invalid station UTC offset.');
 const routes = new Set(['/', '/home-view', '/stations', '/history', '/guide', '/about', '/contact', '/technician']);

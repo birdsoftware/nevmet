@@ -4,7 +4,8 @@ import { csvFields, readLogger } from '../aliante-reports/generate.mjs';
 
 const hour = 3_600_000;
 const day = 24 * hour;
-const stations = [['Aliante', 'Aliante'], ['Dragon', 'DragonRidge'], ['Red_Rock', 'Red Rock'], ['Sunrise', 'Sunrise']];
+export const stations = [['Aliante', 'Aliante'], ['Center', 'Center for Urban Water Conservation'],
+  ['Dragon', 'DragonRidge'], ['Red_Rock', 'Red Rock'], ['Sunrise', 'Sunrise']];
 const sensors = [
   ['Air temperature', 'AirTempC_Avg', 'AirTempC', '°C', -45, 65, 3, 'Inspect the radiation shield, airflow and probe calibration.'],
   ['Relative humidity', 'RelHum_Avg', 'RelHum', '%', 0, 100, 15, 'Inspect the humidity probe filter and compare with a calibrated reference.'],

@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, mkdirSync, renameSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { parseArgs } from 'node:util';
+import { gunzipSync } from 'node:zlib';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createReport } from './render.mjs';
 
@@ -36,7 +37,8 @@ export function csvFields(line) {
 }
 
 export function readLogger(file) {
-  const [metadata, header, , , ...lines] = readFileSync(file, 'utf8').replace(/^\uFEFF/, '').split(/\r?\n/);
+  const contents = file.endsWith('.gz') ? gunzipSync(readFileSync(file)).toString('utf8') : readFileSync(file, 'utf8');
+  const [metadata, header, , , ...lines] = contents.replace(/^\uFEFF/, '').split(/\r?\n/);
   const station = csvFields(metadata);
   const fields = csvFields(header ?? '');
   if (station[0] !== 'TOA5' || !fields.includes('TIMESTAMP')) throw new Error('Expected a Campbell Scientific TOA5 file.');
