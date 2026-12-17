@@ -1,5 +1,5 @@
 [build]
-  command = "node nevmet/publish-irrigation.mjs"
+  command = "node nevmet/build-history.mjs --center-only && node nevmet/publish-irrigation.mjs"
   publish = "nevmet/dist"
 
 [functions]

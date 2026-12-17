@@ -4,7 +4,9 @@ import { fileURLToPath } from 'node:url';
 import { readLogger, sectionsFor } from '../aliante-reports/generate.mjs';
 import { chart, createReport, idFor } from '../aliante-reports/render.mjs';
 
-const source = process.argv[2] ?? 'C:/Campbellsci/VisualWeather';
+const args = process.argv.slice(2);
+const centerOnly = args.includes('--center-only');
+const source = args.find(arg => !arg.startsWith('--')) ?? 'C:/Campbellsci/VisualWeather';
 const root = fileURLToPath(new URL('./dist/history-data/', import.meta.url));
 const day = 86400000;
 const week = 7 * day;
@@ -16,8 +18,9 @@ const stationFiles = [
   ['Dragon_Ridge', 'Dragon Ridge', 'Dragon/Dragon_ET107_VW_Hourly.dat'],
   ['Red_Rock', 'Red Rock', 'Red_Rock/Red_Rock_ET107_VW_Hourly.dat'],
   ['Sunset', 'Sunrise', 'Sunrise/Sunrise_ET107_VW_Hourly.dat'],
-  ['Center', 'Center for Urban Water Conservation', null],
+  ['Center', 'Center for Urban Water Conservation', 'Center/Center_ET107_VW_Hourly.dat'],
 ];
+const bundledCenter = fileURLToPath(new URL('./center-weather.dat.gz', import.meta.url));
 
 function write(path, contents) {
   const temp = path + '.' + process.pid + '.tmp';
@@ -26,14 +29,21 @@ function write(path, contents) {
 }
 
 mkdirSync(root, { recursive: true });
-const index = [];
-const overview = {};
-for (const [id, name, path] of stationFiles) {
+const indexPath = resolve(root, 'index.json');
+const overviewPath = resolve(root, 'overview.json');
+const index = centerOnly ? JSON.parse(readFileSync(indexPath, 'utf8')).filter(station => station.id !== 'Center') : [];
+const overview = centerOnly ? JSON.parse(readFileSync(overviewPath, 'utf8')) : {};
+for (const [id, name, path] of stationFiles.filter(([id]) => !centerOnly || id === 'Center')) {
   const weeks = [];
   const months = [];
   index.push({ id, name, weeks, months });
-  if (!path || !existsSync(resolve(source, path))) continue;
-  const file = readLogger(resolve(source, path));
+  const local = resolve(source, path);
+  const exportFile = !existsSync(local) && id === 'Center' ? bundledCenter : local;
+  if (!existsSync(exportFile)) {
+    if (centerOnly) throw new Error('Center weather export is unavailable.');
+    continue;
+  }
+  const file = readLogger(exportFile);
   const weeklyBuckets = new Map();
   const monthlyBuckets = new Map();
   for (const row of file.rows) {
@@ -67,8 +77,8 @@ for (const [id, name, path] of stationFiles) {
   months.reverse();
   console.log(name + ': ' + weeks.length + ' weekly reports, ' + months.length + ' monthly reports, ' + file.rows.length + ' hourly observations');
 }
-write(resolve(root, 'index.json'), JSON.stringify(index));
-write(resolve(root, 'overview.json'), JSON.stringify(overview));
+write(indexPath, JSON.stringify(index));
+write(overviewPath, JSON.stringify(overview));
 
 function buildPeriod(id, name, file, rows, start, end, period, preview) {
   const from = calendarDate(start);

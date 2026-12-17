@@ -3,6 +3,7 @@ import { getStore } from '@netlify/blobs';
 
 const sessionName = '__Host-nevmet-technician';
 const sessionSeconds = 8 * 60 * 60;
+const requiredStations = ['Aliante', 'Dragon', 'Red_Rock', 'Sunrise'];
 const reply = (status, body, headers = {}) => Response.json(body, {
   status, headers: { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...headers },
 });
@@ -57,7 +58,12 @@ export default async function handler(request) {
       return reply(401, { message: 'Sync authorization required.' });
     }
     const snapshot = await readJson(request, 262_144);
-    if (!Array.isArray(snapshot?.stations) || snapshot.stations.length !== 4 || !Number.isFinite(Date.parse(snapshot.checkedAt))) {
+    const stationIds = snapshot?.stations?.map?.(station => station?.id);
+    const uniqueIds = new Set(stationIds);
+    if (!Array.isArray(stationIds) || stationIds.length !== uniqueIds.size
+        || requiredStations.some(id => !uniqueIds.has(id))
+        || stationIds.some(id => id !== 'Center' && !requiredStations.includes(id))
+        || !Number.isFinite(Date.parse(snapshot.checkedAt))) {
       return reply(400, { message: 'Invalid station snapshot.' });
     }
     try {
