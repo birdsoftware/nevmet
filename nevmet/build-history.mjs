@@ -11,8 +11,10 @@ const root = fileURLToPath(new URL('./dist/history-data/', import.meta.url));
 const day = 86400000;
 const week = 7 * day;
 const calendarDate = stamp => new Date(stamp).toISOString().slice(0, 10);
-const irrigationFile = new URL('./aliante-irrigation.json', import.meta.url);
-const irrigation = existsSync(irrigationFile) ? JSON.parse(readFileSync(irrigationFile, 'utf8')) : null;
+const irrigationByStation = Object.fromEntries(['Aliante', 'Center'].flatMap(id => {
+  const file = new URL('./' + id.toLowerCase() + '-irrigation.json', import.meta.url);
+  return existsSync(file) ? [[id, JSON.parse(readFileSync(file, 'utf8'))]] : [];
+}));
 const stationFiles = [
   ['Aliante', 'Aliante', 'Aliante/Aliante_ET107_VW_Hourly.dat'],
   ['Dragon_Ridge', 'Dragon Ridge', 'Dragon/Dragon_ET107_VW_Hourly.dat'],
@@ -46,25 +48,28 @@ for (const [id, name, path] of stationFiles.filter(([id]) => !centerOnly || id =
   const file = readLogger(exportFile);
   const weeklyBuckets = new Map();
   const monthlyBuckets = new Map();
-  for (const row of file.rows) {
+  function addDate(date, row) {
     // A midnight reading measures the hour ending on the previous calendar day.
-    const date = Math.floor((row.stamp - 1) / day) * day;
     const observed = new Date(date);
     const weekStart = date - observed.getUTCDay() * day;
     const monthStart = Date.UTC(observed.getUTCFullYear(), observed.getUTCMonth(), 1);
     for (const [buckets, start] of [[weeklyBuckets, weekStart], [monthlyBuckets, monthStart]]) {
       if (!buckets.has(start)) buckets.set(start, []);
-      buckets.get(start).push(row);
+      if (row) buckets.get(start).push(row);
     }
   }
+  for (const row of file.rows) addDate(Math.floor((row.stamp - 1) / day) * day, row);
+  if (id === 'Center') {
+    for (const date of Object.keys(irrigationByStation[id]?.daily ?? {})) addDate(Date.parse(date));
+  }
   mkdirSync(resolve(root, id), { recursive: true });
-  const lastWeeks = [...weeklyBuckets.keys()];
+  const lastWeeks = [...weeklyBuckets.keys()].sort((a, b) => a - b);
   const lastWeek = lastWeeks.at(-1);
   // A new station week may contain only its first hour. Use the prior week
   // until the current week has enough observations for a daily view.
   const weeklyPreview = weeklyBuckets.get(lastWeek)?.length < 24
     ? lastWeeks.at(-2) ?? lastWeek : lastWeek;
-  const monthlyPreview = [...monthlyBuckets.keys()].at(-1);
+  const monthlyPreview = Math.max(...monthlyBuckets.keys());
   for (const [start, rows] of weeklyBuckets) {
     weeks.push(buildPeriod(id, name, file, rows, start, start + week, 'weekly', start === weeklyPreview));
   }
@@ -73,8 +78,8 @@ for (const [id, name, path] of stationFiles.filter(([id]) => !centerOnly || id =
     const end = Date.UTC(month.getUTCFullYear(), month.getUTCMonth() + 1, 1);
     months.push(buildPeriod(id, name, file, rows, start, end, 'monthly', start === monthlyPreview));
   }
-  weeks.reverse();
-  months.reverse();
+  weeks.sort((a, b) => b.from.localeCompare(a.from));
+  months.sort((a, b) => b.from.localeCompare(a.from));
   console.log(name + ': ' + weeks.length + ' weekly reports, ' + months.length + ' monthly reports, ' + file.rows.length + ' hourly observations');
 }
 write(indexPath, JSON.stringify(index));
@@ -89,7 +94,8 @@ function buildPeriod(id, name, file, rows, start, end, period, preview) {
   const count = title => find(title).series[0].values.filter(Number.isFinite).length;
   const total = title => find(title).stats[0][4] ?? null;
   const filename = (period === 'monthly' ? 'month-' + from.slice(0, 7) : from) + '.html';
-  const daily = id === 'Aliante' && irrigation
+  const irrigation = irrigationByStation[id];
+  const daily = irrigation
     ? Array.from({ length: days }, (_, offset) => {
       const date = calendarDate(start + offset * day);
       return [date, ...(irrigation.daily[date] ?? [null, null])];
@@ -105,6 +111,7 @@ function buildPeriod(id, name, file, rows, start, end, period, preview) {
       published: values.length > 0 && Number.isFinite(published),
     };
   });
+  const partialDates = (irrigation?.partialDates ?? []).filter(date => date >= from && date <= to);
   const entry = {
     from, to, expectedHours: days * 24, hours: rows.length, windHours: count('Wind Speed'),
     rain: total('Rainfall'), rainHours: count('Rainfall'), solar: total('Solar Radiation'),
@@ -112,20 +119,20 @@ function buildPeriod(id, name, file, rows, start, end, period, preview) {
     min: find('Air Temperature').stats[0][0] ?? null,
     max: find('Air Temperature').stats[1][1] ?? null,
     report: '/history-data/' + id + '/' + filename,
-    ...(totals.some(total => total.days) ? { irrigation: totals } : {}),
+    ...(totals.some(total => total.days) ? { irrigation: totals, ...(partialDates.length ? { irrigationPartialDates: partialDates } : {}) } : {}),
   };
   const html = createReport({
-    sections, rows, start, end, period: from + ' through ' + to,
+    sections: rows.length ? sections : [], rows, start, end, period: from + ' through ' + to,
     settings: { utcOffset: null }, file, weatherOnly: true, station: name,
     archiveLink: '/history?station=' + id + '&year=' + from.slice(0, 4) + '&period=' + period,
-    irrigation: totals.some(total => total.days) ? { daily, totals } : null,
+    irrigation: totals.some(total => total.days) ? { daily, totals, partialDates, station: name } : null,
   });
   write(resolve(root, id, filename), html);
   if (preview) {
     const eto = daily.filter(([, value]) => Number.isFinite(value));
-    const firstReading = calendarDate(rows[0].stamp - 1);
-    const lastReading = calendarDate(rows.at(-1).stamp - 1);
-    const directory = sections.map(({ title }) => ({
+    const firstReading = rows.length ? calendarDate(rows[0].stamp - 1) : from;
+    const lastReading = rows.length ? calendarDate(rows.at(-1).stamp - 1) : to;
+    const directory = (rows.length ? sections : []).map(({ title }) => ({
       title, from: firstReading, to: lastReading, href: entry.report + '#' + idFor(title),
     }));
     for (const [metric, title] of [[1, 'Evapotranspiration (ETo)'], [2, 'Crop Water Need']]) {
