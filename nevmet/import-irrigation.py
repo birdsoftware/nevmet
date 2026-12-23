@@ -1,4 +1,4 @@
-"""Extract published daily ETo and crop water need from Aliante VisualWeather PDFs."""
+"""Extract published daily ETo and crop water need from VisualWeather PDFs."""
 
 import argparse
 import json
@@ -10,10 +10,10 @@ from pathlib import Path
 from pypdf import PdfReader
 
 
-def extract(path):
+def extract(path, station="Aliante"):
     pages = PdfReader(path).pages
     eto, crop = (pages[index].extract_text() for index in (8, 9))
-    if not all("Weather Station: Aliante_ET107" in page for page in (eto, crop)):
+    if not all(f"Weather Station: {station}_ET107" in page for page in (eto, crop)):
         raise ValueError(f"{path.name}: unexpected station")
     if "Date Daily ETo (in/day)" not in eto or "Date Crop Coefficient Crop Water Need (in/day)" not in crop:
         raise ValueError(f"{path.name}: irrigation tables not found")
@@ -32,7 +32,17 @@ def extract(path):
     if not eto_days and not crop_days:
         raise ValueError(f"{path.name}: no daily values extracted")
     dates = sorted(eto_days.keys() | crop_days.keys())
-    start, end = dates[0], dates[-1]
+    periods = [re.search(r"(?m)^Report Period: (.+)$", text) for text in (pages[0].extract_text(), eto, crop)]
+    if not all(periods) or len({match[1].strip() for match in periods}) != 1:
+        raise ValueError(f"{path.name}: printed report periods disagree")
+    start, end = (datetime.strptime(value, "%A, %B %d, %Y").date()
+                  for value in periods[0][1].strip().split(" - "))
+    if station == "Center":
+        named_end = datetime.strptime(path.stem.split(".", 1)[1], "%m.%d.%y").date()
+        if end != named_end:
+            raise ValueError(f"{path.name}: printed period {start} to {end} does not match filename")
+    if dates[0] < start or dates[-1] > end:
+        raise ValueError(f"{path.name}: daily readings fall outside printed report period")
     if end - start > timedelta(days=6):
         raise ValueError(f"{path.name}: unexpected date range")
     totals = [
@@ -47,14 +57,16 @@ def main():
     parser.add_argument("reports", nargs="?", type=Path, default=Path("C:/Campbellsci/VisualWeather/Reports"))
     parser.add_argument("--since", default="2025-12-13", help="First daily value to import (YYYY-MM-DD)")
     parser.add_argument("--merge", action="store_true", help="Keep dates from previous imports")
+    parser.add_argument("--station", choices=("Aliante", "Center"), default="Aliante")
+    parser.add_argument("--partial-date", action="append", default=[], help="Published date with incomplete observations")
     args = parser.parse_args()
-    output = Path(__file__).with_name("aliante-irrigation.json")
+    output = Path(__file__).with_name(args.station.lower() + "-irrigation.json")
     daily, ranks, weekly, conflicts = {}, {}, {}, set()
-    paths = sorted(args.reports.glob("alainte.*.pdf"))
+    paths = sorted(args.reports.glob("Center.*.pdf" if args.station == "Center" else "alainte.*.pdf"))
     if not paths:
-        parser.error("No Aliante VisualWeather PDFs found")
+        parser.error("No station VisualWeather PDFs found")
     for path in paths:
-        start, end, values, totals = extract(path)
+        start, end, values, totals = extract(path, args.station)
         if start.isoformat() >= args.since and any(value is not None for value in totals):
             weekly[start.isoformat()] = totals
         for date, pair in values.items():
@@ -73,12 +85,14 @@ def main():
                     ranks[key, metric] = rank
     if not daily:
         parser.error("No daily values found in the requested period")
+    partial_dates = set(args.partial_date)
     if args.merge and output.exists():
         previous = json.loads(output.read_text(encoding="utf-8"))
         daily = {**previous["daily"], **daily}
         weekly = {**previous["weekly"], **weekly}
+        partial_dates.update(previous.get("partialDates", []))
     temporary = output.with_suffix(".tmp")
-    temporary.write_text(json.dumps({"daily": daily, "weekly": weekly}, sort_keys=True) + "\n", encoding="utf-8")
+    temporary.write_text(json.dumps({"daily": daily, "weekly": weekly, "partialDates": sorted(partial_dates)}, sort_keys=True) + "\n", encoding="utf-8")
     temporary.replace(output)
     print(f"{len(paths)} PDFs, {len(daily)} dates ({min(daily)} to {max(daily)}), {len(conflicts)} conflicting metric/dates")
     if conflicts:

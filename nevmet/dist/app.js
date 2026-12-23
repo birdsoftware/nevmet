@@ -310,7 +310,7 @@ async function historyView() {
         <td>${item.hours} / ${expected}${item.hours < expected ? ' <small>Partial</small>' : ''}</td>
         <td>${item.windHours} / ${expected}</td><td>${value(item.rain, 2)}${item.rainHours < item.hours ? ' <small>Partial</small>' : ''}</td>
         <td>${value(item.min, 1)} / ${value(item.max, 1)}</td><td>${value(item.solar, 2)}</td>
-        <td>${irrigationCell(item.irrigation?.[0], expected / 24)}</td><td>${irrigationCell(item.irrigation?.[1], expected / 24)}</td>
+        <td>${irrigationCell(item.irrigation?.[0], expected / 24)}${item.irrigationPartialDates?.length ? ' <small>Partial day included</small>' : ''}</td><td>${irrigationCell(item.irrigation?.[1], expected / 24)}${item.irrigationPartialDates?.length ? ' <small>Partial day included</small>' : ''}</td>
       </tr>`; }).join('');
       const params = new URLSearchParams({ station: selected.id });
       if (year.value) params.set('year', year.value);

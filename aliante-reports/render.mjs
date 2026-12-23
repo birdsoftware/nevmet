@@ -107,7 +107,7 @@ function table(section) {
     : `<tr><th scope="row">${label}</th><td>—</td>${section.stats.map(values => `<td>${display(values[i], i === 4 ? 3 : 2)}</td>`).join('')}</tr>`).join('')}</tfoot></table></div>`;
 }
 
-export function irrigationSection({ daily, totals }) {
+export function irrigationSection({ daily, totals, station = 'Aliante', partialDates = [] }) {
   const start = Date.parse(daily[0][0]);
   const end = start + daily.length * day;
   const dates = daily.map(([date]) => ({ stamp: Date.parse(date) + day / 2 }));
@@ -121,10 +121,11 @@ export function irrigationSection({ daily, totals }) {
     }, dates, start, end);
   }).join('');
   return `<section id="irrigation"><h2>Evapotranspiration and crop water need</h2>
-    <p>Daily values come from Aliante’s VisualWeather reports. Totals use the published weekly figure when the dates match exactly, or sum the rounded daily values for this period. The table identifies missing days with a dash.</p>
+    <p>Daily values come from ${esc(station)} VisualWeather reports. Totals use the published weekly figure when the dates match exactly, or sum the rounded daily values for this period. The table identifies missing days with a dash.</p>
+    ${partialDates.length ? '<p><strong>Partial-day values:</strong> ' + partialDates.map(esc).join(', ') + '. Totals include these provisional readings.</p>' : ''}
     ${charts}
     <div class="table-wrap"><table><thead><tr><th scope="col">Date</th><th scope="col">Reference ETo (in)</th><th scope="col">Crop water need (in)</th></tr></thead>
-    <tbody>${daily.map(([date, eto, crop]) => `<tr><th scope="row">${esc(date)}</th><td>${display(eto == null ? null : eto / 100, 2)}</td><td>${display(crop == null ? null : crop / 100, 2)}</td></tr>`).join('')}</tbody>
+    <tbody>${daily.map(([date, eto, crop]) => `<tr><th scope="row">${esc(date)}${partialDates.includes(date) ? ' (partial)' : ''}</th><td>${display(eto == null ? null : eto / 100, 2)}</td><td>${display(crop == null ? null : crop / 100, 2)}</td></tr>`).join('')}</tbody>
     <tfoot><tr><th scope="row">Total</th>${totals.map(total => `<td>${display(total.inches, 2)} (${total.days}/${daily.length} days)</td>`).join('')}</tr></tfoot>
     </table></div></section>`;
 }
@@ -150,7 +151,7 @@ export function createReport({ sections, rows, start, end, period, settings, fil
   </style><header><strong>NevMet · ${esc(station)}</strong><h1>Weather station reports</h1><p>${period} · Station clock${settings.utcOffset == null ? '' : ` (${offsets})`}</p></header>
   <nav aria-label="Reports">${irrigation ? '<a href="#irrigation">ETo and crop water need</a>' : ''}${sections.map(s => `<a href="#${idFor(s.title)}">${esc(s.title)}</a>`).join('')}</nav>
   <main><div class="metadata"><p><strong>${rows.length} of ${expected} hourly records received.</strong> ${weatherOnly ? '' : `${etCoverage} hours have valid ET₀ inputs. `}Partial days are labeled. Totals sum available observations.</p>
-  <p><small>Logger ${esc(file.logger)} · Last observation in report: ${new Date(rows.at(-1).stamp).toISOString().slice(0,16).replace('T',' ')} · Repeated timestamps replaced: ${file.duplicate} · Invalid export lines skipped: ${file.malformed}</small></p>
+  <p><small>${rows.length ? `Logger ${esc(file.logger)} · Last observation in report: ${new Date(rows.at(-1).stamp).toISOString().slice(0,16).replace('T',' ')} · Repeated timestamps replaced: ${file.duplicate} · Invalid export lines skipped: ${file.malformed}` : 'Hourly weather observations are unavailable for this period. Published irrigation values are shown below.'}</small></p>
   <p class="download">${archiveLink ? `<a href="${esc(archiveLink)}">Back to historical data</a>` : '<a href="daily.csv">Daily CSV</a>'}${weatherOnly ? '' : ' · <a href="hourly-et-rain.csv">Hourly ET₀ and rainfall CSV</a>'}</p></div>
   ${irrigation ? irrigationSection(irrigation) : ''}
   ${sections.map(s => `<section id="${idFor(s.title)}"><h2>${esc(s.title)}</h2>
