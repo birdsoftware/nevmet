@@ -37,10 +37,9 @@ def extract(path, station="Aliante"):
         raise ValueError(f"{path.name}: printed report periods disagree")
     start, end = (datetime.strptime(value, "%A, %B %d, %Y").date()
                   for value in periods[0][1].strip().split(" - "))
-    if station == "Center":
-        named_end = datetime.strptime(path.stem.split(".", 1)[1], "%m.%d.%y").date()
-        if end != named_end:
-            raise ValueError(f"{path.name}: printed period {start} to {end} does not match filename")
+    named = re.fullmatch(r"[^.]+\.(\d{1,2}\.\d{1,2}\.\d{2})(?:\s+.*)?", path.stem)
+    if not named or end != datetime.strptime(named[1], "%m.%d.%y").date():
+        raise ValueError(f"{path.name}: printed period {start} to {end} does not match filename")
     if dates[0] < start or dates[-1] > end:
         raise ValueError(f"{path.name}: daily readings fall outside printed report period")
     if end - start > timedelta(days=6):
@@ -54,7 +53,7 @@ def extract(path, station="Aliante"):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("reports", nargs="?", type=Path, default=Path("C:/Campbellsci/VisualWeather/Reports"))
+    parser.add_argument("reports", nargs="*", type=Path, default=[Path("C:/Campbellsci/VisualWeather/Reports")])
     parser.add_argument("--since", default="2025-12-13", help="First daily value to import (YYYY-MM-DD)")
     parser.add_argument("--merge", action="store_true", help="Keep dates from previous imports")
     parser.add_argument("--station", choices=("Aliante", "Center"), default="Aliante")
@@ -62,7 +61,8 @@ def main():
     args = parser.parse_args()
     output = Path(__file__).with_name(args.station.lower() + "-irrigation.json")
     daily, ranks, weekly, conflicts = {}, {}, {}, set()
-    paths = sorted(args.reports.glob("Center.*.pdf" if args.station == "Center" else "alainte.*.pdf"))
+    pattern = "Center.*.pdf" if args.station == "Center" else "alainte.*.pdf"
+    paths = sorted({path for folder in args.reports for path in folder.glob(pattern)})
     if not paths:
         parser.error("No station VisualWeather PDFs found")
     for path in paths:

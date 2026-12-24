@@ -29,9 +29,12 @@ for (const [period, entries] of [['weekly', aliante.weeks], ['monthly', aliante.
       };
     });
     const hasData = totals.some(total => total.days);
+    const partialDates = (data.partialDates ?? []).filter(date => date >= entry.from && date <= entry.to);
     if (hasData) entry.irrigation = totals;
     else delete entry.irrigation;
-    const section = hasData ? irrigationSection({ daily, totals })
+    if (hasData && partialDates.length) entry.irrigationPartialDates = partialDates;
+    else delete entry.irrigationPartialDates;
+    const section = hasData ? irrigationSection({ daily, totals, partialDates })
       : '<section id="irrigation"><h2>Evapotranspiration and crop water need</h2><p>Published ETo and crop water need values are unavailable for this period.</p></section>';
     const report = new URL(entry.report.slice('/history-data/'.length), root);
     const html = readFileSync(report, 'utf8')
