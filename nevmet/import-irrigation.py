@@ -62,7 +62,7 @@ def main():
     output = Path(__file__).with_name(args.station.lower() + "-irrigation.json")
     daily, ranks, weekly, conflicts = {}, {}, {}, set()
     pattern = "Center.*.pdf" if args.station == "Center" else "alainte.*.pdf"
-    paths = sorted({path for folder in args.reports for path in folder.glob(pattern)})
+    paths = sorted({path for folder in args.reports for path in folder.rglob(pattern)})
     if not paths:
         parser.error("No station VisualWeather PDFs found")
     for path in paths:
