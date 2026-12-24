@@ -56,6 +56,12 @@ for (const [id, name, path] of stationFiles.filter(([id]) => !centerOnly || id =
     continue;
   }
   const file = readLogger(exportFile);
+  if (id === 'Center' && exportFile === local && existsSync(bundledCenter)) {
+    const archived = readLogger(bundledCenter);
+    const byTime = new Map(archived.rows.map(row => [row.stamp, row]));
+    for (const row of file.rows) byTime.set(row.stamp, row);
+    file.rows = [...byTime.values()].sort((a, b) => a.stamp - b.stamp);
+  }
   const weeklyBuckets = new Map();
   const monthlyBuckets = new Map();
   function addDate(date, row) {
