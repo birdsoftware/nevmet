@@ -41,7 +41,9 @@ export function chart(section, rows, start, end) {
       return `${op}${x(time).toFixed(2)} ${y(value).toFixed(2)}`;
     }).join('');
     const markers = section.groups.map((group, i) => {
-      const value = group.cells[section.series.indexOf(series)].value;
+      const cell = group.cells[section.series.indexOf(series)];
+      if (!section.dailyChart && cell.dailySummary) return '';
+      const value = cell.value;
       if (!number(value) || series.op === 'sum') return '';
       return `<circle cx="${x(start + (i + .5) * day)}" cy="${y(value)}" r="3" fill="white" stroke="${palette[index]}"><title>${group.date} daily ${esc(series.label)}: ${display(value)}</title></circle>`;
     }).join('');
@@ -56,13 +58,16 @@ export function chart(section, rows, start, end) {
 
 function weatherChart(section, rows, start, end) {
   if (!section.dailyChart) return chart(section, rows, start, end);
+  const hourly = section.series.some(item => item.plot && item.values.some(number))
+    ? '<h3>Hourly observations</h3>' + chart({ ...section, dailyChart: false }, rows, start, end)
+    : '';
   const dates = section.groups.map(group => ({ stamp: Date.parse(group.date) + day / 2 }));
   const series = section.series.map((item, index) => ({
     ...item,
     values: section.groups.map(group => group.cells[index].value),
   }));
   const dailyAxis = { 'Solar Radiation': 'Solar radiation (MJ/m²/day)', Rainfall: 'Rainfall (in/day)' }[section.title];
-  return chart({
+  return hourly + '<h3>Daily summaries</h3>' + chart({
     ...section, series,
     ...(dailyAxis ? { axis: dailyAxis, style: 'bars', barWidth: Math.min(36, 440 / dates.length) } : {}),
   }, dates, start, end);
@@ -121,7 +126,23 @@ function table(section) {
     : `<tr><th scope="row">${label}</th><td>—</td>${section.stats.map(values => `<td>${display(values[i], i === 4 ? 3 : 2)}</td>`).join('')}</tr>`).join('')}</tfoot></table></div>`;
 }
 
-export function irrigationSection({ daily, totals, partialDates = [] }) {
+function historicPlots(periods, title) {
+  const plots = periods.filter(period => period.charts[title]);
+  if (!plots.length) return '';
+  return `<div class="historical-plots"><h3>${title === 'Wind Rose' ? 'Wind direction by period' : 'Historical hourly plots'}</h3>
+    ${plots.map(period => `<details><summary>${esc(period.from)} to ${esc(period.to)}</summary>
+    <img loading="lazy" decoding="async" src="/history-data/center-charts/${esc(period.to)}/${esc(period.charts[title])}" alt="${esc(title)} from ${esc(period.from)} to ${esc(period.to)}"></details>`).join('')}</div>`;
+}
+
+function growingDegreePeriods(periods) {
+  const entries = periods.filter(period => period.gdd.length);
+  if (!entries.length) return '';
+  return `<section id="growing-degree-periods"><h2>Growing degree days by date range</h2>
+    <div class="table-wrap"><table><thead><tr><th>Date range</th><th>Method</th><th>Lower cutoff (°F)</th><th>Upper cutoff (°F)</th><th>Degree days (°F)</th></tr></thead>
+    <tbody>${entries.map(period => period.gdd.map(([low, high, value], index) => `<tr><th scope="row">${esc(period.from)} to ${esc(period.to)}</th><td>GDD${index === 1 ? '2' : ''}</td><td>${low}</td><td>${high}</td><td>${display(value, 1)}</td></tr>`).join('')).join('')}</tbody></table></div></section>`;
+}
+
+export function irrigationSection({ daily, totals, partialDates = [], historicalCharts = [] }) {
   const start = Date.parse(daily[0][0]);
   const end = start + daily.length * day;
   const dates = daily.map(([date]) => ({ stamp: Date.parse(date) + day / 2 }));
@@ -138,13 +159,15 @@ export function irrigationSection({ daily, totals, partialDates = [] }) {
     <p>Totals use the stored weekly value when dates match exactly, or sum the rounded daily values for this period. A dash indicates a missing value.</p>
     ${partialDates.length ? '<p><strong>Partial-day values:</strong> ' + partialDates.map(esc).join(', ') + '. Totals include these provisional readings.</p>' : ''}
     ${charts}
+    ${historicPlots(historicalCharts, 'Evapotranspiration')}
+    ${historicPlots(historicalCharts, 'Crop water need')}
     <div class="table-wrap"><table><thead><tr><th scope="col">Date</th><th scope="col">Reference ETo (in)</th><th scope="col">Crop water need (in)</th></tr></thead>
     <tbody>${daily.map(([date, eto, crop]) => `<tr><th scope="row">${esc(date)}${partialDates.includes(date) ? ' (partial)' : ''}</th><td>${display(eto == null ? null : eto / 100, 2)}</td><td>${display(crop == null ? null : crop / 100, 2)}</td></tr>`).join('')}</tbody>
     <tfoot><tr><th scope="row">Total</th>${totals.map(total => `<td>${display(total.inches, 2)} (${total.days}/${daily.length} days)</td>`).join('')}</tr></tfoot>
     </table></div></section>`;
 }
 
-export function createReport({ sections, rows, start, end, period, settings, file, weatherOnly, station = 'Aliante', archiveLink, irrigation, weatherSummaryDays = 0 }) {
+export function createReport({ sections, rows, start, end, period, settings, file, weatherOnly, station = 'Aliante', archiveLink, irrigation, weatherSummaryDays = 0, historicalCharts = [] }) {
   const expected = (end - start) / hour;
   const etCoverage = rows.filter(row => number(row.eto)).length;
   const offsets = `UTC${settings.utcOffset >= 0 ? '+' : ''}${settings.utcOffset}`;
@@ -159,6 +182,7 @@ export function createReport({ sections, rows, start, end, period, settings, fil
   .metadata{border-left:5px solid #397052}.metadata small{color:#475d52}figure{margin:1rem 0}
   svg{display:block;width:100%;height:auto}svg text{fill:#36574b;font:14px system-ui,sans-serif}.grid path,.grid circle{stroke:#d8e3dd;fill:none}.rose svg{max-width:450px;margin:auto}.rose figcaption{text-align:center}
   .legend{display:flex;flex-wrap:wrap;gap:.35rem 1rem;justify-content:center;font-size:.875rem}.table-wrap{overflow:auto}
+  .historical-plots{margin:1rem 0}.historical-plots details{border:1px solid #dbe5df;border-radius:.5rem;margin:.35rem 0;padding:.5rem .75rem}.historical-plots summary{cursor:pointer;color:#235d42;font-weight:650}.historical-plots img{display:block;max-width:100%;height:auto;margin:.75rem auto 0}
   table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:.4rem .55rem;border-bottom:1px solid #e0e8e2;white-space:nowrap}
   th:first-child{text-align:left}thead,tfoot{background:#eaf1eb}small{color:#52665d}
   @media print{body{background:white;font-size:11pt}nav,.download{display:none}section{break-before:page;border:0;padding:0;break-inside:avoid}section:first-of-type{break-before:auto}.metadata{padding:.5rem;margin-bottom:.6rem}header{background:white;color:black;padding:0}header h1{font-size:24pt}main{width:100%}th,td{padding:.2rem .35rem}.rose svg{max-width:260px}.rose+div table{font-size:9pt}.rose+div th,.rose+div td{padding:.1rem .3rem}}
@@ -168,10 +192,12 @@ export function createReport({ sections, rows, start, end, period, settings, fil
   <p><small>${rows.length ? `Logger ${esc(file.logger)} · Last observation in report: ${new Date(rows.at(-1).stamp).toISOString().slice(0,16).replace('T',' ')} · Repeated timestamps replaced: ${file.duplicate} · Invalid export lines skipped: ${file.malformed}` : 'Hourly weather observations are unavailable for this period.'}</small></p>
   ${weatherSummaryDays ? '<p>Daily summaries are available for ' + weatherSummaryDays + (weatherSummaryDays === 1 ? ' day.' : ' days.') + ' Hour counts reflect hourly observations.</p>' : ''}
   <p class="download">${archiveLink ? `<a href="${esc(archiveLink)}">Back to historical data</a>` : '<a href="daily.csv">Daily CSV</a>'}${weatherOnly ? '' : ' · <a href="hourly-et-rain.csv">Hourly ET₀ and rainfall CSV</a>'}</p></div>
-  ${irrigation ? irrigationSection(irrigation) : ''}
+  ${irrigation ? irrigationSection({ ...irrigation, historicalCharts }) : ''}
   ${sections.map(s => `<section id="${idFor(s.title)}"><h2>${esc(s.title)}</h2>
     ${s.title === 'Evapotranspiration' ? `<p>Hourly standardized short-crop (grass) reference ET₀. Wind adjusted from ${settings.height} m to 2 m. Calculation uses ${settings.latitude.toFixed(5)}°, ${settings.longitude.toFixed(5)}° and ${settings.elevation} m elevation.</p>` : ''}
     ${s.title.startsWith('Growing Degree') ? '<p>Hourly mean temperature with a 50 °F base and an 86 °F upper cutoff.</p>' : ''}
-    ${s.title === 'Wind Rose' ? windRose(rows, weatherOnly ? 1 / 2.236936292 : .3) : (s.style === 'table' ? '' : weatherChart(s, rows, start, end)) + table(s)}</section>`).join('')}
+    ${s.title === 'Wind Rose' ? (rows.length ? windRose(rows, weatherOnly ? 1 / 2.236936292 : .3) : '') : (s.style === 'table' ? '' : weatherChart(s, rows, start, end)) + table(s)}
+    ${historicPlots(historicalCharts, s.title)}</section>`).join('')}
+  ${growingDegreePeriods(historicalCharts)}
   </main></html>`;
 }
