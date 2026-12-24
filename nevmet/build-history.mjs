@@ -23,6 +23,8 @@ const stationFiles = [
   ['Center', 'Center for Urban Water Conservation', 'Center/Center_ET107_VW_Hourly.dat'],
 ];
 const bundledCenter = fileURLToPath(new URL('./center-weather.dat.gz', import.meta.url));
+const centerSummaryFile = new URL('./center-daily-weather.json', import.meta.url);
+const centerSummary = existsSync(centerSummaryFile) ? JSON.parse(readFileSync(centerSummaryFile, 'utf8')) : {};
 
 function write(path, contents) {
   const temp = path + '.' + process.pid + '.tmp';
@@ -112,12 +114,22 @@ function buildPeriod(id, name, file, rows, start, end, period, preview) {
     };
   });
   const partialDates = (irrigation?.partialDates ?? []).filter(date => date >= from && date <= to);
+  const supplementalWeather = id === 'Center' ? find('Air Temperature').groups
+    .filter(group => !group.hours && centerSummary[group.date]?.some(Number.isFinite))
+    .map(group => [group.date, ...centerSummary[group.date]]) : [];
+  function combined(index, hourly, aggregate) {
+    const values = [hourly, ...supplementalWeather.map(row => row[index + 1])].filter(Number.isFinite);
+    return values.length ? aggregate(values) : null;
+  }
+  const sum = values => values.reduce((total, value) => total + value, 0);
   const entry = {
     from, to, expectedHours: days * 24, hours: rows.length, windHours: count('Wind Speed'),
-    rain: total('Rainfall'), rainHours: count('Rainfall'), solar: total('Solar Radiation'),
+    rain: combined(4, total('Rainfall'), sum), rainHours: count('Rainfall'),
+    solar: combined(3, total('Solar Radiation'), sum),
     gdd: total('Growing Degree Days (GDD)'), chill: total('Chill Hours'),
-    min: find('Air Temperature').stats[0][0] ?? null,
-    max: find('Air Temperature').stats[1][1] ?? null,
+    min: combined(0, find('Air Temperature').stats[0][0], values => Math.min(...values)),
+    max: combined(1, find('Air Temperature').stats[1][1], values => Math.max(...values)),
+    ...(supplementalWeather.length ? { weatherSummaryDays: supplementalWeather.length } : {}),
     report: '/history-data/' + id + '/' + filename,
     ...(totals.some(total => total.days) ? { irrigation: totals, ...(partialDates.length ? { irrigationPartialDates: partialDates } : {}) } : {}),
   };
@@ -126,6 +138,7 @@ function buildPeriod(id, name, file, rows, start, end, period, preview) {
     settings: { utcOffset: null }, file, weatherOnly: true, station: name,
     archiveLink: '/history?station=' + id + '&year=' + from.slice(0, 4) + '&period=' + period,
     irrigation: totals.some(total => total.days) ? { daily, totals, partialDates, station: name } : null,
+    supplementalWeather,
   });
   write(resolve(root, id, filename), html);
   if (preview) {

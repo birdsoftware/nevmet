@@ -306,7 +306,7 @@ async function historyView() {
         const label = monthly ? monthFormat.format(new Date(item.from + 'T00:00:00Z'))
           : `${labelDate(item.from)} – ${labelDate(item.to)}`;
         return `<tr>
-        <th scope="row"><a href="${item.report}">${label}</a></th>
+        <th scope="row"><a href="${item.report}">${label}</a>${item.weatherSummaryDays ? ` <small>${item.weatherSummaryDays} days from PDF summaries</small>` : ''}</th>
         <td>${item.hours} / ${expected}${item.hours < expected ? ' <small>Partial</small>' : ''}</td>
         <td>${item.windHours} / ${expected}</td><td>${value(item.rain, 2)}${item.rainHours < item.hours ? ' <small>Partial</small>' : ''}</td>
         <td>${value(item.min, 1)} / ${value(item.max, 1)}</td><td>${value(item.solar, 2)}</td>
