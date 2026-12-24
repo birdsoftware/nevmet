@@ -30,6 +30,7 @@ const centerMetrics = {
   'Battery Voltage': [7, 8], 'Enclosure RH': [9], 'Relative Humidity': [10, 11, 12],
   'Dew Point': [13, 14], 'Wind Chill': [15, 16], 'Heat Index': [17, 18],
 };
+const stationDirectory = id => id === 'Center' ? 'center' : id;
 
 function write(path, contents) {
   const temp = path + '.' + process.pid + '.tmp';
@@ -70,7 +71,7 @@ for (const [id, name, path] of stationFiles.filter(([id]) => !centerOnly || id =
     for (const date of Object.keys(irrigationByStation[id]?.daily ?? {})) addDate(Date.parse(date));
     for (const date of Object.keys(centerSummary)) addDate(Date.parse(date));
   }
-  mkdirSync(resolve(root, id), { recursive: true });
+  mkdirSync(resolve(root, stationDirectory(id)), { recursive: true });
   const lastWeeks = [...weeklyBuckets.keys()].sort((a, b) => a - b);
   const lastWeek = lastWeeks.at(-1);
   // A new station week may contain only its first hour. Use the prior week
@@ -147,7 +148,7 @@ function buildPeriod(id, name, file, rows, start, end, period, preview) {
     min: find('Air Temperature').stats[0][0] ?? null,
     max: find('Air Temperature').stats[1][1] ?? null,
     ...(weatherSummaryDays.size ? { weatherSummaryDays: weatherSummaryDays.size } : {}),
-    report: '/history-data/' + id + '/' + filename,
+    report: '/history-data/' + stationDirectory(id) + '/' + filename,
     ...(totals.some(total => total.days) ? { irrigation: totals, ...(partialDates.length ? { irrigationPartialDates: partialDates } : {}) } : {}),
   };
   const html = createReport({
@@ -157,7 +158,7 @@ function buildPeriod(id, name, file, rows, start, end, period, preview) {
     irrigation: totals.some(total => total.days) ? { daily, totals, partialDates, station: name } : null,
     weatherSummaryDays: weatherSummaryDays.size,
   });
-  write(resolve(root, id, filename), html);
+  write(resolve(root, stationDirectory(id), filename), html);
   if (preview) {
     const eto = daily.filter(([, value]) => Number.isFinite(value));
     const firstReading = rows.length ? calendarDate(rows[0].stamp - 1) : from;
@@ -184,13 +185,13 @@ function buildPeriod(id, name, file, rows, start, end, period, preview) {
     const graphic = chart(section, samples, start, end).match(/<svg[\s\S]*?<\/svg>/)?.[0];
     if (graphic) {
       const image = period + '-overview.svg';
-      write(resolve(root, id, image), graphic.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" font-family="system-ui" ')
+      write(resolve(root, stationDirectory(id), image), graphic.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" font-family="system-ui" ')
         .replace('<g class="grid">', '<style>.grid path{stroke:#dbe5df;fill:none}.grid text{fill:#365049;font-size:13px}</style><g class="grid">'));
       Object.assign(previews[period], {
         title: eto.length ? 'Reference evapotranspiration (ET)' : 'Air temperature',
         from: eto[0]?.[0] ?? firstReading,
         to: eto.at(-1)?.[0] ?? lastReading,
-        graph: '/history-data/' + id + '/' + image,
+        graph: '/history-data/' + stationDirectory(id) + '/' + image,
         report: entry.report + (eto.length ? '#irrigation' : '#air-temperature'),
       });
     }
