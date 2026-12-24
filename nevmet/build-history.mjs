@@ -25,6 +25,8 @@ const stationFiles = [
 const bundledCenter = fileURLToPath(new URL('./center-weather.dat.gz', import.meta.url));
 const centerSummaryFile = new URL('./center-daily-weather.json', import.meta.url);
 const centerSummary = existsSync(centerSummaryFile) ? JSON.parse(readFileSync(centerSummaryFile, 'utf8')) : {};
+const chartsPath = resolve(root, 'center-charts', 'index.json');
+const centerCharts = existsSync(chartsPath) ? JSON.parse(readFileSync(chartsPath, 'utf8')) : { periods: [], chill: {} };
 const centerMetrics = {
   'Air Temperature': [0, 1, 2], 'Solar Radiation': [3], Rainfall: [4], 'Wind Speed': [5, 6],
   'Battery Voltage': [7, 8], 'Enclosure RH': [9], 'Relative Humidity': [10, 11, 12],
@@ -122,17 +124,20 @@ function buildPeriod(id, name, file, rows, start, end, period, preview) {
   });
   const partialDates = (irrigation?.partialDates ?? []).filter(date => date >= from && date <= to);
   const weatherSummaryDays = new Set();
+  const historicalCharts = id === 'Center'
+    ? centerCharts.periods.filter(item => item.to >= from && item.from <= to)
+    : [];
   if (id === 'Center') {
     for (const section of sections) {
       const indices = centerMetrics[section.title];
-      if (!indices) continue;
+      const chillHours = section.title === 'Chill Hours';
+      if (!indices && !chillHours) continue;
       for (const group of section.groups) {
         const summary = centerSummary[group.date];
-        if (!summary) continue;
         group.cells.forEach((cell, index) => {
-          const value = summary[indices[index]];
-          if (!Number.isFinite(cell.value) && Number.isFinite(value)) {
-            group.cells[index] = { value, count: 0, dailySummary: true };
+          const value = chillHours ? centerCharts.chill[group.date] : summary?.[indices[index]];
+          if (cell.count < 24 && Number.isFinite(value)) {
+            group.cells[index] = { value, count: cell.count, dailySummary: true };
             weatherSummaryDays.add(group.date);
             section.dailyChart = true;
           }
@@ -152,11 +157,12 @@ function buildPeriod(id, name, file, rows, start, end, period, preview) {
     ...(totals.some(total => total.days) ? { irrigation: totals, ...(partialDates.length ? { irrigationPartialDates: partialDates } : {}) } : {}),
   };
   const html = createReport({
-    sections: rows.length ? sections : sections.filter(section => section.dailyChart), rows, start, end, period: from + ' through ' + to,
+    sections: rows.length ? sections : sections.filter(section => section.dailyChart || historicalCharts.some(item => item.charts[section.title])), rows, start, end, period: from + ' through ' + to,
     settings: { utcOffset: null }, file, weatherOnly: true, station: name,
     archiveLink: '/history?station=' + id + '&year=' + from.slice(0, 4) + '&period=' + period,
     irrigation: totals.some(total => total.days) ? { daily, totals, partialDates, station: name } : null,
     weatherSummaryDays: weatherSummaryDays.size,
+    historicalCharts,
   });
   write(resolve(root, stationDirectory(id), filename), html);
   if (preview) {
