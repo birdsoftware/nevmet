@@ -130,7 +130,7 @@ export function irrigationSection({ daily, totals, station = 'Aliante', partialD
     </table></div></section>`;
 }
 
-export function createReport({ sections, rows, start, end, period, settings, file, weatherOnly, station = 'Aliante', archiveLink, irrigation }) {
+export function createReport({ sections, rows, start, end, period, settings, file, weatherOnly, station = 'Aliante', archiveLink, irrigation, supplementalWeather = [] }) {
   const expected = (end - start) / hour;
   const etCoverage = rows.filter(row => number(row.eto)).length;
   const offsets = `UTC${settings.utcOffset >= 0 ? '+' : ''}${settings.utcOffset}`;
@@ -149,11 +149,15 @@ export function createReport({ sections, rows, start, end, period, settings, fil
   th:first-child{text-align:left}thead,tfoot{background:#eaf1eb}small{color:#52665d}
   @media print{body{background:white;font-size:11pt}nav,.download{display:none}section{break-before:page;border:0;padding:0;break-inside:avoid}section:first-of-type{break-before:auto}.metadata{padding:.5rem;margin-bottom:.6rem}header{background:white;color:black;padding:0}header h1{font-size:24pt}main{width:100%}th,td{padding:.2rem .35rem}.rose svg{max-width:260px}.rose+div table{font-size:9pt}.rose+div th,.rose+div td{padding:.1rem .3rem}}
   </style><header><strong>NevMet · ${esc(station)}</strong><h1>Weather station reports</h1><p>${period} · Station clock${settings.utcOffset == null ? '' : ` (${offsets})`}</p></header>
-  <nav aria-label="Reports">${irrigation ? '<a href="#irrigation">ETo and crop water need</a>' : ''}${sections.map(s => `<a href="#${idFor(s.title)}">${esc(s.title)}</a>`).join('')}</nav>
+  <nav aria-label="Reports">${irrigation ? '<a href="#irrigation">ETo and crop water need</a>' : ''}${supplementalWeather.length ? '<a href="#daily-weather">Published daily weather</a>' : ''}${sections.map(s => `<a href="#${idFor(s.title)}">${esc(s.title)}</a>`).join('')}</nav>
   <main><div class="metadata"><p><strong>${rows.length} of ${expected} hourly records received.</strong> ${weatherOnly ? '' : `${etCoverage} hours have valid ET₀ inputs. `}Partial days are labeled. Totals sum available observations.</p>
-  <p><small>${rows.length ? `Logger ${esc(file.logger)} · Last observation in report: ${new Date(rows.at(-1).stamp).toISOString().slice(0,16).replace('T',' ')} · Repeated timestamps replaced: ${file.duplicate} · Invalid export lines skipped: ${file.malformed}` : 'Hourly weather observations are unavailable for this period. Published irrigation values are shown below.'}</small></p>
+  <p><small>${rows.length ? `Logger ${esc(file.logger)} · Last observation in report: ${new Date(rows.at(-1).stamp).toISOString().slice(0,16).replace('T',' ')} · Repeated timestamps replaced: ${file.duplicate} · Invalid export lines skipped: ${file.malformed}` : 'Hourly weather observations are unavailable for this period.'}</small></p>
   <p class="download">${archiveLink ? `<a href="${esc(archiveLink)}">Back to historical data</a>` : '<a href="daily.csv">Daily CSV</a>'}${weatherOnly ? '' : ' · <a href="hourly-et-rain.csv">Hourly ET₀ and rainfall CSV</a>'}</p></div>
   ${irrigation ? irrigationSection(irrigation) : ''}
+  ${supplementalWeather.length ? `<section id="daily-weather"><h2>Published daily weather</h2>
+  <p>VisualWeather PDF summaries for days without hourly records. Hourly record and wind coverage counts reflect the logger export.</p>
+  <div class="table-wrap"><table><thead><tr>${['Date','Low (°F)','High (°F)','Mean (°F)','Solar (MJ/m²)','Rain (in)','Peak wind (mph)','Mean wind (mph)'].map(label => `<th scope="col">${label}</th>`).join('')}</tr></thead>
+  <tbody>${supplementalWeather.map(([date, ...values]) => `<tr><th scope="row">${esc(date)}</th>${values.map(value => `<td>${display(value)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>` : ''}
   ${sections.map(s => `<section id="${idFor(s.title)}"><h2>${esc(s.title)}</h2>
     ${s.title === 'Evapotranspiration' ? `<p>Hourly standardized short-crop (grass) reference ET₀. Wind adjusted from ${settings.height} m to 2 m. Calculation uses ${settings.latitude.toFixed(5)}°, ${settings.longitude.toFixed(5)}° and ${settings.elevation} m elevation.</p>` : ''}
     ${s.title.startsWith('Growing Degree') ? '<p>Hourly mean temperature with a 50 °F base and an 86 °F upper cutoff.</p>' : ''}
