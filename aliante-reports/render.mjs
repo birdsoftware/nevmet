@@ -36,7 +36,7 @@ export function chart(section, rows, start, end) {
     const points = series.values.map((value, i) => {
       if (!number(value)) return '';
       const time = rows[i].stamp;
-      const op = time - previous === hour ? 'L' : 'M';
+      const op = time - previous === (section.dailyChart ? day : hour) ? 'L' : 'M';
       previous = time;
       return `${op}${x(time).toFixed(2)} ${y(value).toFixed(2)}`;
     }).join('');
@@ -49,9 +49,23 @@ export function chart(section, rows, start, end) {
   }).join('');
   const legend = plotted.map((series, i) =>
     `<span><b style="color:${palette[i]}">━</b> ${esc(series.op === 'sum' ? section.axis : series.label)}</span>`).join('');
-  return `<figure><svg viewBox="0 0 920 320" role="img" aria-label="${esc(section.title)} hourly chart">
+  return `<figure><svg viewBox="0 0 920 320" role="img" aria-label="${esc(section.title)} ${section.dailyChart ? 'daily' : 'hourly'} chart">
     <text x="77" y="19">${esc(section.axis)}</text><g class="grid">${grid}</g>${lines}</svg>
     <figcaption class="legend">${legend}${plotted.some(s => s.op !== 'sum') ? '<span>○ Daily statistic</span>' : ''}</figcaption></figure>`;
+}
+
+function weatherChart(section, rows, start, end) {
+  if (!section.dailyChart) return chart(section, rows, start, end);
+  const dates = section.groups.map(group => ({ stamp: Date.parse(group.date) + day / 2 }));
+  const series = section.series.map((item, index) => ({
+    ...item,
+    values: section.groups.map(group => group.cells[index].value),
+  }));
+  const dailyAxis = { 'Solar Radiation': 'Solar radiation (MJ/m²/day)', Rainfall: 'Rainfall (in/day)' }[section.title];
+  return chart({
+    ...section, series,
+    ...(dailyAxis ? { axis: dailyAxis, style: 'bars', barWidth: Math.min(36, 440 / dates.length) } : {}),
+  }, dates, start, end);
 }
 
 function windRose(rows, calmLimit) {
@@ -102,12 +116,12 @@ function windRose(rows, calmLimit) {
 function table(section) {
   return `<div class="table-wrap"><table><thead><tr><th scope="col">Date</th><th scope="col">Received</th>${section.series.map(f => `<th scope="col">${esc(f.label)}</th>`).join('')}</tr></thead>
   <tbody>${section.groups.map(group => `<tr><th scope="row">${group.date}</th><td>${group.hours}/24</td>${group.cells.map(cell =>
-    `<td>${display(cell.value)}${cell.count < 24 && number(cell.value) ? ` <small>(${cell.count} h)</small>` : ''}</td>`).join('')}</tr>`).join('')}</tbody>
+    `<td>${display(cell.value)}${cell.dailySummary ? ' <small>(daily summary)</small>' : cell.count < 24 && number(cell.value) ? ` <small>(${cell.count} h)</small>` : ''}</td>`).join('')}</tr>`).join('')}</tbody>
   <tfoot>${['Low','High','Average','Std Dev','Total'].map((label,i) => i === 4 && !section.series.some(f => f.op === 'sum') ? ''
     : `<tr><th scope="row">${label}</th><td>—</td>${section.stats.map(values => `<td>${display(values[i], i === 4 ? 3 : 2)}</td>`).join('')}</tr>`).join('')}</tfoot></table></div>`;
 }
 
-export function irrigationSection({ daily, totals, station = 'Aliante', partialDates = [] }) {
+export function irrigationSection({ daily, totals, partialDates = [] }) {
   const start = Date.parse(daily[0][0]);
   const end = start + daily.length * day;
   const dates = daily.map(([date]) => ({ stamp: Date.parse(date) + day / 2 }));
@@ -115,13 +129,13 @@ export function irrigationSection({ daily, totals, station = 'Aliante', partialD
     const values = daily.map(row => row[metric + 1] == null ? null : row[metric + 1] / 100);
     if (!values.some(number)) return '';
     return `<h3>${title}</h3>` + chart({
-      title: title + ' daily totals', axis: title + ' (in/day)', style: 'bars',
+      title: title + ' daily totals', axis: title + ' (in/day)', style: 'bars', dailyChart: true,
       barWidth: Math.min(36, 440 / daily.length),
       series: [{ plot: true, op: 'sum', values }],
     }, dates, start, end);
   }).join('');
   return `<section id="irrigation"><h2>Evapotranspiration and crop water need</h2>
-    <p>Daily values come from ${esc(station)} VisualWeather reports. Totals use the published weekly figure when the dates match exactly, or sum the rounded daily values for this period. The table identifies missing days with a dash.</p>
+    <p>Totals use the stored weekly value when dates match exactly, or sum the rounded daily values for this period. A dash indicates a missing value.</p>
     ${partialDates.length ? '<p><strong>Partial-day values:</strong> ' + partialDates.map(esc).join(', ') + '. Totals include these provisional readings.</p>' : ''}
     ${charts}
     <div class="table-wrap"><table><thead><tr><th scope="col">Date</th><th scope="col">Reference ETo (in)</th><th scope="col">Crop water need (in)</th></tr></thead>
@@ -130,7 +144,7 @@ export function irrigationSection({ daily, totals, station = 'Aliante', partialD
     </table></div></section>`;
 }
 
-export function createReport({ sections, rows, start, end, period, settings, file, weatherOnly, station = 'Aliante', archiveLink, irrigation, supplementalWeather = [] }) {
+export function createReport({ sections, rows, start, end, period, settings, file, weatherOnly, station = 'Aliante', archiveLink, irrigation, weatherSummaryDays = 0 }) {
   const expected = (end - start) / hour;
   const etCoverage = rows.filter(row => number(row.eto)).length;
   const offsets = `UTC${settings.utcOffset >= 0 ? '+' : ''}${settings.utcOffset}`;
@@ -149,18 +163,15 @@ export function createReport({ sections, rows, start, end, period, settings, fil
   th:first-child{text-align:left}thead,tfoot{background:#eaf1eb}small{color:#52665d}
   @media print{body{background:white;font-size:11pt}nav,.download{display:none}section{break-before:page;border:0;padding:0;break-inside:avoid}section:first-of-type{break-before:auto}.metadata{padding:.5rem;margin-bottom:.6rem}header{background:white;color:black;padding:0}header h1{font-size:24pt}main{width:100%}th,td{padding:.2rem .35rem}.rose svg{max-width:260px}.rose+div table{font-size:9pt}.rose+div th,.rose+div td{padding:.1rem .3rem}}
   </style><header><strong>NevMet · ${esc(station)}</strong><h1>Weather station reports</h1><p>${period} · Station clock${settings.utcOffset == null ? '' : ` (${offsets})`}</p></header>
-  <nav aria-label="Reports">${irrigation ? '<a href="#irrigation">ETo and crop water need</a>' : ''}${supplementalWeather.length ? '<a href="#daily-weather">Published daily weather</a>' : ''}${sections.map(s => `<a href="#${idFor(s.title)}">${esc(s.title)}</a>`).join('')}</nav>
+  <nav aria-label="Reports">${irrigation ? '<a href="#irrigation">ETo and crop water need</a>' : ''}${sections.map(s => `<a href="#${idFor(s.title)}">${esc(s.title)}</a>`).join('')}</nav>
   <main><div class="metadata"><p><strong>${rows.length} of ${expected} hourly records received.</strong> ${weatherOnly ? '' : `${etCoverage} hours have valid ET₀ inputs. `}Partial days are labeled. Totals sum available observations.</p>
   <p><small>${rows.length ? `Logger ${esc(file.logger)} · Last observation in report: ${new Date(rows.at(-1).stamp).toISOString().slice(0,16).replace('T',' ')} · Repeated timestamps replaced: ${file.duplicate} · Invalid export lines skipped: ${file.malformed}` : 'Hourly weather observations are unavailable for this period.'}</small></p>
+  ${weatherSummaryDays ? '<p>Daily summaries are available for ' + weatherSummaryDays + (weatherSummaryDays === 1 ? ' day.' : ' days.') + ' Hour counts reflect hourly observations.</p>' : ''}
   <p class="download">${archiveLink ? `<a href="${esc(archiveLink)}">Back to historical data</a>` : '<a href="daily.csv">Daily CSV</a>'}${weatherOnly ? '' : ' · <a href="hourly-et-rain.csv">Hourly ET₀ and rainfall CSV</a>'}</p></div>
   ${irrigation ? irrigationSection(irrigation) : ''}
-  ${supplementalWeather.length ? `<section id="daily-weather"><h2>Published daily weather</h2>
-  <p>VisualWeather PDF summaries for days without hourly records. Hourly record and wind coverage counts reflect the logger export.</p>
-  <div class="table-wrap"><table><thead><tr>${['Date','Low (°F)','High (°F)','Mean (°F)','Solar (MJ/m²)','Rain (in)','Peak wind (mph)','Mean wind (mph)'].map(label => `<th scope="col">${label}</th>`).join('')}</tr></thead>
-  <tbody>${supplementalWeather.map(([date, ...values]) => `<tr><th scope="row">${esc(date)}</th>${values.map(value => `<td>${display(value)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>` : ''}
   ${sections.map(s => `<section id="${idFor(s.title)}"><h2>${esc(s.title)}</h2>
     ${s.title === 'Evapotranspiration' ? `<p>Hourly standardized short-crop (grass) reference ET₀. Wind adjusted from ${settings.height} m to 2 m. Calculation uses ${settings.latitude.toFixed(5)}°, ${settings.longitude.toFixed(5)}° and ${settings.elevation} m elevation.</p>` : ''}
     ${s.title.startsWith('Growing Degree') ? '<p>Hourly mean temperature with a 50 °F base and an 86 °F upper cutoff.</p>' : ''}
-    ${s.title === 'Wind Rose' ? windRose(rows, weatherOnly ? 1 / 2.236936292 : .3) : (s.style === 'table' ? '' : chart(s, rows, start, end)) + table(s)}</section>`).join('')}
+    ${s.title === 'Wind Rose' ? windRose(rows, weatherOnly ? 1 / 2.236936292 : .3) : (s.style === 'table' ? '' : weatherChart(s, rows, start, end)) + table(s)}</section>`).join('')}
   </main></html>`;
 }

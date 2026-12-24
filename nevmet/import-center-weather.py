@@ -18,7 +18,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
     args = parser.parse_args()
-    files = sorted(args.folder.glob("Center.*.pdf"))
+    files = sorted(args.folder.rglob("Center.*.pdf"))
     if not files:
         parser.error("No Center PDFs found")
     daily = {}
@@ -33,6 +33,12 @@ def main():
             (3, "Date Total Solar Radiation", (3,)),
             (5, "Date Rain Fall", (4,)),
             (6, "Date Wind Speed Max", (5, 6)),
+            (0, "Date Batt Volt Min", (7, 8)),
+            (1, "Date Enclosure RH", (9,)),
+            (4, "Date RH Min", (10, 11, 12)),
+            (12, "Date Dew Point Min", (13, 14)),
+            (14, "Date Wind Chill Min", (15, 16)),
+            (15, "Date Heat Index Min", (17, 18)),
         ]:
             text = pages[index].extract_text()
             match = re.search(r"(?m)^Report Period: (.+)$", text)
@@ -46,13 +52,13 @@ def main():
                 fields = line.split()
                 if not start <= date <= end or len(fields) != len(slots):
                     raise ValueError(f"{path.name}: unexpected weather row for {date}")
-                row = readings.setdefault(date, [None] * 7)
+                row = readings.setdefault(date, [None] * 19)
                 for slot, value in zip(slots, fields):
                     if re.fullmatch(r"-?\d+(?:\.\d+)?", value):
                         row[slot] = float(value)
         for date, values in readings.items():
             rank = (min(date - start, end - date), end)
-            row = daily.setdefault(date.isoformat(), [None] * 7)
+            row = daily.setdefault(date.isoformat(), [None] * 19)
             for slot, value in enumerate(values):
                 if value is None:
                     continue
@@ -65,7 +71,7 @@ def main():
     output.write_text(json.dumps(daily, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"{len(files)} PDFs, {len(daily)} dates, {len(conflicts)} differences in overlapping values")
     if conflicts:
-        print("Differences by date and metric index:", sorted(conflicts))
+        print("Differences by date and metric index (first 20):", sorted(conflicts)[:20])
 
 
 if __name__ == "__main__":

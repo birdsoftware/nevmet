@@ -125,6 +125,17 @@ function displayValue(key, value) {
   return value;
 }
 
+export function sectionStats({ series, groups }) {
+  return series.map(({ op }, i) => {
+    const xs = groups.map(group => group.cells[i].value).filter(isNumber);
+    if (!xs.length) return [];
+    const avg = mean(xs);
+    return [Math.min(...xs), Math.max(...xs), avg,
+      xs.length > 1 ? Math.sqrt(xs.reduce((sum, x) => sum + (x - avg) ** 2, 0) / (xs.length - 1)) : null,
+      op === 'sum' ? xs.reduce((sum, value) => sum + value, 0) : null];
+  });
+}
+
 export function sectionsFor(rows, start, end, weatherOnly) {
   if (weatherOnly) for (const row of rows) {
     const temp = row.AirTempC_Avg;
@@ -153,14 +164,7 @@ export function sectionsFor(rows, start, end, weatherOnly) {
         return { value: value * factor, count: numbers.length };
       }),
     }));
-    const stats = series.map(({ op }, i) => {
-      const xs = groups.map(group => group.cells[i].value).filter(isNumber);
-      if (!xs.length) return [];
-      const avg = mean(xs);
-      return [Math.min(...xs), Math.max(...xs), avg,
-        xs.length > 1 ? Math.sqrt(xs.reduce((sum, x) => sum + (x - avg) ** 2, 0) / (xs.length - 1)) : null,
-        op === 'sum' ? xs.reduce((sum, value) => sum + value, 0) : null];
-    });
+    const stats = sectionStats({ series, groups });
     return { title, axis, series, style, groups, stats };
   });
 }
