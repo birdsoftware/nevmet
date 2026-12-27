@@ -10,11 +10,13 @@
 .ask-nevmet-body p{margin:.5rem 0}
 .ask-nevmet-body form{display:grid;gap:.5rem;margin:.6rem 0}
 .ask-nevmet-body label{display:grid;gap:.2rem;font-weight:650}
-.ask-nevmet-body select,.ask-nevmet-body input{min-width:0;box-sizing:border-box;width:100%;color:#16352b;background:white;border:1px solid #9ebdae;border-radius:.45rem;padding:.45rem;font:inherit}
+.ask-nevmet-body select,.ask-nevmet-body input,.ask-nevmet-body textarea{min-width:0;box-sizing:border-box;width:100%;color:#16352b;background:white;border:1px solid #9ebdae;border-radius:.45rem;padding:.45rem;font:inherit}
+.ask-nevmet-body textarea{resize:vertical}
 .ask-nevmet-body form button{justify-self:start;border:0;background:#174f3c;color:white;border-radius:.45rem;padding:.4rem .75rem;font:inherit;font-weight:700;cursor:pointer}
 .ask-nevmet-body details{margin:1rem 0 0;padding-top:.65rem;border-top:1px solid #dbe7df}
 .ask-nevmet-body summary{cursor:pointer;font-weight:650}
 .ask-nevmet-response{white-space:pre-wrap;overflow-wrap:anywhere}
 .ask-nevmet-response a{color:#1e6048}
+.ask-nevmet-suggestion{display:block;margin:.4rem 0;padding:.4rem .6rem;text-align:left;border:1px solid #bad1c4;border-radius:.45rem;background:#f3f8f5;color:#174f3c;font:inherit;cursor:pointer}
 .ask-nevmet-launch:focus-visible,.ask-nevmet-dialog :focus-visible{outline:3px solid #3e9b74;outline-offset:2px}
 @media print{.ask-nevmet-launch,.ask-nevmet-dialog{display:none!important}}
