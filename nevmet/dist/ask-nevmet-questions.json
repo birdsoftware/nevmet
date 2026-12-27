@@ -1,0 +1,273 @@
+[
+  {
+    "id": 1,
+    "question": "Do bermudagrass and tall fescue use different amounts of water?",
+    "answer": "Yes. In hot arid summers, an adapted warm-season bermudagrass can generally be maintained with less water than tall fescue. The difference depends on cultivar, season, irrigation management, mowing, nitrogen, and the turf quality you want. Overseeding bermudagrass for winter color changes the yearly comparison.\n\nCompare turf using the same local reference ETo, season, and quality target. Plant water use and the amount your irrigation system must apply are separate quantities.",
+    "sources": [
+      [
+        "Romero and Dukes · U.S. turfgrass crop coefficients",
+        "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
+      ],
+      [
+        "Wynne and Devitt · Tree and turfgrass evapotranspiration",
+        "https://doi.org/10.21273/HORTSCI15027-20"
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What is a leaching fraction, and why does it matter in southern Nevada?",
+    "answer": "Leaching fraction is the share of applied water that drains below the root zone. That drainage carries dissolved salts with it. In an arid landscape, irrigation can add salts while evapotranspiration removes water and leaves most salts behind.\n\nThe required leaching depends on irrigation-water salinity, plant tolerance, drainage, and how evenly the system waters. Poorly drained soil needs assessment first. A single leaching percentage is unsuitable for every landscape.",
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ],
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Can Las Vegas, Palm Springs, and Tucson share irrigation guidance?",
+    "answer": "The same scheduling method can work in all three cities. A regional study found similarities relevant to bermudagrass, but the irrigation depth and timing should use local weather and site conditions. Compare seasonal ETo, rainfall, and frost or dormancy periods, then account for soil, water quality, exposure, and management. Use the study as a starting point when transferring turf guidance across cities.",
+    "sources": [
+      [
+        "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
+        "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=2"
+      ],
+      [
+        "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
+        "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=5"
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Which trees are suitable for southern Nevada?",
+    "answer": "Desert willow is one candidate to evaluate. Match a tree’s mature size, shade, cold tolerance, water needs, and salinity tolerance to the actual planting site. Check overhead and underground space, irrigation coverage, and the water available during establishment. The regional tree guide provides species profiles to compare before buying.",
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=63"
+      ],
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=84"
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What happens to established trees when nearby turf is removed?",
+    "answer": "A tree may have established roots in soil that the lawn sprinklers regularly wet. Removing the turf and turning off its irrigation can dry part of that root zone.\n\nBefore conversion, check where the soil is being wetted and plan separate tree irrigation that reaches established roots. Protect roots during removal and monitor soil moisture and canopy condition after the change. The right layout depends on the tree, soil, and existing irrigation.",
+    "sources": [
+      [
+        "Devitt and Morris · Urban landscape water conservation",
+        "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
+      ],
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "question": "How does irrigation uniformity affect salt distribution and plants?",
+    "answer": "Uniformity depends on system design, pressure, spacing, operation, and maintenance. For sprinklers, compare water caught in containers across the irrigated area. For drip, check discharge at representative emitters and verify that wetting reaches the roots.\n\nDrier parts of a site can receive too little water to leach salts even when average irrigation looks adequate. Correct low-coverage areas before increasing the runtime for the entire zone.",
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ],
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ],
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=10"
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What is reference evapotranspiration (ETo), and how is it used?",
+    "answer": "Reference evapotranspiration, or ETo, estimates the weather-driven water loss from a defined, well-watered grass reference surface. Use ETo from a representative station for the dates you’re scheduling. Multiply it by an appropriate coefficient to estimate plant water demand. Then consider effective rainfall, soil water, and system performance before turning that depth into runtime.\n\nExample: 0.25 inches of ETo × 0.70 = 0.175 inches of estimated plant ET. This is a demand estimate; applied irrigation depends on the site.",
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ],
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ],
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "question": "How should saline-sodic soil be reclaimed?",
+    "answer": "Start with laboratory soil and irrigation-water tests and check whether the soil can drain. Salinity describes dissolved salts; sodicity describes excess exchangeable sodium that can degrade soil structure and infiltration. A reclamation plan may require a soluble calcium source such as gypsum to displace sodium, then adequate drainage and leaching to remove salts. Use a lab-based amendment requirement before choosing a rate. The local collection does not yet have Dale’s original reclamation paper for a study-specific recommendation.",
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=6"
+      ],
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Why can reducing nitrogen fertilizer save landscape water?",
+    "answer": "Excess nitrogen can stimulate growth and increase water demand. Matching fertilizer to the plant’s actual needs can limit unnecessary growth while maintaining acceptable quality. The relationship varies by plant, growth period, and management. Water used under one fertilizer regime should not be generalized to every site, and a universal fertilizer rate is not supported by the current collection.",
+    "sources": [
+      [
+        "Devitt and Morris · Urban landscape water conservation",
+        "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Can you deficit irrigate with reuse water, and for how long?",
+    "answer": "Deficit irrigation can raise root-zone salinity because it reduces the drainage available to carry salts away. Whether a temporary deficit is workable depends on plant tolerance, irrigation-water quality, existing soil salinity, drainage, and the ability to monitor and recover afterward.\n\nThe Ask NevMet source library doesn’t support a safe duration for your site. Before testing a deficit, establish baseline soil and water salinity and monitoring thresholds with a qualified local advisor.",
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ],
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ],
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=11"
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Why does saltcedar invade riparian areas?",
+    "answer": "Saltcedar can establish on moist exposed sediment and persist as conditions dry or become salty. Altered river flows can reduce the recruitment opportunities of native riparian plants. Water use varies with stand density, soil moisture, and water-table depth. Those riparian findings don’t quantify the invasion risk of a particular urban planting.",
+    "sources": [
+      [
+        "Smith et al. · Saltcedar evapotranspiration",
+        "https://archive.org/details/CAT10755469"
+      ],
+      [
+        "Smith et al. · Saltcedar evapotranspiration",
+        "https://archive.org/details/CAT10755469"
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Can carbon isotopes help identify drought-tolerant landscape plants?",
+    "answer": "They can help compare plant water-use behavior when sampling and growing conditions are comparable. A leaf carbon isotope measurement by itself does not establish that a plant will survive drought or perform well at a landscape site. The specific Devitt study on leaf carbon isotope ratios is still missing from the full-text library, so I can’t give a species ranking from it.",
+    "sources": [
+      [
+        "Devitt et al. · Leaf carbon isotope ratios (abstract)",
+        "https://oasis.library.unlv.edu/sls_fac_articles/21/"
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "question": "What happens when a plant’s salinity threshold is exceeded?",
+    "answer": "Above a species-specific salinity threshold, growth or yield can decline as salt makes water harder for roots to take up. Sensitive plants may also show ion injury or lose visual quality. Check which metric the threshold uses. Root-zone soil salinity (ECe) and irrigation-water salinity (ECw) are different measurements. Compare the measured value with a threshold for the same species and outcome.",
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ],
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=7"
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Why avoid spraying reuse water onto tree canopies?",
+    "answer": "When reuse water wets foliage, dissolved salts can remain on the leaves as the water evaporates. Foliar damage depends on water chemistry, the species, and exposure. Direct irrigation toward the root zone and adjust nearby sprinkler arcs to reduce canopy wetting. Keep checking root-zone salinity even where foliage stays dry.",
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=7"
+      ],
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=48"
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Can satellite data help schedule turfgrass irrigation?",
+    "answer": "Satellite observations can help flag zones that may need inspection. Greenness or reflectance alone cannot tell you how much water to apply, because stress may also come from salts, nutrients, shade, or disease. A turf patch can also be smaller than the image pixel. Pair imagery with local ETo, soil or field checks, and irrigation-system measurements before changing schedules.",
+    "sources": [
+      [
+        "Baghzouz et al. · Vegetation phenology and NDVI",
+        "https://doi.org/10.3390/rs2040990"
+      ],
+      [
+        "Baghzouz et al. · Vegetation phenology and NDVI",
+        "https://doi.org/10.3390/rs2040990"
+      ],
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "question": "What are the water and cooling tradeoffs between trees and turfgrass?",
+    "answer": "Trees and turf provide different kinds of cooling and landscape function. A tree can shade people and surfaces while turf can provide a usable surface and cooling from evapotranspiration. Water use depends on the species, canopy or turf area, and management. Compare total site water and shade benefits on the same basis. A result per unit of canopy area doesn’t automatically predict site-wide savings from a turf conversion.",
+    "sources": [
+      [
+        "Wynne and Devitt · Tree and turfgrass evapotranspiration",
+        "https://doi.org/10.21273/HORTSCI15027-20"
+      ],
+      [
+        "Devitt and Morris · Urban landscape water conservation",
+        "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
+      ],
+      [
+        "Saher et al. · Landscape microclimates and irrigation",
+        "https://doi.org/10.3390/hydrology9060104"
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "question": "What is a crop coefficient, and how is it calculated and used?",
+    "answer": "A crop coefficient (Kc) is the ratio of crop evapotranspiration to reference evapotranspiration under the stated conditions: Kc = ETc ÷ ETo. Match the time period, units, and reference basis. Use a coefficient suitable for the species, season, and management, then estimate demand with ETc = Kc × ETo. The resulting depth represents estimated ET demand. Rainfall, soil storage, and irrigation efficiency affect how much water you apply.",
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ],
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ],
+      [
+        "Romero and Dukes · U.S. turfgrass crop coefficients",
+        "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=12"
+      ]
+    ]
+  }
+]

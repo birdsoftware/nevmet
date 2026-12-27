@@ -1,0 +1,20 @@
+.ask-nevmet-launch,.ask-nevmet-dialog{font:16px/1.5 system-ui,sans-serif;color:#16352b}
+.ask-nevmet-launch{position:fixed;z-index:900;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));display:flex;align-items:center;gap:.5rem;border:1px solid #28634e;border-radius:2rem;background:#174f3c;color:white;padding:.72rem 1rem;font-weight:700;box-shadow:0 4px 16px #183e322c;cursor:pointer}
+.ask-nevmet-launch svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.7}
+.ask-nevmet-dialog{box-sizing:border-box;position:fixed;inset:auto max(1rem,env(safe-area-inset-right)) max(1rem,env(safe-area-inset-bottom)) auto;margin:0;width:min(430px,calc(100vw - 2rem));max-height:min(680px,calc(100dvh - 2rem));padding:0;border:1px solid #b8cec2;border-radius:1rem;background:#fff;box-shadow:0 12px 45px #16352b3d;overflow:auto}
+.ask-nevmet-dialog::backdrop{background:#09271c22}
+.ask-nevmet-top{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:#174f3c;color:white;padding:.7rem 1rem}
+.ask-nevmet-top h2{color:white;font-size:1.15rem;margin:0}
+.ask-nevmet-top button{background:transparent;color:white;border:1px solid #ffffff65;border-radius:.45rem;padding:.15rem .6rem;font:inherit;font-size:1.2rem;cursor:pointer}
+.ask-nevmet-body{padding:1rem}
+.ask-nevmet-body p{margin:.5rem 0}
+.ask-nevmet-body form{display:grid;gap:.5rem;margin:.6rem 0}
+.ask-nevmet-body label{display:grid;gap:.2rem;font-weight:650}
+.ask-nevmet-body select,.ask-nevmet-body input{min-width:0;box-sizing:border-box;width:100%;color:#16352b;background:white;border:1px solid #9ebdae;border-radius:.45rem;padding:.45rem;font:inherit}
+.ask-nevmet-body form button{justify-self:start;border:0;background:#174f3c;color:white;border-radius:.45rem;padding:.4rem .75rem;font:inherit;font-weight:700;cursor:pointer}
+.ask-nevmet-body details{margin:1rem 0 0;padding-top:.65rem;border-top:1px solid #dbe7df}
+.ask-nevmet-body summary{cursor:pointer;font-weight:650}
+.ask-nevmet-response{white-space:pre-wrap;overflow-wrap:anywhere}
+.ask-nevmet-response a{color:#1e6048}
+.ask-nevmet-launch:focus-visible,.ask-nevmet-dialog :focus-visible{outline:3px solid #3e9b74;outline-offset:2px}
+@media print{.ask-nevmet-launch,.ask-nevmet-dialog{display:none!important}}
