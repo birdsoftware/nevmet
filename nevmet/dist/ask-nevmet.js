@@ -29,6 +29,14 @@ dialog.innerHTML = `
       <button>Show answer</button>
     </form>
     <div class="ask-nevmet-response" data-answer aria-live="polite"></div>
+    <details data-library>
+      <summary>Browse all questions</summary>
+      <label>Search the question library<input data-library-search type="search"></label>
+      <p data-library-count aria-live="polite"></p>
+      <div data-library-results></div>
+      <button type="button" data-library-more>Show more questions</button>
+      <div class="ask-nevmet-response" data-library-answer aria-live="polite"></div>
+    </details>
     <details data-stations>
       <summary>Look up station data</summary>
       <form data-archive>
@@ -75,12 +83,54 @@ function display(target, message, links = []) {
 const questionForm = dialog.querySelector('[data-question]');
 const customForm = dialog.querySelector('[data-custom-question]');
 const answer = dialog.querySelector('[data-answer]');
+const library = dialog.querySelector('[data-library]');
+const librarySearch = dialog.querySelector('[data-library-search]');
+const libraryResults = dialog.querySelector('[data-library-results]');
+const libraryAnswer = dialog.querySelector('[data-library-answer]');
+const libraryCount = dialog.querySelector('[data-library-count]');
+const libraryMore = dialog.querySelector('[data-library-more]');
+let resultLimit = 12;
+
+function questionButton(item, target) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'ask-nevmet-suggestion';
+  button.textContent = item.question;
+  button.addEventListener('click', () => display(target, item.question + '\n\n' + item.answer, item.sources));
+  return button;
+}
+
+function refreshLibrary() {
+  const terms = librarySearch.value.toLowerCase().trim().split(/\s+/);
+  const results = questions?.filter(item => {
+    const searchable = [item.question, item.category, ...(item.keywords ?? [])].join(' ').toLowerCase();
+    return terms.every(term => searchable.includes(term));
+  }) ?? [];
+  libraryCount.textContent = questions ? `${results.length} of ${questions.length} questions` : 'Loading questions…';
+  libraryResults.replaceChildren(...results.slice(0, resultLimit).map(item => questionButton(item, libraryAnswer)));
+  libraryMore.hidden = results.length <= resultLimit;
+}
+
+library.addEventListener('toggle', () => { if (library.open) refreshLibrary(); });
+librarySearch.addEventListener('input', () => {
+  resultLimit = 12;
+  libraryAnswer.replaceChildren();
+  refreshLibrary();
+});
+libraryMore.addEventListener('click', () => {
+  resultLimit += 12;
+  refreshLibrary();
+});
 launcher.addEventListener('click', async () => {
   const currentVisit = ++visit;
   for (const form of dialog.querySelectorAll('form')) form.reset();
   answer.replaceChildren();
   reading.replaceChildren();
   stationSection.open = false;
+  library.open = false;
+  librarySearch.value = '';
+  resultLimit = 12;
+  libraryAnswer.replaceChildren();
   dialog.showModal();
   dialog.scrollTop = 0;
   if (questions) return;
@@ -90,7 +140,8 @@ launcher.addEventListener('click', async () => {
     const items = await questionsRequest;
     if (!questions) {
       questions = items;
-      questionForm.elements.question.append(...questions.map(item => new Option(item.question, item.id)));
+      questionForm.elements.question.append(...questions.slice(0, 17).map(item => new Option(item.question, item.id)));
+      if (library.open) refreshLibrary();
     }
     if (currentVisit === visit && dialog.open) answer.replaceChildren();
   } catch (error) {
@@ -120,12 +171,7 @@ customForm.addEventListener('submit', event => {
   }
   display(answer, 'I couldn’t confidently match that question. Try adding a plant, irrigation method, or condition.');
   for (const item of match.suggestions) {
-    const suggestion = document.createElement('button');
-    suggestion.type = 'button';
-    suggestion.className = 'ask-nevmet-suggestion';
-    suggestion.textContent = item.question;
-    suggestion.addEventListener('click', () => display(answer, item.answer, item.sources));
-    answer.append(suggestion);
+    answer.append(questionButton(item, answer));
   }
 });
 
