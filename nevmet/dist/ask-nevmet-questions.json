@@ -269,5 +269,2933 @@
         "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=12"
       ]
     ]
+  },
+  {
+    "id": 18,
+    "category": "Turfgrass",
+    "question": "Why does overseeding bermudagrass affect its annual water use?",
+    "answer": "Overseeding adds an actively growing cool-season cover during part of the year when bermudagrass would otherwise be dormant. Compare total seasonal water use for overseeded and non-overseeded turf separately.",
+    "keywords": [
+      "winter ryegrass",
+      "overseed bermuda"
+    ],
+    "sources": [
+      [
+        "Romero and Dukes · U.S. turfgrass crop coefficients",
+        "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "category": "Turfgrass",
+    "question": "Can I use one turf crop coefficient for the whole year?",
+    "answer": "Use seasonal or monthly coefficients where available. Annual averages can hide summer peaks and winter dormancy, and they can distort a weekly schedule.",
+    "keywords": [
+      "annual coefficient",
+      "monthly kc"
+    ],
+    "sources": [
+      [
+        "Romero and Dukes · U.S. turfgrass crop coefficients",
+        "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "category": "Turfgrass",
+    "question": "Is tall fescue active in cool weather when Bermuda is dormant?",
+    "answer": "Tall fescue is a cool-season grass. Bermudagrass slows and can go dormant with cold weather. Their relative irrigation needs depend on which species is active and on the weather and desired condition.",
+    "keywords": [
+      "winter dormancy",
+      "cool weather growth"
+    ],
+    "sources": [
+      [
+        "Wynne and Devitt · Tree and turfgrass evapotranspiration",
+        "https://doi.org/10.21273/HORTSCI15027-20"
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "category": "Turfgrass",
+    "question": "Why can the same turf species have different published Kc values?",
+    "answer": "Cultivar, weather, growth stage and management can all affect ET. Also check that the studies used the same ETo reference and measured comparable turf conditions before comparing their coefficients.",
+    "keywords": [
+      "different published kc",
+      "management effect"
+    ],
+    "sources": [
+      [
+        "Romero and Dukes · U.S. turfgrass crop coefficients",
+        "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "category": "Turfgrass",
+    "question": "Can turf type alone tell me my annual water bill?",
+    "answer": "Species affects potential water demand. Annual applied water also depends on irrigated area, season, overseeding, rainfall, runtime and system losses. Use those inputs and local rates to calculate a bill.",
+    "keywords": [
+      "turf water bill",
+      "annual cost"
+    ],
+    "sources": [
+      [
+        "Wynne and Devitt · Tree and turfgrass evapotranspiration",
+        "https://doi.org/10.21273/HORTSCI15027-20"
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "category": "Turfgrass",
+    "question": "Can I compare a low-maintenance park lawn with a golf green?",
+    "answer": "Compare sites with the same intended turf quality and use. Golf greens and park lawns can differ in species, mowing, fertilizer and irrigation, even in the same climate.",
+    "keywords": [
+      "park lawn golf green",
+      "turf quality target"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=63"
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "category": "Turfgrass",
+    "question": "How should I choose between measured turf water use and a published Kc?",
+    "answer": "Use good site measurements if they represent your turf and management. A published coefficient is a starting estimate when measurements are unavailable. Compare the resulting demand with site observations and adjust as needed.",
+    "keywords": [
+      "measured turf et",
+      "published coefficient"
+    ],
+    "sources": [
+      [
+        "Romero and Dukes · U.S. turfgrass crop coefficients",
+        "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "category": "Turfgrass",
+    "question": "Does a summer crop coefficient apply to newly seeded turf?",
+    "answer": "Coefficients measured on established turf describe that cover and management. During establishment, wetting frequency and exposed soil differ. Use establishment guidance and check moisture near the seed.",
+    "keywords": [
+      "new seedlings",
+      "established turf coefficient"
+    ],
+    "sources": [
+      [
+        "Romero and Dukes · U.S. turfgrass crop coefficients",
+        "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "category": "Turfgrass",
+    "question": "Is a crop coefficient a fixed property of a turf cultivar?",
+    "answer": "A cultivar can have different coefficients across seasons and management conditions. Use values from conditions that resemble the site and document the reference ET basis.",
+    "keywords": [
+      "fixed cultivar coefficient",
+      "kc variability"
+    ],
+    "sources": [
+      [
+        "Romero and Dukes · U.S. turfgrass crop coefficients",
+        "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "category": "Turfgrass",
+    "question": "Should I compare Bermuda and fescue per square foot or for the whole yard?",
+    "answer": "Compare ET depth or volume per unit area to isolate the turf comparison. Multiply by the actual area to compare whole-yard volumes.",
+    "keywords": [
+      "per square foot",
+      "equal turf area"
+    ],
+    "sources": [
+      [
+        "Wynne and Devitt · Tree and turfgrass evapotranspiration",
+        "https://doi.org/10.21273/HORTSCI15027-20"
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "category": "Turfgrass",
+    "question": "What is an irrigation hydrozone for turf?",
+    "answer": "A hydrozone groups plants with similar needs and exposure on the same schedule. Give turf its own zone when its root depth, watering frequency or application method differs from nearby trees or shrubs.",
+    "keywords": [
+      "hydrozone",
+      "separate lawn zone"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=63"
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "category": "Turfgrass",
+    "question": "How can I compare turf studies done under different mowing and fertility regimes?",
+    "answer": "Record mowing, fertility, cultivar, season and turf quality. Compare coefficients based on the same reference and separate experiments on vigorous turf from those on lower-input turf.",
+    "keywords": [
+      "mowing fertility studies",
+      "compare turf experiments"
+    ],
+    "sources": [
+      [
+        "Romero and Dukes · U.S. turfgrass crop coefficients",
+        "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "category": "Turfgrass",
+    "question": "How do I check whether a discolored lawn patch is getting water?",
+    "answer": "Compare catch-can depths in the patch and nearby healthy turf and inspect sprinkler overlap. Check soil moisture as well. Discoloration can have causes other than dryness.",
+    "keywords": [
+      "brown patch",
+      "dry lawn spot"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "category": "Turfgrass",
+    "question": "Why does the appearance I want affect the lawn’s water requirement?",
+    "answer": "The water needed to maintain a very green, actively growing surface can differ from the amount needed to maintain acceptable function or survival. Decide the quality target before comparing schedules.",
+    "keywords": [
+      "turf appearance",
+      "acceptable color"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=63"
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "category": "Turfgrass",
+    "question": "Can the same sprinkler schedule serve sunny turf and turf in shade?",
+    "answer": "Light, heat and exposure can change water demand. Check moisture in both areas and use separate schedules when a shared zone routinely leaves one dry or overly wet.",
+    "keywords": [
+      "sunny shaded turf",
+      "shade zone"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "category": "Evapotranspiration",
+    "question": "How do I convert ETo from millimeters to inches?",
+    "answer": "Divide millimeters by 25.4. Keep the same depth unit for ETo, estimated plant ET and rainfall before subtracting or comparing them.",
+    "keywords": [
+      "mm to inches",
+      "eto units"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "category": "Evapotranspiration",
+    "question": "How do I convert inches of irrigation to gallons?",
+    "answer": "Multiply depth in inches by area in square feet and by approximately 0.623. For example, 1 inch over 100 square feet is about 62 gallons.",
+    "keywords": [
+      "inches gallons area",
+      "irrigation volume"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "category": "Evapotranspiration",
+    "question": "How do I calculate weekly ETo from daily station data?",
+    "answer": "Add the daily ETo depths for the same station and week. Track missing days separately. A sum of six recorded days is a partial total.",
+    "keywords": [
+      "sum daily eto",
+      "weekly eto"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "category": "Evapotranspiration",
+    "question": "How do I average ETo across multiple days?",
+    "answer": "Divide the sum of available daily ETo by the number of observed days. Report the observation count. The mean is a daily rate, whereas the sum is a period depth.",
+    "keywords": [
+      "average daily eto",
+      "mean eto"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "category": "Evapotranspiration",
+    "question": "What is the difference between ETo and ETc?",
+    "answer": "ETo estimates weather-driven loss from a defined reference surface. ETc estimates crop water use under specified crop conditions and is commonly calculated as ETo multiplied by Kc.",
+    "keywords": [
+      "eto vs etc",
+      "reference crop et"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "category": "Evapotranspiration",
+    "question": "What is the difference between crop ET and actual ET under stress?",
+    "answer": "Standard crop ET describes a crop under defined conditions without water stress. Actual ET can be lower when the plant cannot obtain enough water or when salinity limits uptake.",
+    "keywords": [
+      "actual et stress",
+      "etc adjusted"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "category": "Evapotranspiration",
+    "question": "What is net irrigation requirement?",
+    "answer": "Net irrigation is the water that needs to reach the root zone after accounting for effective rainfall and usable stored water. The amount applied at the valve may be higher because application is imperfect.",
+    "keywords": [
+      "net irrigation depth",
+      "effective rain subtraction"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "category": "Evapotranspiration",
+    "question": "What is effective rainfall?",
+    "answer": "Effective rainfall is the share of rain that can contribute to the plant’s root-zone water supply. Water that runs off or drains below the root zone is unavailable for later plant uptake.",
+    "keywords": [
+      "effective precipitation",
+      "usable rain"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 41,
+    "category": "Evapotranspiration",
+    "question": "Do I subtract all the rain measured at the station?",
+    "answer": "Use an estimate of effective rainfall at the property. A distant gauge may miss a local storm, and runoff or deep drainage can reduce the amount retained near the roots.",
+    "keywords": [
+      "subtract rainfall",
+      "rain gauge credit"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "category": "Evapotranspiration",
+    "question": "Does a windy day change reference ET?",
+    "answer": "Wind affects vapor transport away from the reference surface. Along with radiation, temperature and humidity, it is an input to standardized ETo calculations.",
+    "keywords": [
+      "wind effect eto",
+      "wind evaporation"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 43,
+    "category": "Evapotranspiration",
+    "question": "Why can two equally hot days have different ETo?",
+    "answer": "ET depends on more than temperature. Radiation, humidity and wind can differ even when two days have the same high temperature.",
+    "keywords": [
+      "same temperature different eto",
+      "humidity radiation"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "category": "Evapotranspiration",
+    "question": "Does high humidity change reference ET?",
+    "answer": "Higher humidity can reduce the vapor-pressure difference driving evaporation when other conditions are held constant. Interpret humidity together with radiation, wind and temperature.",
+    "keywords": [
+      "humidity effect eto",
+      "vapor deficit"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 45,
+    "category": "Evapotranspiration",
+    "question": "Why does shade matter when I use a weather station’s ETo?",
+    "answer": "The station estimates ET for a reference surface under its exposure. A shaded or sheltered planting can have different radiation and wind. Use site observations and an appropriate adjustment.",
+    "keywords": [
+      "shade eto",
+      "sheltered site reference"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "category": "Evapotranspiration",
+    "question": "Should I combine grass-reference ETo with an alfalfa-based coefficient?",
+    "answer": "Use a coefficient calibrated to the same reference surface as the ET value. Mixing grass and alfalfa bases can bias the estimate because the reference depths differ.",
+    "keywords": [
+      "grass alfalfa reference",
+      "short tall reference"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "category": "Evapotranspiration",
+    "question": "Can I apply a monthly crop coefficient to every January day?",
+    "answer": "You can use a representative January coefficient with daily ETo as an approximation if growth conditions are similar during that month. Mark unusual dormancy, overseeding or transitions separately.",
+    "keywords": [
+      "monthly kc daily",
+      "stable coefficient interval"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 48,
+    "category": "Evapotranspiration",
+    "question": "How do I combine different daily crop coefficients into a monthly demand?",
+    "answer": "Calculate each day’s ETo multiplied by its coefficient, then sum those daily depths. A simple mean coefficient can bias the result if it changes with weather or growing stage.",
+    "keywords": [
+      "daily kc weighted",
+      "monthly etc sum"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "category": "Evapotranspiration",
+    "question": "How do I handle missing weather inputs when estimating ETo?",
+    "answer": "Check which inputs are missing and whether a documented estimate or representative nearby station is available. Flag estimates and avoid presenting them as measured values.",
+    "keywords": [
+      "missing inputs eto",
+      "incomplete weather record"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "category": "Evapotranspiration",
+    "question": "What does crop water demand mean in a station report?",
+    "answer": "Treat the value as the estimated water demand for the report’s assumptions. Check the stated coefficient, units and date range before using it to schedule a specific landscape.",
+    "keywords": [
+      "crop water need report",
+      "demand versus schedule"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 51,
+    "category": "Irrigation equipment and scheduling",
+    "question": "How do I run a catch-can test on my lawn?",
+    "answer": "Place identical containers across the zone, run the sprinklers for a known interval and measure the collected depth in each. Use the average to estimate application rate and compare locations for coverage.",
+    "keywords": [
+      "catch cans procedure",
+      "sprinkler audit"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 52,
+    "category": "Irrigation equipment and scheduling",
+    "question": "How do I calculate sprinkler application rate from catch cans?",
+    "answer": "Divide the average collected depth by the test duration in hours. For example, 0.2 inches in 15 minutes gives an average application rate of 0.8 inches per hour.",
+    "keywords": [
+      "precipitation rate",
+      "depth minutes test"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 53,
+    "category": "Irrigation equipment and scheduling",
+    "question": "How do I convert a target sprinkler depth to minutes?",
+    "answer": "Divide the target applied depth by the sprinkler rate in inches per hour, then multiply by 60. A 0.25-inch target at 0.75 inches per hour takes 20 minutes.",
+    "keywords": [
+      "runtime formula",
+      "minutes from irrigation depth"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 54,
+    "category": "Irrigation equipment and scheduling",
+    "question": "What does lower-quarter distribution uniformity mean?",
+    "answer": "It compares the average catch depth in the driest quarter of test locations with the overall average. A smaller ratio indicates that the driest locations receive less water than the zone average.",
+    "keywords": [
+      "lower quarter du",
+      "driest 25 percent"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 55,
+    "category": "Irrigation equipment and scheduling",
+    "question": "How is irrigation efficiency different from distribution uniformity?",
+    "answer": "Efficiency concerns how much applied water benefits the intended root zone. Uniformity concerns how evenly it is distributed. A system can distribute water evenly and still lose water to runoff or excess runtime.",
+    "keywords": [
+      "efficiency vs uniformity",
+      "losses versus evenness"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 56,
+    "category": "Irrigation equipment and scheduling",
+    "question": "What is cycle-and-soak irrigation?",
+    "answer": "Divide one watering event into shorter runs with pauses for infiltration. Keep the intended total runtime and check whether the pauses reduce runoff on the site.",
+    "keywords": [
+      "cycle soak",
+      "split runtime runoff"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 57,
+    "category": "Irrigation equipment and scheduling",
+    "question": "What should I do if water runs down the sidewalk before the lawn is wet?",
+    "answer": "Adjust sprinkler aim and stop before runoff begins. Shorter cycles with soak intervals can help. Check whether compaction, slope or an application rate higher than infiltration is contributing.",
+    "keywords": [
+      "sidewalk runoff",
+      "slope runoff"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 58,
+    "category": "Irrigation equipment and scheduling",
+    "question": "Can I use a catch-can result from a windy day?",
+    "answer": "Wind can alter spray patterns and distort the estimate. Test under representative conditions and note the wind. If practical, repeat under calmer conditions to distinguish drift from equipment problems.",
+    "keywords": [
+      "windy catch can",
+      "sprinkler drift audit"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 59,
+    "category": "Irrigation equipment and scheduling",
+    "question": "Why should sprinkler heads in one zone have compatible application rates?",
+    "answer": "Heads that apply water at different rates can cause one area to receive more depth during the same runtime. Check nozzle choices and actual catch depths before assigning a common schedule.",
+    "keywords": [
+      "matched precipitation",
+      "mix spray rotors"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 60,
+    "category": "Irrigation equipment and scheduling",
+    "question": "Should I lengthen the runtime if one corner stays dry?",
+    "answer": "Check the dry corner for blocked heads, poor overlap or low pressure first. A longer zone runtime may overwater the better-covered areas without repairing the distribution problem.",
+    "keywords": [
+      "one corner dry",
+      "adjust runtime uneven"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 61,
+    "category": "Irrigation equipment and scheduling",
+    "question": "How do I estimate the output of a drip emitter?",
+    "answer": "Collect discharge for a measured time and convert it to gallons per hour. Check several emitters and compare their output, especially at the ends of lines.",
+    "keywords": [
+      "measure drip emitter flow",
+      "container emitter"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 62,
+    "category": "Irrigation equipment and scheduling",
+    "question": "How do I calculate a drip irrigation runtime from gallons needed?",
+    "answer": "Add the working emitters’ flow rates in gallons per hour. Divide the target gallons for the zone by that combined rate to estimate hours, and verify that the water wets the intended rooting area.",
+    "keywords": [
+      "drip gallons runtime",
+      "gph calculation"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 63,
+    "category": "Irrigation equipment and scheduling",
+    "question": "Why can drip irrigation still leave part of a tree’s root zone dry?",
+    "answer": "Individual emitters wet limited areas, and the shape of that wetting depends on the soil and runtime. Inspect moisture between emitters and expand coverage as roots spread.",
+    "keywords": [
+      "drip wetting pattern",
+      "dry tree roots"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 64,
+    "category": "Irrigation equipment and scheduling",
+    "question": "How can I tell if my sprinklers are misting because of pressure?",
+    "answer": "Observe the heads while operating and check pressure against the manufacturer’s range. Fine mist can drift away and reduce coverage. Verify the result with a catch-can test after adjusting.",
+    "keywords": [
+      "sprinkler misting",
+      "pressure runoff"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 65,
+    "category": "Irrigation equipment and scheduling",
+    "question": "Why should trees and turf have separate irrigation controls?",
+    "answer": "Separate controls let you adjust timing, depth and wetting area for different root systems and plant needs. This is especially important when a tree later loses access to lawn irrigation.",
+    "keywords": [
+      "separate valves trees turf",
+      "irrigation zones"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 66,
+    "category": "Irrigation equipment and scheduling",
+    "question": "How should I adjust an irrigation schedule after changing equipment?",
+    "answer": "Measure the new application rate and coverage and recalculate runtime for the desired depth. Recheck the soil response and compare actual water use with the old schedule.",
+    "keywords": [
+      "new nozzles",
+      "recalibrate schedule"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=63"
+      ]
+    ]
+  },
+  {
+    "id": 67,
+    "category": "Irrigation equipment and scheduling",
+    "question": "How can I tell whether irrigation reached the intended rooting depth?",
+    "answer": "Use a soil probe or inspect a small section after irrigation to see where the moist layer ends. Check multiple spots because the wetting pattern varies across a zone.",
+    "keywords": [
+      "probe wetting depth",
+      "soil moisture check"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 68,
+    "category": "Soil and drainage",
+    "question": "What is the difference between saline soil and sodic soil?",
+    "answer": "Salinity refers to dissolved salts. Sodicity refers to excess exchangeable sodium associated with soil structure and infiltration problems. Soil can have either condition or both.",
+    "keywords": [
+      "saline versus sodic",
+      "salt versus sodium"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 69,
+    "category": "Soil and drainage",
+    "question": "What is soil electrical conductivity ECe?",
+    "answer": "ECe is the conductivity of a saturated soil paste extract, used to estimate root-zone salinity. Match this test method to the plant tolerance reference you use.",
+    "keywords": [
+      "soil ece",
+      "saturation extract"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 70,
+    "category": "Soil and drainage",
+    "question": "What is irrigation-water conductivity ECw?",
+    "answer": "ECw measures the electrical conductivity of irrigation water. It is an indicator of dissolved salts in the applied water and differs from a root-zone soil measurement.",
+    "keywords": [
+      "water ecw",
+      "irrigation water conductivity"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 71,
+    "category": "Soil and drainage",
+    "question": "What does sodium adsorption ratio measure?",
+    "answer": "SAR describes sodium relative to calcium and magnesium in a water or soil extract. Use it with salinity and soil properties when evaluating infiltration risk.",
+    "keywords": [
+      "sodium adsorption ratio",
+      "sar"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 72,
+    "category": "Soil and drainage",
+    "question": "Why can good drainage matter more than adding more water?",
+    "answer": "Leaching requires water to move through and below the root zone. If drainage is poor, adding water can cause saturation without removing much salt.",
+    "keywords": [
+      "drainage first",
+      "waterlogged reclamation"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 73,
+    "category": "Soil and drainage",
+    "question": "What information should I obtain before applying gypsum?",
+    "answer": "Obtain soil salinity and sodicity tests, soil texture, irrigation-water chemistry and drainage information. Use a lab-based gypsum requirement before choosing an amendment rate.",
+    "keywords": [
+      "gypsum test",
+      "amendment rate lab"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "category": "Soil and drainage",
+    "question": "When is gypsum used for sodium problems?",
+    "answer": "Gypsum supplies calcium that can displace exchangeable sodium where treatment is warranted. The displaced salts and sodium still need a drainage path out of the root zone.",
+    "keywords": [
+      "gypsum role",
+      "calcium displacement"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 75,
+    "category": "Soil and drainage",
+    "question": "Is gypsum always needed to reclaim saline soil?",
+    "answer": "A saline soil may need leaching and adequate drainage without a sodium amendment. Test for sodicity and assess calcium availability and water quality before deciding.",
+    "keywords": [
+      "gypsum saline only",
+      "amendment necessary"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 76,
+    "category": "Soil and drainage",
+    "question": "Why can a soil surface seal when sodium is high?",
+    "answer": "Excess sodium can promote clay dispersion, which can block pores and reduce infiltration. Evaluate sodium, salinity and texture together before prescribing a treatment.",
+    "keywords": [
+      "soil surface sealing",
+      "clay dispersion"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 77,
+    "category": "Soil and drainage",
+    "question": "How do I collect a baseline soil salinity sample?",
+    "answer": "Use a laboratory’s protocol, sample representative locations and record depth. Keep dry spots and well-watered areas separate if the goal is to investigate spatial variability.",
+    "keywords": [
+      "baseline sample",
+      "soil ec sampling"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 78,
+    "category": "Soil and drainage",
+    "question": "Should I sample one depth or several depths for salt buildup?",
+    "answer": "Take samples at more than one depth when you need to see where salts accumulate. Interpret the profile relative to the plant’s active roots and the irrigation wetting pattern.",
+    "keywords": [
+      "soil sample depths",
+      "salinity profile"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 79,
+    "category": "Soil and drainage",
+    "question": "Can a shallow water table add salt to the root zone?",
+    "answer": "Salts can move upward with capillary water from a shallow saline water table. Evaporation can concentrate them near the surface. Assess the water table and drainage as part of the diagnosis.",
+    "keywords": [
+      "shallow groundwater salt",
+      "capillary rise"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 80,
+    "category": "Soil and drainage",
+    "question": "What should I monitor after starting a soil reclamation program?",
+    "answer": "Track soil salinity, sodicity where relevant, infiltration, plant response and irrigation-water chemistry. Repeat sampling at comparable locations and depths.",
+    "keywords": [
+      "monitor reclamation",
+      "retest soil"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 81,
+    "category": "Soil and drainage",
+    "question": "Why can sandy and clay soils need different irrigation schedules?",
+    "answer": "Sandy soils and clay soils differ in infiltration and water storage. Adjust application rate and timing for the actual soil and check how deeply the water moves.",
+    "keywords": [
+      "sand clay water",
+      "soil texture schedule"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 82,
+    "category": "Soil and drainage",
+    "question": "What is the difference between drainage and surface runoff?",
+    "answer": "Runoff leaves across the surface. Drainage moves below the root zone and can carry salts out of it. Water lost as runoff does not perform root-zone leaching.",
+    "keywords": [
+      "runoff vs drainage",
+      "surface water pathway"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 83,
+    "category": "Soil and drainage",
+    "question": "Does a white crust prove that soil is sodic?",
+    "answer": "A crust is a clue that salts may be accumulating. It cannot identify sodicity or the depth of the problem. Test the soil and irrigation water to diagnose the condition.",
+    "keywords": [
+      "white crust",
+      "visible salt diagnosis"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 84,
+    "category": "Soil and drainage",
+    "question": "How can compaction affect tree irrigation?",
+    "answer": "Compacted soil can limit water movement and root development. Check whether irrigation ponds or runs off and whether the root zone is moist at the intended depth.",
+    "keywords": [
+      "compacted soil tree",
+      "infiltration roots"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 85,
+    "category": "Salinity",
+    "question": "Why do salts build up when irrigation water evaporates?",
+    "answer": "Evaporation removes water and leaves most dissolved salts behind. Repeated irrigation can add salts faster than they leave unless enough water drains below the roots.",
+    "keywords": [
+      "evaporation leaves salt",
+      "salt accumulation"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 86,
+    "category": "Salinity",
+    "question": "Why can the driest sprinkler spots also be the saltiest?",
+    "answer": "Drier spots may receive too little irrigation for plant uptake and drainage. Less percolation means less salt is removed, even if the zone-average applied depth seems adequate.",
+    "keywords": [
+      "dry spots salty",
+      "uneven leaching"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 87,
+    "category": "Salinity",
+    "question": "Can one soil sample identify salty areas across a fairway?",
+    "answer": "A single sample cannot show spatial variation. Sample across different coverage and drainage conditions, mark locations and depths, and compare them over time.",
+    "keywords": [
+      "fairway salinity map",
+      "spatial variability"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 88,
+    "category": "Salinity",
+    "question": "Can rainfall help flush salts out of turf soils?",
+    "answer": "Rain can contribute to leaching if it infiltrates and moves below the active root zone. Light rain that only wets the surface may redistribute salts without removing them.",
+    "keywords": [
+      "rain flush salts",
+      "rainfall leaching"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 89,
+    "category": "Salinity",
+    "question": "Is the leaching fraction the same as a leaching requirement?",
+    "answer": "The fraction describes the share of applied water that actually drains below the root zone. The requirement estimates how much leaching is needed for a particular water quality and plant tolerance.",
+    "keywords": [
+      "lf versus lr",
+      "actual target leaching"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 90,
+    "category": "Salinity",
+    "question": "How do I calculate leaching fraction from measured applied water and drainage?",
+    "answer": "Divide drained volume or depth by applied volume or depth over the same area and time. For example, 0.1 inches of drainage from 1 inch applied is a fraction of 0.10.",
+    "keywords": [
+      "calculate leaching fraction",
+      "drainage divided applied"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 91,
+    "category": "Salinity",
+    "question": "Does a leaching fraction of 0.15 mean adding exactly 15 percent to ET?",
+    "answer": "In a simplified balance with no rain, storage change or other losses, apply ET divided by 1 minus the desired fraction. At 0.15 that is about 1.18 times ET. Field conditions can change the calculation.",
+    "keywords": [
+      "leaching fraction 0.15",
+      "divide by one minus lf"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 92,
+    "category": "Salinity",
+    "question": "Should I increase watering everywhere if one soil sample is salty?",
+    "answer": "Determine whether the high reading is localized and check coverage and drainage. Target the underlying problem before increasing irrigation across the entire site.",
+    "keywords": [
+      "one saline sample",
+      "zone wide leaching"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 93,
+    "category": "Salinity",
+    "question": "Why is testing soil better than relying on leaf burn to detect salinity?",
+    "answer": "Leaf burn has several possible causes. Soil and water tests quantify salinity directly and help separate root-zone stress from foliar exposure or other problems.",
+    "keywords": [
+      "leaf burn diagnostic",
+      "soil test salinity"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 94,
+    "category": "Salinity",
+    "question": "Why can salinity stress persist even when soil feels moist?",
+    "answer": "Dissolved salts lower the ability of roots to extract water. A moist soil can still restrict uptake if the root-zone salinity is high.",
+    "keywords": [
+      "wet soil salt stress",
+      "osmotic stress"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 95,
+    "category": "Salinity",
+    "question": "Does a species with a high salt tolerance need no monitoring?",
+    "answer": "Salt tolerance reduces risk within a defined range. Monitor soil and water quality because salt accumulation and management changes can still push a site beyond acceptable conditions.",
+    "keywords": [
+      "salt tolerant monitor",
+      "tolerant turf salt"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 96,
+    "category": "Salinity",
+    "question": "Can I compare plant thresholds reported as ECw and ECe directly?",
+    "answer": "No direct comparison is valid without context. ECw is irrigation water and ECe is the soil extract. Their relationship depends on water movement, salt accumulation and management.",
+    "keywords": [
+      "ecw vs ece thresholds",
+      "water soil units"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 97,
+    "category": "Salinity",
+    "question": "Why track salinity at the same depth over time?",
+    "answer": "Salt levels can vary with depth. Consistent depths and similar timing make it easier to distinguish a real trend from a change in sampling method.",
+    "keywords": [
+      "consistent sampling depth",
+      "salinity trend"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 98,
+    "category": "Salinity",
+    "question": "What can make a soil salinity trend look misleading?",
+    "answer": "Changes in location, depth, test method, irrigation and recent rainfall can shift readings. Record those conditions and compare like with like.",
+    "keywords": [
+      "sampling confounder",
+      "false salinity trend"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 99,
+    "category": "Salinity",
+    "question": "How should I compare irrigation sources with similar total salinity?",
+    "answer": "Compare sodium, chloride and other relevant ions as well as total conductivity. Two waters with similar EC can differ in their infiltration or foliar effects.",
+    "keywords": [
+      "same ec different ions",
+      "water source compare"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 100,
+    "category": "Salinity",
+    "question": "What should I include in a salinity monitoring log?",
+    "answer": "Record date, sampling location and depth, lab method, soil and water salinity, recent irrigation and rainfall, and visible plant response. These details make trends interpretable.",
+    "keywords": [
+      "salinity log",
+      "monitoring fields"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 101,
+    "category": "Salinity",
+    "question": "Can flushing salts help if the soil cannot infiltrate water?",
+    "answer": "Leaching water needs to enter and pass through the soil. Investigate poor infiltration and drainage before increasing applied water. Soil sodicity and compaction can require different responses.",
+    "keywords": [
+      "leaching without infiltration",
+      "permeability issue"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 102,
+    "category": "Salinity",
+    "question": "Is salt buildup at the edge of a drip wetting pattern possible?",
+    "answer": "Water moving outward can carry salts toward the margins of the wetted zone. Verify the root zone and wetting pattern when interpreting local soil samples.",
+    "keywords": [
+      "drip edge salt",
+      "wetting front"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 103,
+    "category": "Recycled water",
+    "question": "What should I test before switching a golf course to recycled water?",
+    "answer": "Establish baseline water chemistry, soil salinity and sodicity where relevant, turf condition, and drainage. Use repeat measurements to see how the site responds after the change.",
+    "keywords": [
+      "recycled water baseline",
+      "transition testing"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 104,
+    "category": "Recycled water",
+    "question": "Why should reclaimed-water quality be checked repeatedly?",
+    "answer": "Water quality can vary. Repeated measurements help identify changes in salinity and relevant ions before a single sample is relied on as a long-term baseline.",
+    "keywords": [
+      "reuse quality changes",
+      "sample water over time"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 105,
+    "category": "Recycled water",
+    "question": "How can recycled water affect fertilizer planning?",
+    "answer": "If recycled water supplies nitrogen, account for it in the nutrient budget. Use measured concentrations and applied volume rather than assuming a fixed credit.",
+    "keywords": [
+      "reuse nitrogen input",
+      "fertilizer credit"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 106,
+    "category": "Recycled water",
+    "question": "How do I estimate nitrogen delivered in irrigation water?",
+    "answer": "Multiply nitrogen concentration in milligrams per liter by applied liters to get milligrams delivered. Divide by one million for kilograms and report the irrigated area and period.",
+    "keywords": [
+      "nitrogen loading calculation",
+      "mg per liter volume"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 107,
+    "category": "Recycled water",
+    "question": "What is the difference between salt injury to foliage and roots?",
+    "answer": "Foliage can be injured when spray directly wets leaves. Roots experience the salinity of the soil solution. Evaluate spray patterns and soil tests to distinguish those exposures.",
+    "keywords": [
+      "foliar vs root injury",
+      "exposure pathway"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 108,
+    "category": "Recycled water",
+    "question": "Can adjusting sprinkler arcs reduce tree exposure to recycled water?",
+    "answer": "Adjust aim or select equipment that keeps spray off nearby canopies while maintaining coverage in the intended zone. Check both tree exposure and turf application afterward.",
+    "keywords": [
+      "adjust arcs canopy",
+      "overspray prevention"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 109,
+    "category": "Recycled water",
+    "question": "What changes should prompt me to reassess a recycled-water irrigation plan?",
+    "answer": "Review the plan when water chemistry changes, soil salinity rises, infiltration declines or plants show stress. Compare with the site baseline and species tolerance.",
+    "keywords": [
+      "reuse monitoring triggers",
+      "reassess salinity"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 110,
+    "category": "Recycled water",
+    "question": "Why can blending two irrigation waters affect sodium risk?",
+    "answer": "Blending changes the concentrations of sodium, calcium and magnesium as well as conductivity. Measure or calculate the blend’s chemistry and reassess the soil’s response.",
+    "keywords": [
+      "blend water sar",
+      "sodium balance"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 111,
+    "category": "Recycled water",
+    "question": "Can I assume a recycled-water schedule from Reno works in Las Vegas?",
+    "answer": "Use the Reno guide for monitoring principles. Set Las Vegas schedules from local ETo, irrigation chemistry, plant tolerance and soil drainage.",
+    "keywords": [
+      "reno las vegas reuse",
+      "transfer guidance"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 112,
+    "category": "Recycled water",
+    "question": "How do I evaluate a temporary alternating fresh and saline water schedule?",
+    "answer": "Evaluate water chemistry and the site’s ability to leach salts. Compare soil and turf response during and after the trial. The sources do not establish a universal rotation.",
+    "keywords": [
+      "alternate water sources",
+      "cyclic saline irrigation"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 113,
+    "category": "Recycled water",
+    "question": "Can I use reclaimed water on a site with poor drainage?",
+    "answer": "Poor drainage can limit salt removal. Assess the site and consider water quality and plant tolerance with a qualified advisor before setting a reclaimed-water schedule.",
+    "keywords": [
+      "poorly drained reuse",
+      "recycled water risk"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 114,
+    "category": "Recycled water",
+    "question": "Can less irrigation increase salt stress even if I apply less salt?",
+    "answer": "Applying less water can reduce salt input and also reduce salt removal through drainage. The net effect depends on the salt and water balance, so monitor the root zone.",
+    "keywords": [
+      "deficit adds less salt",
+      "decreased drainage"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 115,
+    "category": "Recycled water",
+    "question": "Should I include recycled-water chemistry in tree selection?",
+    "answer": "Yes. Match the plant to the expected root-zone salinity and consider direct leaf exposure separately. Water chemistry can rule out sensitive species at a site.",
+    "keywords": [
+      "reuse water tree selection",
+      "species salt sensitivity"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 116,
+    "category": "Recycled water",
+    "question": "What is the difference between water quality at the supply and at the sprinkler?",
+    "answer": "Storage or blending can change the water reaching the field. Sample at or near the actual delivery point when assessing plant exposure.",
+    "keywords": [
+      "point of use sample",
+      "pond water quality"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 117,
+    "category": "Recycled water",
+    "question": "Can I infer that recycled water is safe for a plant from EC alone?",
+    "answer": "Use EC to assess total salinity and check relevant ions and exposure pathways as well. Plant sensitivity and drainage can matter even when the EC looks acceptable.",
+    "keywords": [
+      "reuse ec alone",
+      "specific ion toxicity"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 118,
+    "category": "Trees",
+    "question": "What should I check before planting a shade tree near pavement?",
+    "answer": "Check mature crown and root space, nearby structures and the irrigation layout. Select a species appropriate for the heat, available soil volume and water quality at the site.",
+    "keywords": [
+      "shade tree pavement",
+      "urban planting space"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 119,
+    "category": "Trees",
+    "question": "Is desert willow suitable for every location in Las Vegas?",
+    "answer": "Desert willow is a regional option. Compare its mature dimensions, exposure requirements and site conditions with the regional species profile before choosing it.",
+    "keywords": [
+      "desert willow placement",
+      "species site fit"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 120,
+    "category": "Trees",
+    "question": "How should irrigation change as a young tree establishes?",
+    "answer": "Check moisture in the root ball and surrounding soil during establishment. As roots spread, widen the irrigation footprint and adjust timing to actual soil moisture and weather.",
+    "keywords": [
+      "young tree establishment watering",
+      "root ball"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 121,
+    "category": "Trees",
+    "question": "Where should I move emitters as a tree gets larger?",
+    "answer": "Expand the wetted soil area as the roots spread. Check moisture at several distances from the trunk and verify that existing emitters still serve the active root zone.",
+    "keywords": [
+      "move drip emitters",
+      "canopy expansion"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 122,
+    "category": "Trees",
+    "question": "Why isn’t one emitter at the trunk enough for a mature tree?",
+    "answer": "A single emitter can wet only a small volume of soil. Mature roots may occupy a much wider area, so check and distribute irrigation across the intended root zone.",
+    "keywords": [
+      "one emitter trunk",
+      "mature tree coverage"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 123,
+    "category": "Trees",
+    "question": "Does tree canopy size affect water demand?",
+    "answer": "Canopy size is one factor in water use. Species, climate, leaf area and water availability also matter. A large canopy does not translate to a universal gallons-per-day rate.",
+    "keywords": [
+      "tree canopy size water",
+      "larger crown"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 124,
+    "category": "Trees",
+    "question": "Can I use trunk diameter alone to estimate tree water needs?",
+    "answer": "Trunk size alone leaves out canopy size, species, exposure and rooting conditions. Use it only as one part of a site assessment.",
+    "keywords": [
+      "trunk diameter tree water",
+      "dbh only"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 125,
+    "category": "Trees",
+    "question": "How can I check whether a tree is being overwatered?",
+    "answer": "Check whether soil stays saturated between irrigation events and assess drainage. Canopy symptoms can have multiple causes, so inspect the root-zone moisture before changing the schedule.",
+    "keywords": [
+      "overwatered tree",
+      "prolonged saturation"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 126,
+    "category": "Trees",
+    "question": "How do I check whether irrigation covers a tree’s root ball?",
+    "answer": "After irrigation, check moisture inside the root ball and in the surrounding soil. Water can wet one while leaving the other dry because the growing media and site soil can differ.",
+    "keywords": [
+      "root ball moisture",
+      "newly planted tree check"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 127,
+    "category": "Trees",
+    "question": "Should a tree planted near a building get the same schedule as a tree in the open?",
+    "answer": "Shade, reflected heat and wind exposure can differ around a building. Use local measurements as a starting point, then check soil moisture and the tree’s response at each site.",
+    "keywords": [
+      "sheltered tree schedule",
+      "building exposure"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 128,
+    "category": "Trees",
+    "question": "Is a tree labeled drought tolerant able to go without establishment watering?",
+    "answer": "Drought tolerance for established plants does not eliminate establishment needs. Water the developing root system and adjust as it occupies more of the surrounding soil.",
+    "keywords": [
+      "drought tolerant establishment",
+      "new tree watering"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 129,
+    "category": "Trees",
+    "question": "What should I consider when choosing a tree for saline soil?",
+    "answer": "Use measured soil and irrigation-water salinity and compare species tolerance. Also check drainage and whether irrigation spills onto foliage.",
+    "keywords": [
+      "tree selection saline soil",
+      "salt tolerant tree"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 130,
+    "category": "Trees",
+    "question": "Why is mature size important when choosing a tree under utility lines?",
+    "answer": "Compare mature height and spread with overhead clearance and maintenance access. Species that fit the available space reduce future pruning conflicts.",
+    "keywords": [
+      "utility line tree",
+      "canopy clearance"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 131,
+    "category": "Trees",
+    "question": "Can a narrow planting strip support a large tree canopy?",
+    "answer": "Assess rootable soil volume and irrigation coverage before choosing a large tree. A narrow or compacted site may restrict roots even when the canopy has overhead room.",
+    "keywords": [
+      "narrow planting strip",
+      "soil volume"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 132,
+    "category": "Trees",
+    "question": "Does mulch mean I can stop checking tree soil moisture?",
+    "answer": "Mulch can change surface evaporation, but root-zone moisture still varies with irrigation, soil and weather. Check under the mulch before adjusting the schedule.",
+    "keywords": [
+      "mulch moisture check",
+      "tree watering mulch"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 133,
+    "category": "Trees",
+    "question": "How can I tell if tree roots extend into a neighboring lawn?",
+    "answer": "Inspect where the lawn irrigation wets the soil and look for evidence of roots in that area when it can be done safely. Treat the lawn and tree as potentially sharing water until the site is assessed.",
+    "keywords": [
+      "roots under lawn",
+      "shared root zone"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 134,
+    "category": "Trees",
+    "question": "Why do canopy symptoms sometimes lag behind irrigation changes?",
+    "answer": "Plant response can take time to become visible. After changing irrigation, measure soil moisture and watch the tree over time, especially during hot periods.",
+    "keywords": [
+      "tree stress delayed",
+      "canopy lag"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 135,
+    "category": "Trees",
+    "question": "What measurements help plan irrigation for an established tree?",
+    "answer": "Record species, canopy size, soil type, irrigation layout and wetted area. Check soil moisture at multiple positions and depths and document nearby irrigation that may serve the tree.",
+    "keywords": [
+      "tree irrigation assessment",
+      "baseline measurements"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 136,
+    "category": "Regional climate and site exposure",
+    "question": "What climate records should I compare before transferring a turf schedule to another city?",
+    "answer": "Compare seasonal reference ET, rainfall timing, temperatures and the growing season. Use the destination station to calculate local demand.",
+    "keywords": [
+      "transfer turf schedule",
+      "comparable seasonal weather"
+    ],
+    "sources": [
+      [
+        "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
+        "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": 137,
+    "category": "Regional climate and site exposure",
+    "question": "Does similar annual rainfall mean two desert cities need the same irrigation schedule?",
+    "answer": "No. Rain timing, intensity and effectiveness can differ, as can atmospheric demand. Compare rainfall and ETo over the actual irrigation season.",
+    "keywords": [
+      "same yearly rainfall",
+      "rainfall timing"
+    ],
+    "sources": [
+      [
+        "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
+        "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": 138,
+    "category": "Regional climate and site exposure",
+    "question": "Why might summer rainfall affect schedules differently in Tucson and Las Vegas?",
+    "answer": "Summer storms can reduce irrigation needs when they replenish the root zone. Respond to measured local rainfall and soil conditions because storm coverage and usefulness vary.",
+    "keywords": [
+      "tucson monsoon",
+      "summer storm timing"
+    ],
+    "sources": [
+      [
+        "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
+        "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": 139,
+    "category": "Regional climate and site exposure",
+    "question": "Does a hotter afternoon always mean higher ETo?",
+    "answer": "No. ETo also responds to solar radiation, humidity and wind. A hot but cloudy, humid day can differ from a dry, sunny, windy day.",
+    "keywords": [
+      "hotter afternoon",
+      "temperature alone"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 140,
+    "category": "Regional climate and site exposure",
+    "question": "How does dry air affect evaporative demand?",
+    "answer": "At the same temperature, drier air creates a larger vapor pressure deficit and generally increases evaporative demand.",
+    "keywords": [
+      "dry air",
+      "vapor pressure deficit"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 141,
+    "category": "Regional climate and site exposure",
+    "question": "Why can ETo fall on a cloudy day?",
+    "answer": "Clouds commonly reduce the incoming solar energy that drives evaporation. Wind and humidity also affect the result.",
+    "keywords": [
+      "cloud cover",
+      "reduced sunshine"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 142,
+    "category": "Regional climate and site exposure",
+    "question": "Why does the height of a wind sensor matter when calculating hourly ETo?",
+    "answer": "The reference ET equation uses wind speed at two meters. If a sensor is mounted at a different height, use the standard height adjustment for the reference surface before applying the equation.",
+    "keywords": [
+      "anemometer height correction",
+      "two meter wind"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 143,
+    "category": "Regional climate and site exposure",
+    "question": "Do shaded and sunny landscape zones need separate schedules?",
+    "answer": "Often yes. Shade changes available energy and water demand. Separate zones when practical and verify with soil moisture and plant condition.",
+    "keywords": [
+      "shade zones",
+      "sunny beds"
+    ],
+    "sources": [
+      [
+        "Saher et al. · Landscape microclimates and irrigation",
+        "https://doi.org/10.3390/hydrology9060104"
+      ]
+    ]
+  },
+  {
+    "id": 144,
+    "category": "Regional climate and site exposure",
+    "question": "Can surrounding hardscape change a planting bed’s water demand?",
+    "answer": "Paving and walls can change radiation, heat and exposure. Treat hot edges as distinct monitoring locations before adjusting an entire valve.",
+    "keywords": [
+      "reflected heat",
+      "pavement microclimate"
+    ],
+    "sources": [
+      [
+        "Saher et al. · Landscape microclimates and irrigation",
+        "https://doi.org/10.3390/hydrology9060104"
+      ]
+    ]
+  },
+  {
+    "id": 145,
+    "category": "Regional climate and site exposure",
+    "question": "Why might an exposed slope dry faster than a sheltered bed?",
+    "answer": "Wind, solar exposure, soil depth and runoff can differ. Compare moisture at the roots under a comparable irrigation schedule.",
+    "keywords": [
+      "exposed slope",
+      "sheltered planting bed"
+    ],
+    "sources": [
+      [
+        "Saher et al. · Landscape microclimates and irrigation",
+        "https://doi.org/10.3390/hydrology9060104"
+      ]
+    ]
+  },
+  {
+    "id": 146,
+    "category": "Regional climate and site exposure",
+    "question": "Why should I compare irrigation-season ETo separately from annual ETo?",
+    "answer": "Annual totals can hide differences in timing. Compare demand over the months the grass is growing and irrigation is applied.",
+    "keywords": [
+      "irrigation season eto",
+      "annual climate totals"
+    ],
+    "sources": [
+      [
+        "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
+        "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": 147,
+    "category": "Regional climate and site exposure",
+    "question": "Can humidity offset some of the effect of high air temperature on ETo?",
+    "answer": "Higher humidity reduces the vapor pressure deficit at a given temperature. ETo still depends on wind and solar energy.",
+    "keywords": [
+      "humid heat",
+      "humidity offset"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 148,
+    "category": "Field monitoring and imagery",
+    "question": "What does NDVI measure?",
+    "answer": "NDVI compares red and near-infrared reflectance. It is an indicator of vegetation greenness and canopy condition.",
+    "keywords": [
+      "ndvi definition",
+      "vegetation reflectance"
+    ],
+    "sources": [
+      [
+        "Baghzouz et al. · Vegetation phenology and NDVI",
+        "https://doi.org/10.3390/rs2040990"
+      ]
+    ]
+  },
+  {
+    "id": 149,
+    "category": "Field monitoring and imagery",
+    "question": "Does a low NDVI reading prove a turf area needs water?",
+    "answer": "No. Dormancy, sparse cover, mowing, disease and nutrient stress can also change the reading. Check the site and root-zone moisture before increasing irrigation.",
+    "keywords": [
+      "low ndvi",
+      "imagery causes"
+    ],
+    "sources": [
+      [
+        "Baghzouz et al. · Vegetation phenology and NDVI",
+        "https://doi.org/10.3390/rs2040990"
+      ]
+    ]
+  },
+  {
+    "id": 150,
+    "category": "Field monitoring and imagery",
+    "question": "How can I compare satellite images of the same fairway over time?",
+    "answer": "Compare the same area under similar seasonal and management conditions. Screen for cloud and image quality and check changes in the field.",
+    "keywords": [
+      "compare imagery dates",
+      "ndvi trend"
+    ],
+    "sources": [
+      [
+        "Baghzouz et al. · Vegetation phenology and NDVI",
+        "https://doi.org/10.3390/rs2040990"
+      ]
+    ]
+  },
+  {
+    "id": 151,
+    "category": "Field monitoring and imagery",
+    "question": "Can a coarse satellite pixel isolate a small patch of lawn?",
+    "answer": "A pixel can mix turf, soil, paving and trees. Use imagery that resolves the patch or verify with field inspection.",
+    "keywords": [
+      "mixed pixel",
+      "small lawn imagery"
+    ],
+    "sources": [
+      [
+        "Baghzouz et al. · Vegetation phenology and NDVI",
+        "https://doi.org/10.3390/rs2040990"
+      ]
+    ]
+  },
+  {
+    "id": 152,
+    "category": "Field monitoring and imagery",
+    "question": "Why might NDVI change when turf is overseeded or goes dormant?",
+    "answer": "The proportion of green vegetation changes with seasonal growth. Compare imagery with the grass type and management calendar.",
+    "keywords": [
+      "ndvi dormancy",
+      "green up imagery"
+    ],
+    "sources": [
+      [
+        "Baghzouz et al. · Vegetation phenology and NDVI",
+        "https://doi.org/10.3390/rs2040990"
+      ]
+    ]
+  },
+  {
+    "id": 153,
+    "category": "Field monitoring and imagery",
+    "question": "Why check the turf root depth before changing the sprinkler schedule?",
+    "answer": "Inspect roots in a soil core to determine how deep they are actively growing. Then schedule irrigation to replenish that depth without routinely sending water below it.",
+    "keywords": [
+      "actual turf root depth",
+      "soil core roots"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 154,
+    "category": "Field monitoring and imagery",
+    "question": "Where should I check soil moisture in an uneven turf zone?",
+    "answer": "Check representative dry and wet locations at similar depths. This helps distinguish a distribution issue from a schedule issue.",
+    "keywords": [
+      "moisture sampling locations",
+      "compare wet and dry spots"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 155,
+    "category": "Field monitoring and imagery",
+    "question": "What can a footprint that stays visible in turf indicate?",
+    "answer": "Persistent footprints can be an early sign of wilt. Confirm moisture at root depth and check sprinkler coverage before changing the schedule.",
+    "keywords": [
+      "lingering footprints",
+      "turf wilt"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 156,
+    "category": "Field monitoring and imagery",
+    "question": "What should I check if turf wilts while the soil is still wet?",
+    "answer": "Investigate drainage, roots and other stressors before irrigating again. A wet soil reading and visible wilt can occur together.",
+    "keywords": [
+      "wilting wet soil",
+      "saturated turf stress"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 157,
+    "category": "Field monitoring and imagery",
+    "question": "Should I mix surface soil with deep soil when measuring a salinity profile?",
+    "answer": "Keep depth intervals separate when the goal is to locate salt accumulation. Mixing them gives an average and obscures differences by depth.",
+    "keywords": [
+      "composite depths",
+      "separate soil layers"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 158,
+    "category": "Field monitoring and imagery",
+    "question": "How can I tell whether a leaching event worked?",
+    "answer": "Compare root-zone salinity before and after drainage using the same sampling depth and method. One surface measurement cannot establish removal throughout the root zone.",
+    "keywords": [
+      "after leaching sample",
+      "verify salt removal"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 159,
+    "category": "Field monitoring and imagery",
+    "question": "Why repeat soil EC sampling in the same locations?",
+    "answer": "Salinity varies across a site. Repeat locations, depths and methods to make changes over time interpretable.",
+    "keywords": [
+      "repeat ec locations",
+      "comparable salinity trend"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 160,
+    "category": "Field monitoring and imagery",
+    "question": "Why pair a catch-can audit with field inspection?",
+    "answer": "Catch cans measure distribution above ground. Roots, soil differences and runoff determine how much of the applied water is available to plants.",
+    "keywords": [
+      "audit field check",
+      "inspection after catch cans"
+    ],
+    "sources": [
+      [
+        "NMSU Extension · How to water your lawn",
+        "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": 161,
+    "category": "Field monitoring and imagery",
+    "question": "What records make it easier to troubleshoot a water budget?",
+    "answer": "Keep dated ETo, rainfall, measured irrigation and notes on soil condition or unusual operations. Consistent units and dates let you check the balance.",
+    "keywords": [
+      "water budget records",
+      "irrigation log"
+    ],
+    "sources": [
+      [
+        "FAO 56 · Crop evapotranspiration",
+        "https://www.fao.org/4/X0490E/X0490E00.htm"
+      ]
+    ]
+  },
+  {
+    "id": 162,
+    "category": "Nutrient management",
+    "question": "Why can extra nitrogen make irrigated turf grow faster?",
+    "answer": "Nitrogen can stimulate shoot growth. Match applications to the turf and its management goals and check growth and clipping response.",
+    "keywords": [
+      "nitrogen shoot growth",
+      "excess fertilizer"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Urban landscape water conservation",
+        "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
+      ]
+    ]
+  },
+  {
+    "id": 163,
+    "category": "Nutrient management",
+    "question": "Can I credit all the nitrogen measured in recycled water as immediately available fertilizer?",
+    "answer": "Use the lab’s nitrogen forms and the timing of irrigation when estimating fertilizer credits. Total nitrogen measures input mass, and plant availability depends on its chemical form and the site.",
+    "keywords": [
+      "effluent fertilizer credit",
+      "nitrogen availability forms"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 164,
+    "category": "Nutrient management",
+    "question": "Why can a reclaimed-water fertilizer credit change over a season?",
+    "answer": "Both nutrient concentration and irrigation volume can change. Recalculate from current tests and applied volumes.",
+    "keywords": [
+      "seasonal nutrient loading",
+      "varying effluent concentration"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 165,
+    "category": "Nutrient management",
+    "question": "Why is nitrogen concentration different from total nitrogen applied?",
+    "answer": "Concentration is mass per volume. Total applied mass depends on how much water is delivered as well as its concentration.",
+    "keywords": [
+      "mg per liter vs mass",
+      "nutrient concentration load"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 166,
+    "category": "Nutrient management",
+    "question": "How do I convert irrigation nitrogen mass to pounds per acre?",
+    "answer": "Convert total nitrogen applied to pounds and divide by the number of acres receiving that water. Check that the water volume corresponds to the same area and time period.",
+    "keywords": [
+      "nitrogen pounds per acre",
+      "divide mass by irrigated area"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 167,
+    "category": "Nutrient management",
+    "question": "Why avoid reducing nitrogen below what healthy turf needs?",
+    "answer": "The conservation goal is to avoid excess growth while maintaining the desired turf condition. Adjust to observed response and site requirements.",
+    "keywords": [
+      "too little nitrogen",
+      "nutrient deficiency"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Urban landscape water conservation",
+        "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
+      ]
+    ]
+  },
+  {
+    "id": 168,
+    "category": "Nutrient management",
+    "question": "Can mowing and fertilization change how useful a published turf coefficient is?",
+    "answer": "Turf condition and growth can differ from the study setting. Compare its management assumptions to your site and use field feedback.",
+    "keywords": [
+      "fertilization mowing kc",
+      "management coefficient"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Urban landscape water conservation",
+        "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
+      ]
+    ]
+  },
+  {
+    "id": 169,
+    "category": "Nutrient management",
+    "question": "Does extra irrigation for leaching affect nutrient management?",
+    "answer": "Water moving below roots can carry soluble nutrients. Coordinate needed leaching with nutrient timing and account for nutrients in the irrigation water.",
+    "keywords": [
+      "leaching nutrients",
+      "nitrate below roots"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 170,
+    "category": "Nutrient management",
+    "question": "Does a recycled water test for total nitrogen also tell me whether the water is salty?",
+    "answer": "No. Nitrogen is a nutrient measurement. Check electrical conductivity and relevant ions separately for salinity assessment.",
+    "keywords": [
+      "nitrogen versus salinity test",
+      "nutrient not ec"
+    ],
+    "sources": [
+      [
+        "UNR · Golf course irrigation with recycled water",
+        "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": 171,
+    "category": "Nutrient management",
+    "question": "How can a golf course manager track whether turf nitrogen is excessive?",
+    "answer": "Log fertilizer, clipping or growth response, turf quality and irrigation. Evaluate the inputs together over comparable growing conditions.",
+    "keywords": [
+      "clipping growth record",
+      "turf nitrogen response"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Urban landscape water conservation",
+        "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
+      ]
+    ]
+  },
+  {
+    "id": 172,
+    "category": "Turf conversion and shade",
+    "question": "When should replacement tree irrigation be in place during lawn removal?",
+    "answer": "Plan and install dedicated tree irrigation before ending lawn irrigation. Check the soil moisture in the former wetting area as the conversion proceeds.",
+    "keywords": [
+      "before turf removal",
+      "transition irrigation timing"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 173,
+    "category": "Turf conversion and shade",
+    "question": "Where should new emitters go around a mature tree after turf conversion?",
+    "answer": "Distribute irrigation across the established root area and verify wetting at several points. Avoid relying on a single emitter beside the trunk.",
+    "keywords": [
+      "tree emitter placement",
+      "former lawn roots"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 174,
+    "category": "Turf conversion and shade",
+    "question": "Why should mature trees and new shrubs be on separate valves?",
+    "answer": "Rooting depth and watering frequency can differ. Separate controls give each planting group a schedule suited to its needs.",
+    "keywords": [
+      "separate tree valve",
+      "shrubs different schedule"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 175,
+    "category": "Turf conversion and shade",
+    "question": "Can I determine a mature tree’s irrigation depth from its trunk diameter alone?",
+    "answer": "No. Soil, rooting and existing irrigation shape the active root zone. Check wetting depth at representative locations.",
+    "keywords": [
+      "trunk diameter watering depth",
+      "target roots"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 176,
+    "category": "Turf conversion and shade",
+    "question": "How can I tell whether drip reaches the roots of a converted landscape?",
+    "answer": "Use a probe or core at multiple distances and depths after irrigation. Adjust emitter positions or run time based on the actual wetting pattern.",
+    "keywords": [
+      "check drip wetted area",
+      "verify tree wetting"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 177,
+    "category": "Turf conversion and shade",
+    "question": "What should I do to protect tree roots during turf removal?",
+    "answer": "Limit digging, compaction and disturbance in the root area. Plan irrigation installation and surface changes around existing roots.",
+    "keywords": [
+      "construction root damage",
+      "turf removal machinery"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 178,
+    "category": "Turf conversion and shade",
+    "question": "What signs should I track in a tree after lawn conversion?",
+    "answer": "Monitor canopy thinning, dieback and leaf scorch together with soil moisture and irrigation performance. Changes can lag behind conversion.",
+    "keywords": [
+      "tree decline monitoring",
+      "post conversion symptoms"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 179,
+    "category": "Turf conversion and shade",
+    "question": "Can a layer of mulch replace irrigation after removing grass?",
+    "answer": "Mulch can reduce surface evaporation. Provide and verify irrigation for the surviving tree’s active roots.",
+    "keywords": [
+      "mulch substitute",
+      "moisture conservation mulch"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 180,
+    "category": "Turf conversion and shade",
+    "question": "How can shade preserve landscape cooling without leaving all turf in place?",
+    "answer": "Retain healthy trees where shade benefits people and surfaces, and design a dedicated irrigation zone for their roots.",
+    "keywords": [
+      "retain canopy shade",
+      "heat after lawn removal"
+    ],
+    "sources": [
+      [
+        "Saher et al. · Landscape microclimates and irrigation",
+        "https://doi.org/10.3390/hydrology9060104"
+      ]
+    ]
+  },
+  {
+    "id": 181,
+    "category": "Turf conversion and shade",
+    "question": "What should a water manager measure before comparing turf conversion savings?",
+    "answer": "Record irrigated areas, starting water use, remaining vegetation and weather. Use the same boundaries in post-conversion measurements.",
+    "keywords": [
+      "before after water meter",
+      "conversion savings"
+    ],
+    "sources": [
+      [
+        "Saher et al. · Landscape microclimates and irrigation",
+        "https://doi.org/10.3390/hydrology9060104"
+      ]
+    ]
+  },
+  {
+    "id": 182,
+    "category": "Turf conversion and shade",
+    "question": "Why can changing soil grade around an established tree cause problems during conversion?",
+    "answer": "Adding or removing soil alters root conditions and can injure roots. Keep the existing grade where practical and plan work around the tree.",
+    "keywords": [
+      "grade change roots",
+      "bury existing roots"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 183,
+    "category": "Turf conversion and shade",
+    "question": "Can a drought-tolerant tree live on residual lawn irrigation during conversion?",
+    "answer": "Verify its irrigation after the lawn is shut off. Drought tolerance and exposure to previous lawn watering do not establish that roots receive enough water.",
+    "keywords": [
+      "residual lawn watering",
+      "established desert tree transition"
+    ],
+    "sources": [
+      [
+        "Devitt and Morris · Selecting and maintaining desert trees",
+        "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
+      ]
+    ]
+  },
+  {
+    "id": 184,
+    "category": "Turf conversion and shade",
+    "question": "Why separate turf water savings from tree water savings in conversion accounting?",
+    "answer": "Tree demand can persist after turf is removed. Track the two areas or valves independently to explain the measured savings.",
+    "keywords": [
+      "separate tree water budget",
+      "turf conversion accounting"
+    ],
+    "sources": [
+      [
+        "Saher et al. · Landscape microclimates and irrigation",
+        "https://doi.org/10.3390/hydrology9060104"
+      ]
+    ]
+  },
+  {
+    "id": 185,
+    "category": "Turf conversion and shade",
+    "question": "Does replacing irrigated lawn automatically preserve the same microclimate?",
+    "answer": "Surface temperature and shade can change when vegetation is removed. Evaluate cooling and water use together and account for the resulting mix of surfaces and plants.",
+    "keywords": [
+      "microclimate after conversion",
+      "landscape cooling change"
+    ],
+    "sources": [
+      [
+        "Saher et al. · Landscape microclimates and irrigation",
+        "https://doi.org/10.3390/hydrology9060104"
+      ]
+    ]
+  },
+  {
+    "id": 186,
+    "category": "NevMet archive",
+    "question": "What dates does a NevMet weekly history row cover?",
+    "answer": "Weekly history groups observations from Sunday through Saturday. Use the date range shown on each row.",
+    "keywords": [
+      "archive week boundary",
+      "sunday to saturday"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 187,
+    "category": "NevMet archive",
+    "question": "What dates does a NevMet monthly row cover?",
+    "answer": "Monthly history covers the dates of that calendar month. An individual week can straddle two months.",
+    "keywords": [
+      "calendar month archive",
+      "monthly boundary"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 188,
+    "category": "NevMet archive",
+    "question": "What does the hours recorded column mean?",
+    "answer": "It compares hourly observations received with the expected hours in that period.",
+    "keywords": [
+      "hours recorded definition",
+      "received expected hours"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 189,
+    "category": "NevMet archive",
+    "question": "Why are wind hours different from recorded hours?",
+    "answer": "Wind coverage can be lower than observation coverage when a weather record is present but its wind fields are missing.",
+    "keywords": [
+      "wind coverage count",
+      "fewer wind hours"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 190,
+    "category": "NevMet archive",
+    "question": "What does a dash in an archive table mean?",
+    "answer": "A dash means the displayed value is unavailable. A displayed zero is a numerical observation or total.",
+    "keywords": [
+      "archive dash",
+      "unavailable values"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 191,
+    "category": "NevMet archive",
+    "question": "What does partial mean beside a station’s archive period?",
+    "answer": "The period has fewer recorded hours than expected. Consider coverage before comparing totals to a complete period.",
+    "keywords": [
+      "partial period label",
+      "missing hours flag"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 192,
+    "category": "NevMet archive",
+    "question": "What does a days-available label under ETo mean?",
+    "answer": "It gives the number of days included in the displayed ETo total. Interpret the total over that coverage.",
+    "keywords": [
+      "eto days coverage",
+      "eto partial total"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 193,
+    "category": "NevMet archive",
+    "question": "What does a days-available label under crop water need mean?",
+    "answer": "It shows how many days contribute to the crop water need total. The number can differ from hourly weather coverage.",
+    "keywords": [
+      "crop water days coverage",
+      "crop need partial total"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 194,
+    "category": "NevMet archive",
+    "question": "How can I find a station report for a particular date?",
+    "answer": "Use Look up station data in Ask NevMet. Select a station, weekly or monthly, and a date, then choose Find readings.",
+    "keywords": [
+      "look up report by date",
+      "station archive lookup"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 195,
+    "category": "NevMet archive",
+    "question": "How many hourly observations does a complete NevMet week normally contain?",
+    "answer": "A seven-day weekly bucket has 168 expected hourly observations. Check the expected count on the relevant row.",
+    "keywords": [
+      "complete week hours",
+      "168 expected"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 196,
+    "category": "NevMet archive",
+    "question": "How many expected hourly records are in an archive month?",
+    "answer": "A 28-day month has 672 hours, a 29-day month 696, a 30-day month 720 and a 31-day month 744. The archive shows the expected count for each period.",
+    "keywords": [
+      "month expected hour count",
+      "calendar coverage hours"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 197,
+    "category": "NevMet archive",
+    "question": "Can I add overlapping archive periods to get a season total?",
+    "answer": "Use nonoverlapping periods or daily values. Adding a week and a month that share dates counts those days twice.",
+    "keywords": [
+      "overlapping weeks and months",
+      "avoid double counting"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 198,
+    "category": "NevMet archive",
+    "question": "Is rainfall in NevMet the amount of irrigation my landscape received?",
+    "answer": "NevMet rainfall is what the station’s rain gauge recorded. Use local meter or application measurements to account for irrigation.",
+    "keywords": [
+      "station rainfall vs applied irrigation",
+      "rain gauge readings"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 199,
+    "category": "NevMet archive",
+    "question": "What does a battery voltage chart describe in the weekly archive?",
+    "answer": "It summarizes the station’s measured battery voltage. The values describe equipment power at the station.",
+    "keywords": [
+      "archive battery graph",
+      "logger supply voltage"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
+  },
+  {
+    "id": 200,
+    "category": "NevMet archive",
+    "question": "Why compare the same station when looking at year-to-year weather totals?",
+    "answer": "Keeping the location fixed avoids mixing sites with different exposure and storm coverage. Compare matching date ranges and check for gaps.",
+    "keywords": [
+      "same station across years",
+      "archive comparison baseline"
+    ],
+    "sources": [
+      [
+        "NevMet · Historical Data",
+        "/history"
+      ]
+    ]
   }
 ]
