@@ -20,6 +20,10 @@ dialog.innerHTML = `
     <button type="button" aria-label="Close Ask NevMet" autofocus>×</button>
   </div>
   <div class="ask-nevmet-body">
+    <form data-custom-question>
+      <label>Type your question<textarea name="prompt" rows="2" maxlength="500" required placeholder="Which uses less water, Bermuda or fescue?"></textarea></label>
+      <button>Ask NevMet</button>
+    </form>
     <form data-question>
       <label>Landscape and irrigation questions<select name="question" required><option value="">Choose a question</option></select></label>
       <button>Show answer</button>
@@ -40,6 +44,9 @@ document.body.append(launcher, dialog);
 
 let questions;
 let stations;
+let questionsRequest;
+let stationsRequest;
+let visit = 0;
 async function load(url) {
   const response = await fetch(url);
   if (!response.ok) throw new Error('This information is unavailable right now.');
@@ -66,17 +73,29 @@ function display(target, message, links = []) {
 }
 
 const questionForm = dialog.querySelector('[data-question]');
+const customForm = dialog.querySelector('[data-custom-question]');
 const answer = dialog.querySelector('[data-answer]');
 launcher.addEventListener('click', async () => {
+  const currentVisit = ++visit;
+  for (const form of dialog.querySelectorAll('form')) form.reset();
+  answer.replaceChildren();
+  reading.replaceChildren();
+  stationSection.open = false;
   dialog.showModal();
+  dialog.scrollTop = 0;
   if (questions) return;
   display(answer, 'Loading questions…');
   try {
-    questions = await load('/ask-nevmet-questions.json');
-    questionForm.elements.question.append(...questions.map(item => new Option(item.question, item.id)));
-    answer.replaceChildren();
+    questionsRequest ??= load('/ask-nevmet-questions.json');
+    const items = await questionsRequest;
+    if (!questions) {
+      questions = items;
+      questionForm.elements.question.append(...questions.map(item => new Option(item.question, item.id)));
+    }
+    if (currentVisit === visit && dialog.open) answer.replaceChildren();
   } catch (error) {
-    display(answer, error.message);
+    questionsRequest = undefined;
+    if (currentVisit === visit && dialog.open) display(answer, error.message);
   }
 });
 dialog.querySelector('.ask-nevmet-top button').addEventListener('click', () => dialog.close());
@@ -86,20 +105,48 @@ questionForm.addEventListener('submit', event => {
   const item = questions?.find(entry => String(entry.id) === questionForm.elements.question.value);
   if (item) display(answer, item.answer, item.sources);
 });
+customForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const prompt = customForm.elements.prompt.value.trim();
+  if (!prompt) return;
+  if (!questions) {
+    display(answer, 'The question list is loading. Try again in a moment.');
+    return;
+  }
+  const match = matchQuestion(prompt, questions);
+  if (match.answer) {
+    display(answer, match.answer.question + '\n\n' + match.answer.answer, match.answer.sources);
+    return;
+  }
+  display(answer, 'I couldn’t confidently match that question. Try adding a plant, irrigation method, or condition.');
+  for (const item of match.suggestions) {
+    const suggestion = document.createElement('button');
+    suggestion.type = 'button';
+    suggestion.className = 'ask-nevmet-suggestion';
+    suggestion.textContent = item.question;
+    suggestion.addEventListener('click', () => display(answer, item.answer, item.sources));
+    answer.append(suggestion);
+  }
+});
 
 const archive = dialog.querySelector('[data-archive]');
 const reading = dialog.querySelector('[data-reading]');
 const stationSection = dialog.querySelector('[data-stations]');
 stationSection.addEventListener('toggle', async () => {
   if (!stationSection.open || stations) return;
+  const currentVisit = visit;
   display(reading, 'Loading station archive…');
   try {
-    stations = await load('/history-data/index.json');
-    stations.sort((a, b) => a.name.localeCompare(b.name));
-    archive.elements.station.append(...stations.map(station => new Option(station.name, station.id)));
-    reading.replaceChildren();
+    stationsRequest ??= load('/history-data/index.json');
+    const items = await stationsRequest;
+    if (!stations) {
+      stations = items.sort((a, b) => a.name.localeCompare(b.name));
+      archive.elements.station.append(...stations.map(station => new Option(station.name, station.id)));
+    }
+    if (currentVisit === visit && dialog.open) reading.replaceChildren();
   } catch (error) {
-    display(reading, error.message);
+    stationsRequest = undefined;
+    if (currentVisit === visit && dialog.open) display(reading, error.message);
   }
 });
 archive.addEventListener('submit', event => {
@@ -120,3 +167,5 @@ archive.addEventListener('submit', event => {
   }
   display(reading, lines.join('\n'), [['Open the station report', entry.report]]);
 });
+import { matchQuestion } from '/ask-nevmet-match.mjs';
+
