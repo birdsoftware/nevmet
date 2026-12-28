@@ -16,10 +16,10 @@
     "phrasings": [
       "Would I save water by swapping tall fescue for Bermuda grass on the same area?",
       "Which is thirstier in an arid summer, a cool-season fescue lawn or warm-season Bermuda?",
-      "Quick question: Do bermudagrass and tall fescue use different amounts of water?",
-      "I’m trying to understand this: Do bermudagrass and tall fescue use different amounts of water?"
+      "My neighbor says Bermuda survives our summers on less irrigation than fescue. Is that generally true?",
+      "Quick question: Do bermudagrass and tall fescue use different amounts of water?"
     ],
-    "paraphraseCount": 2
+    "paraphraseCount": 3
   },
   {
     "id": 2,
@@ -104,10 +104,10 @@
     "phrasings": [
       "If I tear out the grass, what happens to the mature tree that relied on its sprinklers?",
       "Why can an old shade tree decline when the lawn around it is removed?",
-      "Quick question: What happens to established trees when nearby turf is removed?",
-      "I’m trying to understand this: What happens to established trees when nearby turf is removed?"
+      "The HOA is taking out the grass beneath a 20-year-old oak. Could losing the lawn sprinklers hurt it?",
+      "Quick question: What happens to established trees when nearby turf is removed?"
     ],
-    "paraphraseCount": 2
+    "paraphraseCount": 3
   },
   {
     "id": 6,
@@ -1235,10 +1235,10 @@
     "phrasings": [
       "What do the driest 25 percent of catch cups tell me?",
       "How is the low-quarter DU figure calculated from a sprinkler audit?",
-      "Quick question: What does lower-quarter distribution uniformity mean?",
-      "I’m trying to understand this: What does lower-quarter distribution uniformity mean?"
+      "What does the bottom quarter of my catch-can test measure for uniformity?",
+      "Quick question: What does lower-quarter distribution uniformity mean?"
     ],
-    "paraphraseCount": 2
+    "paraphraseCount": 3
   },
   {
     "id": 55,
@@ -1304,10 +1304,10 @@
     "phrasings": [
       "My sprinklers send water down the curb before enough soaks in. What should I change?",
       "How do I stop lawn irrigation flowing onto the sidewalk before the soil is wet?",
-      "Quick question: What should I do if water runs down the sidewalk before the lawn is wet?",
-      "I’m trying to understand this: What should I do if water runs down the sidewalk before the lawn is wet?"
+      "The sidewalk gets a stream of water while the grass still feels dry. What should I adjust?",
+      "Quick question: What should I do if water runs down the sidewalk before the lawn is wet?"
     ],
-    "paraphraseCount": 2
+    "paraphraseCount": 3
   },
   {
     "id": 58,
@@ -2983,10 +2983,10 @@
     "phrasings": [
       "What tree height should I consider near overhead wires?",
       "What matters when planting under a power line?",
-      "Quick question: Why is mature size important when choosing a tree under utility lines?",
-      "I’m trying to understand this: Why is mature size important when choosing a tree under utility lines?"
+      "I need a tree for the strip under our overhead electric lines. What size should I think about?",
+      "Quick question: Why is mature size important when choosing a tree under utility lines?"
     ],
-    "paraphraseCount": 2
+    "paraphraseCount": 3
   },
   {
     "id": 131,
@@ -3050,12 +3050,12 @@
       ]
     ],
     "phrasings": [
+      "How do I figure out whether roots from my shade tree have grown under the grass next door?",
       "Quick question: How can I tell if tree roots extend into a neighboring lawn?",
       "I’m trying to understand this: How can I tell if tree roots extend into a neighboring lawn?",
-      "For my notes: How can I tell if tree roots extend into a neighboring lawn?",
-      "I have a question for NevMet: How can I tell if tree roots extend into a neighboring lawn?"
+      "For my notes: How can I tell if tree roots extend into a neighboring lawn?"
     ],
-    "paraphraseCount": 0
+    "paraphraseCount": 1
   },
   {
     "id": 134,
@@ -3788,10 +3788,10 @@
     "phrasings": [
       "What is the difference between a lab nitrogen concentration and the total nitrogen I applied?",
       "Why isn't a nitrogen result in milligrams per liter the same thing as a nutrient load?",
-      "Quick question: Why is nitrogen concentration different from total nitrogen applied?",
-      "I’m trying to understand this: Why is nitrogen concentration different from total nitrogen applied?"
+      "Why can two irrigation blocks receiving the same nitrogen concentration get different amounts of nitrogen?",
+      "Quick question: Why is nitrogen concentration different from total nitrogen applied?"
     ],
-    "paraphraseCount": 2
+    "paraphraseCount": 3
   },
   {
     "id": 166,
@@ -3949,10 +3949,10 @@
     "phrasings": [
       "Should the dedicated tree irrigation go in before we shut off the lawn sprinklers?",
       "When during grass removal should I install replacement watering for the trees?",
-      "Quick question: When should replacement tree irrigation be in place during lawn removal?",
-      "I’m trying to understand this: When should replacement tree irrigation be in place during lawn removal?"
+      "We are replacing the lawn next month. How early should we install watering for the old trees?",
+      "Quick question: When should replacement tree irrigation be in place during lawn removal?"
     ],
-    "paraphraseCount": 2
+    "paraphraseCount": 3
   },
   {
     "id": 173,
@@ -4591,11 +4591,11 @@
       ]
     ],
     "phrasings": [
+      "Should I stick to one station when comparing two years of rainfall?",
       "Quick question: Why compare the same station when looking at year-to-year weather totals?",
       "I’m trying to understand this: Why compare the same station when looking at year-to-year weather totals?",
-      "For my notes: Why compare the same station when looking at year-to-year weather totals?",
-      "I have a question for NevMet: Why compare the same station when looking at year-to-year weather totals?"
+      "For my notes: Why compare the same station when looking at year-to-year weather totals?"
     ],
-    "paraphraseCount": 0
+    "paraphraseCount": 1
   }
 ]

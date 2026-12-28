@@ -186,6 +186,11 @@ function libraryIndex(questions) {
 export function matchQuestion(input, questions) {
   if (questions.length <= 17) return matchStarters(input, questions);
   const normalized = normalize(input);
+  // The library covers irrigation water quality, not whether water is safe to drink.
+  if (/\b(drink\w*|potable|ingest\w*|consum\w*)\b/.test(normalized)
+    && /\b(safe|safety|health|poison\w*|sick|dogs?|cats?|pets?|people|humans?)\b/.test(normalized)) {
+    return { answer: null, suggestions: [] };
+  }
   const { rows, weight, exact } = libraryIndex(questions);
   const direct = exact.get(normalized);
   if (direct) return { answer: direct, suggestions: [direct] };
