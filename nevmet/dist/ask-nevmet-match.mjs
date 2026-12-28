@@ -19,7 +19,7 @@ const topics = {
   17: [['crop coefficient', 'plant coefficient', 'landscape coefficient', 'kc', 'k c'], ['calculate', 'compute', 'formula', 'multiply', 'use', 'definition', 'mean', 'what is', 'irrigat']],
 };
 
-function normalize(text) {
+export function normalize(text) {
   return text.toLowerCase().normalize('NFKD').replace(/[^a-z\d]+/g, ' ')
     .replace(/\bleaching\b/g, 'leach').replace(/\bremoving\b/g, 'remove')
     .replace(/\b(?:reclaimed|recycling|recycled)\b/g, 'reclaim')
@@ -63,7 +63,7 @@ const generic = new Set(['water', 'soil', 'plant', 'tree', 'irrigation', 'turf',
 const indexes = new WeakMap();
 
 // Require the concepts that distinguish a question from its closest neighbors.
-const reuseWater = /\b(reclaim|reuse|effluent|recycled|treated wastewater)\b/;
+const reuseWater = /\b(reclaim|reuse|effluent|recycled|wastewater)\b/;
 const fertilizer = /\b(nitrogen|nutrient\w*|fertili[sz]\w*|fertigation)\b/;
 const credit = /\b(credit\w*|budget\w*|count\w*|offset\w*|deduct\w*|subtract\w*|fertili[sz]\w* (?:plan|need)\w*|(?:cut|reduce|buy less)\b.{0,30}\bfertili[sz]\w*)\b/;
 const seasonal = /\b(season\w*|month\w*|spring|summer|winter|autumn|fall|over time|year\w*)\b/;
@@ -78,8 +78,8 @@ const removeTurf = /\b(remov\w*|convert\w*|replac\w*|eliminat\w*|tear|rip|taking
 const archive = /\b(history|archive|nevmet)\b/;
 const ndvi = /\b(ndvi|vegetation index)\b/;
 const intentRules = [
-  [1, [/\bbermuda\b/, /\bfescue\b/, /\b(water use|consum\w*|less water|more water|thirst\w*|drinks?|irrigation need\w*)\b/]],
-  [18, [/\b(bermuda|warm season)\b/, /\b(overseed\w*|winter rye\w*|rye over)\b/]],
+  [1, [/\bbermuda\b/, /\bfescue\b/, /\b(water use|consum\w*|less water|more water|thirst\w*|drinks?|irrigation need\w*|(?:lower|reduce|save)\b.{0,40}\bwater)\b/]],
+  [18, [/\b(bermuda|warm season)\b/, /\b(overseed\w*|winter rye\w*|rye\w* over|rye\w* in winter)\b/]],
   [22, [lawn, /\b(bill|cost|charge\w*)\b/, /\b(species|type|kind|planted|alone|just)\b/]],
   [24, [/\b(kc|coefficient\w*)\b/, /\b(measur\w*|metered|field data)\b/, /\b(publish\w*|table|literature)\b/]],
   [38, [/\b(actual|crop|plant)\b/, /\b(et|water loss|water use)\b/, /\b(stress\w*|short of (?:soil )?moisture|(?:soil )?moisture (?:runs low|declines)|water shortage)\b/]],
@@ -101,7 +101,7 @@ const intentRules = [
   [138, [/\btucson\b/, /\b(vegas|southern nevada)\b/, /\b(monsoon|summer rain\w*|summer storm\w*)\b/]],
   [144, [/\b(sidewalk|hardscape|pavement|paving|wall\w*)\b/, /\b(heat\w*|reflect\w*)\b/, /\b(water need\w*|planting bed|adjacent beds?)\b/]],
   [149, [ndvi, /\b(low|dark|weak)\b/, /\b(irrigat\w*|dry|water\w*|drought)\b/]],
-  [151, [/\b(satellite|imagery|pixel\w*)\b/, lawn, /\b(mix\w*|narrow|tiny|small|strip)\b/]],
+  [151, [/\b(satellite|imagery|pixel\w*)\b/, /\b(lawn|grass|turf\w*|ground cover)\b/, /\b(mix\w*|narrow|tiny|small|strip)\b/]],
   [158, [/\b(flush\w*|leach\w*)\b/, salinity, /\b(confirm\w*|verif\w*|worked|success\w*)\b/]],
   [170, [reuseWater, /\bnitrogen\b/, salinity, /\b(test|result|tell|judge|alone)\b/]],
   [172, [trees, lawn, removeTurf, /\b(before|when|stage|timing|set up)\b/, /\b(watering|irrigation)\b/]],
@@ -123,7 +123,8 @@ const intentRules = [
   [68, [/\bsodic\w*\b/, /\bsalin\w*\b/, compare]],
   [96, [/\bece\b/, /\becw\b/, compare]],
   [37, [/\beto\b/, /\betc\b/, compare]],
-  [35, [/\beto\b/, /\b(week\w*|(?:seven|7) days?)\b/, /\b(total\w*|sum\w*|add\w*)\b/]],
+  [35, [/\beto\b/, /\b(week\w*|(?:seven|7) (?:days?|daily))\b/, /\b(total\w*|sum\w*|add\w*)\b/]],
+  [40, [/\b(rain|rainfall)\b/, /\b(useful|effective|usable|portion)\b/, /\b(roots?|root zone|soil moisture|water budget)\b/]],
   [36, [/\beto\b/, /\b(average\w*|mean)\b/, /\b(days|daily|week\w*)\b/]],
   [41, [/\b(rain|rainfall|rain gauge)\b/, /\b(subtract\w*|deduct\w*|off|credit\w*)\b/, /\b(all|full|entire|whole|every)\b/]],
   [55, [/\b(uniform\w*|du)\b/, /\befficien\w*\b/, compare]],
@@ -162,28 +163,35 @@ function tokens(text) {
 function libraryIndex(questions) {
   if (indexes.has(questions)) return indexes.get(questions);
   const counts = new Map();
+  const exact = new Map();
   const rows = questions.map(question => {
     const title = new Set(tokens(question.question));
     const aliases = (question.keywords ?? topics[question.id]?.flat() ?? []).map(tokens);
     const keywords = new Set(aliases.flat());
+    const phrasings = question.phrasings ?? [];
+    const paraphrases = phrasings.slice(0, question.paraphraseCount ?? 0).map(phrase => new Set(tokens(phrase)));
+    for (const phrase of [question.question, ...phrasings]) {
+      const key = normalize(phrase);
+      exact.set(key, exact.has(key) ? null : question);
+    }
     for (const word of new Set([...title, ...keywords])) counts.set(word, (counts.get(word) ?? 0) + 1);
-    return { question, title, keywords, aliases };
+    return { question, title, keywords, aliases, paraphrases };
   });
   const weight = word => generic.has(word) ? 0.45 : 1 + Math.min(2, Math.log((questions.length + 1) / ((counts.get(word) ?? 0) + 1)) / 2);
-  const index = { rows, weight };
+  const index = { rows, weight, exact };
   indexes.set(questions, index);
   return index;
 }
 
 export function matchQuestion(input, questions) {
   if (questions.length <= 17) return matchStarters(input, questions);
-  const direct = questions.find(question => normalize(question.question) === normalize(input));
-  if (direct) return { answer: direct, suggestions: [direct] };
   const normalized = normalize(input);
+  const { rows, weight, exact } = libraryIndex(questions);
+  const direct = exact.get(normalized);
+  if (direct) return { answer: direct, suggestions: [direct] };
   const sequence = tokens(input);
   const words = new Set(sequence);
   if (words.size < 2) return { answer: null, suggestions: [] };
-  const { rows, weight } = libraryIndex(questions);
   const total = [...words].reduce((sum, word) => sum + weight(word), 0);
   const phraseText = ` ${sequence.join(' ')} `;
   const intents = identifyIntents(normalized);
@@ -197,8 +205,20 @@ export function matchQuestion(input, questions) {
     }
     const phrase = row.aliases.some(alias => alias.length >= 2 && alias.some(word => !generic.has(word))
       && phraseText.includes(` ${alias.join(' ')} `));
-    return { question: row.question, evidence, coverage: overlap / total,
-      score: overlap / total + (phrase ? 0.12 : 0) };
+    let coverage = overlap / total;
+    for (const terms of row.paraphrases) {
+      const shared = [...words].filter(word => terms.has(word));
+      const distinctive = shared.filter(word => !generic.has(word)).length;
+      if (distinctive < 3) continue;
+      const matchedWeight = shared.reduce((sum, word) => sum + weight(word), 0);
+      const phraseWeight = [...terms].reduce((sum, word) => sum + weight(word), 0);
+      const similarity = 2 * matchedWeight / (total + phraseWeight);
+      if (similarity >= 0.56 && similarity * 0.9 > coverage) {
+        coverage = similarity * 0.9;
+        evidence = distinctive;
+      }
+    }
+    return { question: row.question, evidence, coverage, score: coverage + (phrase ? 0.12 : 0) };
   }).sort((a, b) => b.score - a.score);
   const [best, next] = matches;
   const clear = best.evidence >= 2 && best.coverage >= 0.46 && best.score - next.score >= 0.11;

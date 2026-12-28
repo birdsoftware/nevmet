@@ -12,7 +12,14 @@
         "Wynne and Devitt · Tree and turfgrass evapotranspiration",
         "https://doi.org/10.21273/HORTSCI15027-20"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Would I save water by swapping tall fescue for Bermuda grass on the same area?",
+      "Which is thirstier in an arid summer, a cool-season fescue lawn or warm-season Bermuda?",
+      "Quick question: Do bermudagrass and tall fescue use different amounts of water?",
+      "I’m trying to understand this: Do bermudagrass and tall fescue use different amounts of water?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 2,
@@ -27,7 +34,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What portion of my irrigation needs to drain past the roots to flush salts?",
+      "Why should a southern Nevada irrigation budget make room for leaching?",
+      "Quick question: What is a leaching fraction, and why does it matter in southern Nevada?",
+      "I’m trying to understand this: What is a leaching fraction, and why does it matter in southern Nevada?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 3,
@@ -42,7 +56,14 @@
         "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
         "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=5"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can Las Vegas, Palm Springs, and Tucson share irrigation guidance?",
+      "I’m trying to understand this: Can Las Vegas, Palm Springs, and Tucson share irrigation guidance?",
+      "For my notes: Can Las Vegas, Palm Springs, and Tucson share irrigation guidance?",
+      "I have a question for NevMet: Can Las Vegas, Palm Springs, and Tucson share irrigation guidance?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 4,
@@ -57,7 +78,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=84"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What shade trees can handle a yard in the Mojave Desert?",
+      "Which trees are good candidates for a Las Vegas landscape?",
+      "Quick question: Which trees are suitable for southern Nevada?",
+      "I’m trying to understand this: Which trees are suitable for southern Nevada?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 5,
@@ -72,7 +100,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "If I tear out the grass, what happens to the mature tree that relied on its sprinklers?",
+      "Why can an old shade tree decline when the lawn around it is removed?",
+      "Quick question: What happens to established trees when nearby turf is removed?",
+      "I’m trying to understand this: What happens to established trees when nearby turf is removed?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 6,
@@ -91,7 +126,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=10"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How does irrigation uniformity affect salt distribution and plants?",
+      "I’m trying to understand this: How does irrigation uniformity affect salt distribution and plants?",
+      "For my notes: How does irrigation uniformity affect salt distribution and plants?",
+      "I have a question for NevMet: How does irrigation uniformity affect salt distribution and plants?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 7,
@@ -110,7 +152,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What does the weather station's grass-reference water loss tell me?",
+      "How can reference ET guide when and how much to irrigate?",
+      "Quick question: What is reference evapotranspiration (ETo), and how is it used?",
+      "I’m trying to understand this: What is reference evapotranspiration (ETo), and how is it used?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 8,
@@ -125,7 +174,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How do I restore soil that is both salty and high in exchangeable sodium?",
+      "What is the sequence for treating saline-sodic ground?",
+      "Quick question: How should saline-sodic soil be reclaimed?",
+      "I’m trying to understand this: How should saline-sodic soil be reclaimed?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 9,
@@ -136,7 +192,14 @@
         "Devitt and Morris · Urban landscape water conservation",
         "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Why can applying less nitrogen fertilizer reduce irrigation demand?",
+      "How can avoiding excess nitrogen help conserve landscape water?",
+      "Quick question: Why can reducing nitrogen fertilizer save landscape water?",
+      "I’m trying to understand this: Why can reducing nitrogen fertilizer save landscape water?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 10,
@@ -155,7 +218,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=11"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How long can we water below plant demand while using reclaimed water?",
+      "Is there a safe duration for deficit irrigation with salty reuse water?",
+      "Quick question: Can you deficit irrigate with reuse water, and for how long?",
+      "I’m trying to understand this: Can you deficit irrigate with reuse water, and for how long?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 11,
@@ -170,7 +240,14 @@
         "Smith et al. · Saltcedar evapotranspiration",
         "https://archive.org/details/CAT10755469"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why does saltcedar invade riparian areas?",
+      "I’m trying to understand this: Why does saltcedar invade riparian areas?",
+      "For my notes: Why does saltcedar invade riparian areas?",
+      "I have a question for NevMet: Why does saltcedar invade riparian areas?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 12,
@@ -181,7 +258,14 @@
         "Devitt et al. · Leaf carbon isotope ratios (abstract)",
         "https://oasis.library.unlv.edu/sls_fac_articles/21/"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can carbon isotopes help identify drought-tolerant landscape plants?",
+      "I’m trying to understand this: Can carbon isotopes help identify drought-tolerant landscape plants?",
+      "For my notes: Can carbon isotopes help identify drought-tolerant landscape plants?",
+      "I have a question for NevMet: Can carbon isotopes help identify drought-tolerant landscape plants?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 13,
@@ -196,7 +280,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=7"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What happens when a plant’s salinity threshold is exceeded?",
+      "I’m trying to understand this: What happens when a plant’s salinity threshold is exceeded?",
+      "For my notes: What happens when a plant’s salinity threshold is exceeded?",
+      "I have a question for NevMet: What happens when a plant’s salinity threshold is exceeded?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 14,
@@ -211,7 +302,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=48"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Why keep reclaimed sprinkler water off leaves and branches?",
+      "Can spraying effluent onto a tree canopy injure its foliage?",
+      "Quick question: Why avoid spraying reuse water onto tree canopies?",
+      "I’m trying to understand this: Why avoid spraying reuse water onto tree canopies?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 15,
@@ -230,7 +328,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Can aerial vegetation imagery help decide where a golf course needs an irrigation inspection?",
+      "How can remote sensing inform turf watering decisions?",
+      "Quick question: Can satellite data help schedule turfgrass irrigation?",
+      "I’m trying to understand this: Can satellite data help schedule turfgrass irrigation?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 16,
@@ -249,7 +354,14 @@
         "Saher et al. · Landscape microclimates and irrigation",
         "https://doi.org/10.3390/hydrology9060104"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What are the water and cooling tradeoffs between trees and turfgrass?",
+      "I’m trying to understand this: What are the water and cooling tradeoffs between trees and turfgrass?",
+      "For my notes: What are the water and cooling tradeoffs between trees and turfgrass?",
+      "I have a question for NevMet: What are the water and cooling tradeoffs between trees and turfgrass?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 17,
@@ -268,7 +380,14 @@
         "Romero and Dukes · U.S. turfgrass crop coefficients",
         "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=12"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How do I use a plant's Kc with weather station ETo?",
+      "What is the ratio used to convert reference ET into crop ET?",
+      "Quick question: What is a crop coefficient, and how is it calculated and used?",
+      "I’m trying to understand this: What is a crop coefficient, and how is it calculated and used?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 18,
@@ -284,7 +403,14 @@
         "Romero and Dukes · U.S. turfgrass crop coefficients",
         "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Does planting winter rye on dormant Bermuda change the yearly irrigation budget?",
+      "What happens to annual water use when Bermuda is overseeded for winter color?",
+      "Quick question: Why does overseeding bermudagrass affect its annual water use?",
+      "I’m trying to understand this: Why does overseeding bermudagrass affect its annual water use?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 19,
@@ -300,7 +426,14 @@
         "Romero and Dukes · U.S. turfgrass crop coefficients",
         "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I use one turf crop coefficient for the whole year?",
+      "I’m trying to understand this: Can I use one turf crop coefficient for the whole year?",
+      "For my notes: Can I use one turf crop coefficient for the whole year?",
+      "I have a question for NevMet: Can I use one turf crop coefficient for the whole year?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 20,
@@ -316,7 +449,14 @@
         "Wynne and Devitt · Tree and turfgrass evapotranspiration",
         "https://doi.org/10.21273/HORTSCI15027-20"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Is tall fescue active in cool weather when Bermuda is dormant?",
+      "I’m trying to understand this: Is tall fescue active in cool weather when Bermuda is dormant?",
+      "For my notes: Is tall fescue active in cool weather when Bermuda is dormant?",
+      "I have a question for NevMet: Is tall fescue active in cool weather when Bermuda is dormant?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 21,
@@ -332,7 +472,14 @@
         "Romero and Dukes · U.S. turfgrass crop coefficients",
         "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can the same turf species have different published Kc values?",
+      "I’m trying to understand this: Why can the same turf species have different published Kc values?",
+      "For my notes: Why can the same turf species have different published Kc values?",
+      "I have a question for NevMet: Why can the same turf species have different published Kc values?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 22,
@@ -348,7 +495,14 @@
         "Wynne and Devitt · Tree and turfgrass evapotranspiration",
         "https://doi.org/10.21273/HORTSCI15027-20"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can turf type alone tell me my annual water bill?",
+      "I’m trying to understand this: Can turf type alone tell me my annual water bill?",
+      "For my notes: Can turf type alone tell me my annual water bill?",
+      "I have a question for NevMet: Can turf type alone tell me my annual water bill?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 23,
@@ -364,7 +518,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=63"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I compare a low-maintenance park lawn with a golf green?",
+      "I’m trying to understand this: Can I compare a low-maintenance park lawn with a golf green?",
+      "For my notes: Can I compare a low-maintenance park lawn with a golf green?",
+      "I have a question for NevMet: Can I compare a low-maintenance park lawn with a golf green?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 24,
@@ -380,7 +541,14 @@
         "Romero and Dukes · U.S. turfgrass crop coefficients",
         "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How should I choose between measured turf water use and a published Kc?",
+      "I’m trying to understand this: How should I choose between measured turf water use and a published Kc?",
+      "For my notes: How should I choose between measured turf water use and a published Kc?",
+      "I have a question for NevMet: How should I choose between measured turf water use and a published Kc?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 25,
@@ -396,7 +564,14 @@
         "Romero and Dukes · U.S. turfgrass crop coefficients",
         "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does a summer crop coefficient apply to newly seeded turf?",
+      "I’m trying to understand this: Does a summer crop coefficient apply to newly seeded turf?",
+      "For my notes: Does a summer crop coefficient apply to newly seeded turf?",
+      "I have a question for NevMet: Does a summer crop coefficient apply to newly seeded turf?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 26,
@@ -412,7 +587,14 @@
         "Romero and Dukes · U.S. turfgrass crop coefficients",
         "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Is a crop coefficient a fixed property of a turf cultivar?",
+      "I’m trying to understand this: Is a crop coefficient a fixed property of a turf cultivar?",
+      "For my notes: Is a crop coefficient a fixed property of a turf cultivar?",
+      "I have a question for NevMet: Is a crop coefficient a fixed property of a turf cultivar?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 27,
@@ -428,7 +610,14 @@
         "Wynne and Devitt · Tree and turfgrass evapotranspiration",
         "https://doi.org/10.21273/HORTSCI15027-20"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Should I normalize water use by area when comparing fescue and Bermuda?",
+      "Do equal square feet or whole-yard totals make a fairer turf comparison?",
+      "Quick question: Should I compare Bermuda and fescue per square foot or for the whole yard?",
+      "I’m trying to understand this: Should I compare Bermuda and fescue per square foot or for the whole yard?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 28,
@@ -444,7 +633,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=63"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What is an irrigation hydrozone for turf?",
+      "I’m trying to understand this: What is an irrigation hydrozone for turf?",
+      "For my notes: What is an irrigation hydrozone for turf?",
+      "I have a question for NevMet: What is an irrigation hydrozone for turf?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 29,
@@ -460,7 +656,14 @@
         "Romero and Dukes · U.S. turfgrass crop coefficients",
         "https://irrigationtoolbox.com/ReferenceDocuments/TechnicalPapers/IA/2008/2127translated.pdf#page=16"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How can I compare turf studies done under different mowing and fertility regimes?",
+      "I’m trying to understand this: How can I compare turf studies done under different mowing and fertility regimes?",
+      "For my notes: How can I compare turf studies done under different mowing and fertility regimes?",
+      "I have a question for NevMet: How can I compare turf studies done under different mowing and fertility regimes?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 30,
@@ -476,7 +679,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How do I check whether a discolored lawn patch is getting water?",
+      "I’m trying to understand this: How do I check whether a discolored lawn patch is getting water?",
+      "For my notes: How do I check whether a discolored lawn patch is getting water?",
+      "I have a question for NevMet: How do I check whether a discolored lawn patch is getting water?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 31,
@@ -492,7 +702,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=63"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why does the appearance I want affect the lawn’s water requirement?",
+      "I’m trying to understand this: Why does the appearance I want affect the lawn’s water requirement?",
+      "For my notes: Why does the appearance I want affect the lawn’s water requirement?",
+      "I have a question for NevMet: Why does the appearance I want affect the lawn’s water requirement?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 32,
@@ -508,7 +725,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can the same sprinkler schedule serve sunny turf and turf in shade?",
+      "I’m trying to understand this: Can the same sprinkler schedule serve sunny turf and turf in shade?",
+      "For my notes: Can the same sprinkler schedule serve sunny turf and turf in shade?",
+      "I have a question for NevMet: Can the same sprinkler schedule serve sunny turf and turf in shade?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 33,
@@ -524,7 +748,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How do I convert ETo from millimeters to inches?",
+      "I’m trying to understand this: How do I convert ETo from millimeters to inches?",
+      "For my notes: How do I convert ETo from millimeters to inches?",
+      "I have a question for NevMet: How do I convert ETo from millimeters to inches?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 34,
@@ -540,7 +771,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How do I convert inches of irrigation to gallons?",
+      "I’m trying to understand this: How do I convert inches of irrigation to gallons?",
+      "For my notes: How do I convert inches of irrigation to gallons?",
+      "I have a question for NevMet: How do I convert inches of irrigation to gallons?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 35,
@@ -556,7 +794,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How do I add up a seven-day series of station ETo readings?",
+      "Can I sum daily reference ET to report the total for the week?",
+      "Quick question: How do I calculate weekly ETo from daily station data?",
+      "I’m trying to understand this: How do I calculate weekly ETo from daily station data?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 36,
@@ -572,7 +817,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How do I find the mean daily ETo for a selected period?",
+      "Should I divide the ETo total by the number of days with readings?",
+      "Quick question: How do I average ETo across multiple days?",
+      "I’m trying to understand this: How do I average ETo across multiple days?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 37,
@@ -588,7 +840,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Is grass-reference ET different from the water use of my crop?",
+      "How does the station's ETo differ from crop-specific ETc?",
+      "Quick question: What is the difference between ETo and ETc?",
+      "I’m trying to understand this: What is the difference between ETo and ETc?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 38,
@@ -604,7 +863,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Does actual water loss drop when a plant runs short of soil moisture?",
+      "How does drought stress affect actual ET compared with standard crop ET?",
+      "Quick question: What is the difference between crop ET and actual ET under stress?",
+      "I’m trying to understand this: What is the difference between crop ET and actual ET under stress?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 39,
@@ -620,7 +886,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What is net irrigation requirement?",
+      "I’m trying to understand this: What is net irrigation requirement?",
+      "For my notes: What is net irrigation requirement?",
+      "I have a question for NevMet: What is net irrigation requirement?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 40,
@@ -636,7 +909,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What part of a storm actually replenishes the roots?",
+      "What counts as usable rain in a plant water budget?",
+      "Quick question: What is effective rainfall?",
+      "I’m trying to understand this: What is effective rainfall?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 41,
@@ -652,7 +932,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Can I deduct every drop the rain gauge catches from my irrigation budget?",
+      "Should the full station rainfall total come off the watering requirement?",
+      "Quick question: Do I subtract all the rain measured at the station?",
+      "I’m trying to understand this: Do I subtract all the rain measured at the station?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 42,
@@ -668,7 +955,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does a windy day change reference ET?",
+      "I’m trying to understand this: Does a windy day change reference ET?",
+      "For my notes: Does a windy day change reference ET?",
+      "I have a question for NevMet: Does a windy day change reference ET?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 43,
@@ -684,7 +978,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can two equally hot days have different ETo?",
+      "I’m trying to understand this: Why can two equally hot days have different ETo?",
+      "For my notes: Why can two equally hot days have different ETo?",
+      "I have a question for NevMet: Why can two equally hot days have different ETo?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 44,
@@ -700,7 +1001,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does high humidity change reference ET?",
+      "I’m trying to understand this: Does high humidity change reference ET?",
+      "For my notes: Does high humidity change reference ET?",
+      "I have a question for NevMet: Does high humidity change reference ET?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 45,
@@ -716,7 +1024,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why does shade matter when I use a weather station’s ETo?",
+      "I’m trying to understand this: Why does shade matter when I use a weather station’s ETo?",
+      "For my notes: Why does shade matter when I use a weather station’s ETo?",
+      "I have a question for NevMet: Why does shade matter when I use a weather station’s ETo?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 46,
@@ -732,7 +1047,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Should I combine grass-reference ETo with an alfalfa-based coefficient?",
+      "I’m trying to understand this: Should I combine grass-reference ETo with an alfalfa-based coefficient?",
+      "For my notes: Should I combine grass-reference ETo with an alfalfa-based coefficient?",
+      "I have a question for NevMet: Should I combine grass-reference ETo with an alfalfa-based coefficient?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 47,
@@ -748,7 +1070,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I apply a monthly crop coefficient to every January day?",
+      "I’m trying to understand this: Can I apply a monthly crop coefficient to every January day?",
+      "For my notes: Can I apply a monthly crop coefficient to every January day?",
+      "I have a question for NevMet: Can I apply a monthly crop coefficient to every January day?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 48,
@@ -764,7 +1093,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How do I combine different daily crop coefficients into a monthly demand?",
+      "I’m trying to understand this: How do I combine different daily crop coefficients into a monthly demand?",
+      "For my notes: How do I combine different daily crop coefficients into a monthly demand?",
+      "I have a question for NevMet: How do I combine different daily crop coefficients into a monthly demand?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 49,
@@ -780,7 +1116,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How do I handle missing weather inputs when estimating ETo?",
+      "I’m trying to understand this: How do I handle missing weather inputs when estimating ETo?",
+      "For my notes: How do I handle missing weather inputs when estimating ETo?",
+      "I have a question for NevMet: How do I handle missing weather inputs when estimating ETo?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 50,
@@ -796,7 +1139,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What does crop water demand mean in a station report?",
+      "I’m trying to understand this: What does crop water demand mean in a station report?",
+      "For my notes: What does crop water demand mean in a station report?",
+      "I have a question for NevMet: What does crop water demand mean in a station report?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 51,
@@ -812,7 +1162,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How can I use tuna cans to check if my lawn sprinklers apply water evenly?",
+      "How do I run a sprinkler coverage test with empty containers?",
+      "Quick question: How do I run a catch-can test on my lawn?",
+      "I’m trying to understand this: How do I run a catch-can test on my lawn?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 52,
@@ -828,7 +1185,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How do I turn water collected in catch cups into inches per hour?",
+      "How do I compute average sprinkler application depth per hour from a catch-can test?",
+      "Quick question: How do I calculate sprinkler application rate from catch cans?",
+      "I’m trying to understand this: How do I calculate sprinkler application rate from catch cans?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 53,
@@ -844,7 +1208,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How long do my sprinklers need to run to apply a target depth?",
+      "How do I turn a planned watering depth into sprinkler minutes?",
+      "Quick question: How do I convert a target sprinkler depth to minutes?",
+      "I’m trying to understand this: How do I convert a target sprinkler depth to minutes?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 54,
@@ -860,7 +1231,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What do the driest 25 percent of catch cups tell me?",
+      "How is the low-quarter DU figure calculated from a sprinkler audit?",
+      "Quick question: What does lower-quarter distribution uniformity mean?",
+      "I’m trying to understand this: What does lower-quarter distribution uniformity mean?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 55,
@@ -876,7 +1254,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Can a system apply water evenly and still waste a lot of it?",
+      "How does distribution uniformity differ from irrigation efficiency?",
+      "Quick question: How is irrigation efficiency different from distribution uniformity?",
+      "I’m trying to understand this: How is irrigation efficiency different from distribution uniformity?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 56,
@@ -892,7 +1277,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Can I break up the watering time and let the ground absorb water between cycles?",
+      "Why split one long sprinkler run into shorter sessions with a pause?",
+      "Quick question: What is cycle-and-soak irrigation?",
+      "I’m trying to understand this: What is cycle-and-soak irrigation?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 57,
@@ -908,7 +1300,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "My sprinklers send water down the curb before enough soaks in. What should I change?",
+      "How do I stop lawn irrigation flowing onto the sidewalk before the soil is wet?",
+      "Quick question: What should I do if water runs down the sidewalk before the lawn is wet?",
+      "I’m trying to understand this: What should I do if water runs down the sidewalk before the lawn is wet?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 58,
@@ -924,7 +1323,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I use a catch-can result from a windy day?",
+      "I’m trying to understand this: Can I use a catch-can result from a windy day?",
+      "For my notes: Can I use a catch-can result from a windy day?",
+      "I have a question for NevMet: Can I use a catch-can result from a windy day?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 59,
@@ -940,7 +1346,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why should sprinkler heads in one zone have compatible application rates?",
+      "I’m trying to understand this: Why should sprinkler heads in one zone have compatible application rates?",
+      "For my notes: Why should sprinkler heads in one zone have compatible application rates?",
+      "I have a question for NevMet: Why should sprinkler heads in one zone have compatible application rates?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 60,
@@ -956,7 +1369,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Should I lengthen the runtime if one corner stays dry?",
+      "I’m trying to understand this: Should I lengthen the runtime if one corner stays dry?",
+      "For my notes: Should I lengthen the runtime if one corner stays dry?",
+      "I have a question for NevMet: Should I lengthen the runtime if one corner stays dry?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 61,
@@ -972,7 +1392,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How do I use a measuring cup to check the flow of one dripper?",
+      "How can I measure gallons per hour from a single drip outlet?",
+      "Quick question: How do I estimate the output of a drip emitter?",
+      "I’m trying to understand this: How do I estimate the output of a drip emitter?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 62,
@@ -988,7 +1415,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How long do I leave drip irrigation on to deliver a set volume?",
+      "Given emitter flow and a target number of gallons, what run time do I need?",
+      "Quick question: How do I calculate a drip irrigation runtime from gallons needed?",
+      "I’m trying to understand this: How do I calculate a drip irrigation runtime from gallons needed?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 63,
@@ -1004,7 +1438,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can drip irrigation still leave part of a tree’s root zone dry?",
+      "I’m trying to understand this: Why can drip irrigation still leave part of a tree’s root zone dry?",
+      "For my notes: Why can drip irrigation still leave part of a tree’s root zone dry?",
+      "I have a question for NevMet: Why can drip irrigation still leave part of a tree’s root zone dry?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 64,
@@ -1020,7 +1461,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Why are the spray heads making a fine fog instead of useful droplets?",
+      "How do I check whether excessive sprinkler pressure is causing mist?",
+      "Quick question: How can I tell if my sprinklers are misting because of pressure?",
+      "I’m trying to understand this: How can I tell if my sprinklers are misting because of pressure?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 65,
@@ -1036,7 +1484,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why should trees and turf have separate irrigation controls?",
+      "I’m trying to understand this: Why should trees and turf have separate irrigation controls?",
+      "For my notes: Why should trees and turf have separate irrigation controls?",
+      "I have a question for NevMet: Why should trees and turf have separate irrigation controls?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 66,
@@ -1052,7 +1507,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=63"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Do I need to change the watering duration after installing different spray heads?",
+      "Can I keep the old irrigation schedule after swapping the nozzles?",
+      "Quick question: How should I adjust an irrigation schedule after changing equipment?",
+      "I’m trying to understand this: How should I adjust an irrigation schedule after changing equipment?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 67,
@@ -1068,7 +1530,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How can I tell whether irrigation reached the intended rooting depth?",
+      "I’m trying to understand this: How can I tell whether irrigation reached the intended rooting depth?",
+      "For my notes: How can I tell whether irrigation reached the intended rooting depth?",
+      "I have a question for NevMet: How can I tell whether irrigation reached the intended rooting depth?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 68,
@@ -1084,7 +1553,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How do I distinguish excess soluble salts from an excess of exchangeable sodium in soil?",
+      "What separates saline soil from soil whose structure is affected by sodium?",
+      "Quick question: What is the difference between saline soil and sodic soil?",
+      "I’m trying to understand this: What is the difference between saline soil and sodic soil?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 69,
@@ -1100,7 +1576,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What is the EC of a saturated soil paste extract?",
+      "What does ECe on the soil laboratory report stand for?",
+      "Quick question: What is soil electrical conductivity ECe?",
+      "I’m trying to understand this: What is soil electrical conductivity ECe?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 70,
@@ -1116,7 +1599,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What does ECw tell me about the irrigation supply?",
+      "What is conductivity on my irrigation water analysis?",
+      "Quick question: What is irrigation-water conductivity ECw?",
+      "I’m trying to understand this: What is irrigation-water conductivity ECw?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 71,
@@ -1132,7 +1622,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What does SAR say about sodium relative to calcium and magnesium?",
+      "How should I interpret sodium adsorption ratio on a water test?",
+      "Quick question: What does sodium adsorption ratio measure?",
+      "I’m trying to understand this: What does sodium adsorption ratio measure?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 72,
@@ -1148,7 +1645,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can good drainage matter more than adding more water?",
+      "I’m trying to understand this: Why can good drainage matter more than adding more water?",
+      "For my notes: Why can good drainage matter more than adding more water?",
+      "I have a question for NevMet: Why can good drainage matter more than adding more water?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 73,
@@ -1164,7 +1668,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What information should I obtain before applying gypsum?",
+      "I’m trying to understand this: What information should I obtain before applying gypsum?",
+      "For my notes: What information should I obtain before applying gypsum?",
+      "I have a question for NevMet: What information should I obtain before applying gypsum?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 74,
@@ -1180,7 +1691,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: When is gypsum used for sodium problems?",
+      "I’m trying to understand this: When is gypsum used for sodium problems?",
+      "For my notes: When is gypsum used for sodium problems?",
+      "I have a question for NevMet: When is gypsum used for sodium problems?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 75,
@@ -1196,7 +1714,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Does plain salt buildup need a gypsum amendment?",
+      "Do I need gypsum if soluble salts are the only issue?",
+      "Quick question: Is gypsum always needed to reclaim saline soil?",
+      "I’m trying to understand this: Is gypsum always needed to reclaim saline soil?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 76,
@@ -1212,7 +1737,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can a soil surface seal when sodium is high?",
+      "I’m trying to understand this: Why can a soil surface seal when sodium is high?",
+      "For my notes: Why can a soil surface seal when sodium is high?",
+      "I have a question for NevMet: Why can a soil surface seal when sodium is high?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 77,
@@ -1228,7 +1760,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How do I collect a baseline soil salinity sample?",
+      "I’m trying to understand this: How do I collect a baseline soil salinity sample?",
+      "For my notes: How do I collect a baseline soil salinity sample?",
+      "I have a question for NevMet: How do I collect a baseline soil salinity sample?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 78,
@@ -1244,7 +1783,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Should I sample one depth or several depths for salt buildup?",
+      "I’m trying to understand this: Should I sample one depth or several depths for salt buildup?",
+      "For my notes: Should I sample one depth or several depths for salt buildup?",
+      "I have a question for NevMet: Should I sample one depth or several depths for salt buildup?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 79,
@@ -1260,7 +1806,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can a shallow water table add salt to the root zone?",
+      "I’m trying to understand this: Can a shallow water table add salt to the root zone?",
+      "For my notes: Can a shallow water table add salt to the root zone?",
+      "I have a question for NevMet: Can a shallow water table add salt to the root zone?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 80,
@@ -1276,7 +1829,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What should I monitor after starting a soil reclamation program?",
+      "I’m trying to understand this: What should I monitor after starting a soil reclamation program?",
+      "For my notes: What should I monitor after starting a soil reclamation program?",
+      "I have a question for NevMet: What should I monitor after starting a soil reclamation program?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 81,
@@ -1292,7 +1852,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can sandy and clay soils need different irrigation schedules?",
+      "I’m trying to understand this: Why can sandy and clay soils need different irrigation schedules?",
+      "For my notes: Why can sandy and clay soils need different irrigation schedules?",
+      "I have a question for NevMet: Why can sandy and clay soils need different irrigation schedules?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 82,
@@ -1308,7 +1875,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What is the difference between drainage and surface runoff?",
+      "I’m trying to understand this: What is the difference between drainage and surface runoff?",
+      "For my notes: What is the difference between drainage and surface runoff?",
+      "I have a question for NevMet: What is the difference between drainage and surface runoff?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 83,
@@ -1324,7 +1898,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Is a chalky residue enough to identify sodic soil?",
+      "Does a white layer at the surface prove a sodium problem?",
+      "Quick question: Does a white crust prove that soil is sodic?",
+      "I’m trying to understand this: Does a white crust prove that soil is sodic?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 84,
@@ -1340,7 +1921,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How can compaction affect tree irrigation?",
+      "I’m trying to understand this: How can compaction affect tree irrigation?",
+      "For my notes: How can compaction affect tree irrigation?",
+      "I have a question for NevMet: How can compaction affect tree irrigation?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 85,
@@ -1356,7 +1944,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why do salts build up when irrigation water evaporates?",
+      "I’m trying to understand this: Why do salts build up when irrigation water evaporates?",
+      "For my notes: Why do salts build up when irrigation water evaporates?",
+      "I have a question for NevMet: Why do salts build up when irrigation water evaporates?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 86,
@@ -1372,7 +1967,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can the driest sprinkler spots also be the saltiest?",
+      "I’m trying to understand this: Why can the driest sprinkler spots also be the saltiest?",
+      "For my notes: Why can the driest sprinkler spots also be the saltiest?",
+      "I have a question for NevMet: Why can the driest sprinkler spots also be the saltiest?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 87,
@@ -1388,7 +1990,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can one soil sample identify salty areas across a fairway?",
+      "I’m trying to understand this: Can one soil sample identify salty areas across a fairway?",
+      "For my notes: Can one soil sample identify salty areas across a fairway?",
+      "I have a question for NevMet: Can one soil sample identify salty areas across a fairway?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 88,
@@ -1404,7 +2013,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can rainfall help flush salts out of turf soils?",
+      "I’m trying to understand this: Can rainfall help flush salts out of turf soils?",
+      "For my notes: Can rainfall help flush salts out of turf soils?",
+      "I have a question for NevMet: Can rainfall help flush salts out of turf soils?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 89,
@@ -1420,7 +2036,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What is the difference between realized drainage fraction and the target leaching requirement?",
+      "Are LF and LR two names for the same quantity?",
+      "Quick question: Is the leaching fraction the same as a leaching requirement?",
+      "I’m trying to understand this: Is the leaching fraction the same as a leaching requirement?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 90,
@@ -1436,7 +2059,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How do I get the drainage fraction from water delivered and water drained?",
+      "How can I calculate actual LF if I measured inputs and deep percolation?",
+      "Quick question: How do I calculate leaching fraction from measured applied water and drainage?",
+      "I’m trying to understand this: How do I calculate leaching fraction from measured applied water and drainage?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 91,
@@ -1452,7 +2082,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does a leaching fraction of 0.15 mean adding exactly 15 percent to ET?",
+      "I’m trying to understand this: Does a leaching fraction of 0.15 mean adding exactly 15 percent to ET?",
+      "For my notes: Does a leaching fraction of 0.15 mean adding exactly 15 percent to ET?",
+      "I have a question for NevMet: Does a leaching fraction of 0.15 mean adding exactly 15 percent to ET?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 92,
@@ -1468,7 +2105,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Should I increase watering everywhere if one soil sample is salty?",
+      "I’m trying to understand this: Should I increase watering everywhere if one soil sample is salty?",
+      "For my notes: Should I increase watering everywhere if one soil sample is salty?",
+      "I have a question for NevMet: Should I increase watering everywhere if one soil sample is salty?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 93,
@@ -1484,7 +2128,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why is testing soil better than relying on leaf burn to detect salinity?",
+      "I’m trying to understand this: Why is testing soil better than relying on leaf burn to detect salinity?",
+      "For my notes: Why is testing soil better than relying on leaf burn to detect salinity?",
+      "I have a question for NevMet: Why is testing soil better than relying on leaf burn to detect salinity?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 94,
@@ -1500,7 +2151,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Why do my plants wilt in soil that feels damp but is saline?",
+      "How can salt make it hard for roots to get water from wet ground?",
+      "Quick question: Why can salinity stress persist even when soil feels moist?",
+      "I’m trying to understand this: Why can salinity stress persist even when soil feels moist?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 95,
@@ -1516,7 +2174,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does a species with a high salt tolerance need no monitoring?",
+      "I’m trying to understand this: Does a species with a high salt tolerance need no monitoring?",
+      "For my notes: Does a species with a high salt tolerance need no monitoring?",
+      "I have a question for NevMet: Does a species with a high salt tolerance need no monitoring?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 96,
@@ -1532,7 +2197,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I compare plant thresholds reported as ECw and ECe directly?",
+      "I’m trying to understand this: Can I compare plant thresholds reported as ECw and ECe directly?",
+      "For my notes: Can I compare plant thresholds reported as ECw and ECe directly?",
+      "I have a question for NevMet: Can I compare plant thresholds reported as ECw and ECe directly?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 97,
@@ -1548,7 +2220,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why track salinity at the same depth over time?",
+      "I’m trying to understand this: Why track salinity at the same depth over time?",
+      "For my notes: Why track salinity at the same depth over time?",
+      "I have a question for NevMet: Why track salinity at the same depth over time?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 98,
@@ -1564,7 +2243,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What can make a soil salinity trend look misleading?",
+      "I’m trying to understand this: What can make a soil salinity trend look misleading?",
+      "For my notes: What can make a soil salinity trend look misleading?",
+      "I have a question for NevMet: What can make a soil salinity trend look misleading?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 99,
@@ -1580,7 +2266,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How should I compare irrigation sources with similar total salinity?",
+      "I’m trying to understand this: How should I compare irrigation sources with similar total salinity?",
+      "For my notes: How should I compare irrigation sources with similar total salinity?",
+      "I have a question for NevMet: How should I compare irrigation sources with similar total salinity?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 100,
@@ -1596,7 +2289,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What should I include in a salinity monitoring log?",
+      "I’m trying to understand this: What should I include in a salinity monitoring log?",
+      "For my notes: What should I include in a salinity monitoring log?",
+      "I have a question for NevMet: What should I include in a salinity monitoring log?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 101,
@@ -1612,7 +2312,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can flushing salts help if the soil cannot infiltrate water?",
+      "I’m trying to understand this: Can flushing salts help if the soil cannot infiltrate water?",
+      "For my notes: Can flushing salts help if the soil cannot infiltrate water?",
+      "I have a question for NevMet: Can flushing salts help if the soil cannot infiltrate water?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 102,
@@ -1628,7 +2335,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Is salt buildup at the edge of a drip wetting pattern possible?",
+      "I’m trying to understand this: Is salt buildup at the edge of a drip wetting pattern possible?",
+      "For my notes: Is salt buildup at the edge of a drip wetting pattern possible?",
+      "I have a question for NevMet: Is salt buildup at the edge of a drip wetting pattern possible?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 103,
@@ -1644,7 +2358,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What should I test before switching a golf course to recycled water?",
+      "I’m trying to understand this: What should I test before switching a golf course to recycled water?",
+      "For my notes: What should I test before switching a golf course to recycled water?",
+      "I have a question for NevMet: What should I test before switching a golf course to recycled water?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 104,
@@ -1660,7 +2381,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why should reclaimed-water quality be checked repeatedly?",
+      "I’m trying to understand this: Why should reclaimed-water quality be checked repeatedly?",
+      "For my notes: Why should reclaimed-water quality be checked repeatedly?",
+      "I have a question for NevMet: Why should reclaimed-water quality be checked repeatedly?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 105,
@@ -1676,7 +2404,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Can I count nitrogen from treated wastewater toward my fertilizer budget?",
+      "Should nutrients supplied by effluent offset some purchased fertilizer?",
+      "Quick question: How can recycled water affect fertilizer planning?",
+      "I’m trying to understand this: How can recycled water affect fertilizer planning?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 106,
@@ -1692,7 +2427,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How can I turn nitrogen concentration and irrigation volume into a delivered mass?",
+      "How much nitrogen arrived with the applied water based on the lab's milligrams per liter?",
+      "Quick question: How do I estimate nitrogen delivered in irrigation water?",
+      "I’m trying to understand this: How do I estimate nitrogen delivered in irrigation water?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 107,
@@ -1708,7 +2450,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How is foliar salt damage different from salt exposure below ground?",
+      "Do salty droplets on leaves injure a plant by the same route as saline soil?",
+      "Quick question: What is the difference between salt injury to foliage and roots?",
+      "I’m trying to understand this: What is the difference between salt injury to foliage and roots?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 108,
@@ -1724,7 +2473,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can adjusting sprinkler arcs reduce tree exposure to recycled water?",
+      "I’m trying to understand this: Can adjusting sprinkler arcs reduce tree exposure to recycled water?",
+      "For my notes: Can adjusting sprinkler arcs reduce tree exposure to recycled water?",
+      "I have a question for NevMet: Can adjusting sprinkler arcs reduce tree exposure to recycled water?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 109,
@@ -1740,7 +2496,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What changes should prompt me to reassess a recycled-water irrigation plan?",
+      "I’m trying to understand this: What changes should prompt me to reassess a recycled-water irrigation plan?",
+      "For my notes: What changes should prompt me to reassess a recycled-water irrigation plan?",
+      "I have a question for NevMet: What changes should prompt me to reassess a recycled-water irrigation plan?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 110,
@@ -1756,7 +2519,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can blending two irrigation waters affect sodium risk?",
+      "I’m trying to understand this: Why can blending two irrigation waters affect sodium risk?",
+      "For my notes: Why can blending two irrigation waters affect sodium risk?",
+      "I have a question for NevMet: Why can blending two irrigation waters affect sodium risk?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 111,
@@ -1772,7 +2542,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I assume a recycled-water schedule from Reno works in Las Vegas?",
+      "I’m trying to understand this: Can I assume a recycled-water schedule from Reno works in Las Vegas?",
+      "For my notes: Can I assume a recycled-water schedule from Reno works in Las Vegas?",
+      "I have a question for NevMet: Can I assume a recycled-water schedule from Reno works in Las Vegas?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 112,
@@ -1788,7 +2565,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How do I evaluate a temporary alternating fresh and saline water schedule?",
+      "I’m trying to understand this: How do I evaluate a temporary alternating fresh and saline water schedule?",
+      "For my notes: How do I evaluate a temporary alternating fresh and saline water schedule?",
+      "I have a question for NevMet: How do I evaluate a temporary alternating fresh and saline water schedule?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 113,
@@ -1804,7 +2588,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I use reclaimed water on a site with poor drainage?",
+      "I’m trying to understand this: Can I use reclaimed water on a site with poor drainage?",
+      "For my notes: Can I use reclaimed water on a site with poor drainage?",
+      "I have a question for NevMet: Can I use reclaimed water on a site with poor drainage?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 114,
@@ -1820,7 +2611,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can less irrigation increase salt stress even if I apply less salt?",
+      "I’m trying to understand this: Can less irrigation increase salt stress even if I apply less salt?",
+      "For my notes: Can less irrigation increase salt stress even if I apply less salt?",
+      "I have a question for NevMet: Can less irrigation increase salt stress even if I apply less salt?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 115,
@@ -1836,7 +2634,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Should I include recycled-water chemistry in tree selection?",
+      "I’m trying to understand this: Should I include recycled-water chemistry in tree selection?",
+      "For my notes: Should I include recycled-water chemistry in tree selection?",
+      "I have a question for NevMet: Should I include recycled-water chemistry in tree selection?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 116,
@@ -1852,7 +2657,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What is the difference between water quality at the supply and at the sprinkler?",
+      "I’m trying to understand this: What is the difference between water quality at the supply and at the sprinkler?",
+      "For my notes: What is the difference between water quality at the supply and at the sprinkler?",
+      "I have a question for NevMet: What is the difference between water quality at the supply and at the sprinkler?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 117,
@@ -1868,7 +2680,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I infer that recycled water is safe for a plant from EC alone?",
+      "I’m trying to understand this: Can I infer that recycled water is safe for a plant from EC alone?",
+      "For my notes: Can I infer that recycled water is safe for a plant from EC alone?",
+      "I have a question for NevMet: Can I infer that recycled water is safe for a plant from EC alone?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 118,
@@ -1884,7 +2703,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What should I check before planting a shade tree near pavement?",
+      "I’m trying to understand this: What should I check before planting a shade tree near pavement?",
+      "For my notes: What should I check before planting a shade tree near pavement?",
+      "I have a question for NevMet: What should I check before planting a shade tree near pavement?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 119,
@@ -1900,7 +2726,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Is desert willow suitable for every location in Las Vegas?",
+      "I’m trying to understand this: Is desert willow suitable for every location in Las Vegas?",
+      "For my notes: Is desert willow suitable for every location in Las Vegas?",
+      "I have a question for NevMet: Is desert willow suitable for every location in Las Vegas?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 120,
@@ -1916,7 +2749,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How should irrigation change as a young tree establishes?",
+      "I’m trying to understand this: How should irrigation change as a young tree establishes?",
+      "For my notes: How should irrigation change as a young tree establishes?",
+      "I have a question for NevMet: How should irrigation change as a young tree establishes?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 121,
@@ -1932,7 +2772,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Where should I move emitters as a tree gets larger?",
+      "I’m trying to understand this: Where should I move emitters as a tree gets larger?",
+      "For my notes: Where should I move emitters as a tree gets larger?",
+      "I have a question for NevMet: Where should I move emitters as a tree gets larger?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 122,
@@ -1948,7 +2795,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why isn’t one emitter at the trunk enough for a mature tree?",
+      "I’m trying to understand this: Why isn’t one emitter at the trunk enough for a mature tree?",
+      "For my notes: Why isn’t one emitter at the trunk enough for a mature tree?",
+      "I have a question for NevMet: Why isn’t one emitter at the trunk enough for a mature tree?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 123,
@@ -1964,7 +2818,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does tree canopy size affect water demand?",
+      "I’m trying to understand this: Does tree canopy size affect water demand?",
+      "For my notes: Does tree canopy size affect water demand?",
+      "I have a question for NevMet: Does tree canopy size affect water demand?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 124,
@@ -1980,7 +2841,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I use trunk diameter alone to estimate tree water needs?",
+      "I’m trying to understand this: Can I use trunk diameter alone to estimate tree water needs?",
+      "For my notes: Can I use trunk diameter alone to estimate tree water needs?",
+      "I have a question for NevMet: Can I use trunk diameter alone to estimate tree water needs?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 125,
@@ -1996,7 +2864,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How can I check whether a tree is being overwatered?",
+      "I’m trying to understand this: How can I check whether a tree is being overwatered?",
+      "For my notes: How can I check whether a tree is being overwatered?",
+      "I have a question for NevMet: How can I check whether a tree is being overwatered?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 126,
@@ -2012,7 +2887,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How do I check whether irrigation covers a tree’s root ball?",
+      "I’m trying to understand this: How do I check whether irrigation covers a tree’s root ball?",
+      "For my notes: How do I check whether irrigation covers a tree’s root ball?",
+      "I have a question for NevMet: How do I check whether irrigation covers a tree’s root ball?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 127,
@@ -2028,7 +2910,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Should a tree planted near a building get the same schedule as a tree in the open?",
+      "I’m trying to understand this: Should a tree planted near a building get the same schedule as a tree in the open?",
+      "For my notes: Should a tree planted near a building get the same schedule as a tree in the open?",
+      "I have a question for NevMet: Should a tree planted near a building get the same schedule as a tree in the open?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 128,
@@ -2044,7 +2933,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Is a tree labeled drought tolerant able to go without establishment watering?",
+      "I’m trying to understand this: Is a tree labeled drought tolerant able to go without establishment watering?",
+      "For my notes: Is a tree labeled drought tolerant able to go without establishment watering?",
+      "I have a question for NevMet: Is a tree labeled drought tolerant able to go without establishment watering?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 129,
@@ -2060,7 +2956,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What should I consider when choosing a tree for saline soil?",
+      "I’m trying to understand this: What should I consider when choosing a tree for saline soil?",
+      "For my notes: What should I consider when choosing a tree for saline soil?",
+      "I have a question for NevMet: What should I consider when choosing a tree for saline soil?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 130,
@@ -2076,7 +2979,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What tree height should I consider near overhead wires?",
+      "What matters when planting under a power line?",
+      "Quick question: Why is mature size important when choosing a tree under utility lines?",
+      "I’m trying to understand this: Why is mature size important when choosing a tree under utility lines?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 131,
@@ -2092,7 +3002,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can a narrow planting strip support a large tree canopy?",
+      "I’m trying to understand this: Can a narrow planting strip support a large tree canopy?",
+      "For my notes: Can a narrow planting strip support a large tree canopy?",
+      "I have a question for NevMet: Can a narrow planting strip support a large tree canopy?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 132,
@@ -2108,7 +3025,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does mulch mean I can stop checking tree soil moisture?",
+      "I’m trying to understand this: Does mulch mean I can stop checking tree soil moisture?",
+      "For my notes: Does mulch mean I can stop checking tree soil moisture?",
+      "I have a question for NevMet: Does mulch mean I can stop checking tree soil moisture?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 133,
@@ -2124,7 +3048,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How can I tell if tree roots extend into a neighboring lawn?",
+      "I’m trying to understand this: How can I tell if tree roots extend into a neighboring lawn?",
+      "For my notes: How can I tell if tree roots extend into a neighboring lawn?",
+      "I have a question for NevMet: How can I tell if tree roots extend into a neighboring lawn?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 134,
@@ -2140,7 +3071,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why do canopy symptoms sometimes lag behind irrigation changes?",
+      "I’m trying to understand this: Why do canopy symptoms sometimes lag behind irrigation changes?",
+      "For my notes: Why do canopy symptoms sometimes lag behind irrigation changes?",
+      "I have a question for NevMet: Why do canopy symptoms sometimes lag behind irrigation changes?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 135,
@@ -2156,7 +3094,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What measurements help plan irrigation for an established tree?",
+      "I’m trying to understand this: What measurements help plan irrigation for an established tree?",
+      "For my notes: What measurements help plan irrigation for an established tree?",
+      "I have a question for NevMet: What measurements help plan irrigation for an established tree?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 136,
@@ -2172,7 +3117,14 @@
         "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
         "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=2"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What climate records should I compare before transferring a turf schedule to another city?",
+      "I’m trying to understand this: What climate records should I compare before transferring a turf schedule to another city?",
+      "For my notes: What climate records should I compare before transferring a turf schedule to another city?",
+      "I have a question for NevMet: What climate records should I compare before transferring a turf schedule to another city?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 137,
@@ -2188,7 +3140,14 @@
         "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
         "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=2"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does similar annual rainfall mean two desert cities need the same irrigation schedule?",
+      "I’m trying to understand this: Does similar annual rainfall mean two desert cities need the same irrigation schedule?",
+      "For my notes: Does similar annual rainfall mean two desert cities need the same irrigation schedule?",
+      "I have a question for NevMet: Does similar annual rainfall mean two desert cities need the same irrigation schedule?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 138,
@@ -2204,7 +3163,14 @@
         "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
         "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=2"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why might summer rainfall affect schedules differently in Tucson and Las Vegas?",
+      "I’m trying to understand this: Why might summer rainfall affect schedules differently in Tucson and Las Vegas?",
+      "For my notes: Why might summer rainfall affect schedules differently in Tucson and Las Vegas?",
+      "I have a question for NevMet: Why might summer rainfall affect schedules differently in Tucson and Las Vegas?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 139,
@@ -2220,7 +3186,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does a hotter afternoon always mean higher ETo?",
+      "I’m trying to understand this: Does a hotter afternoon always mean higher ETo?",
+      "For my notes: Does a hotter afternoon always mean higher ETo?",
+      "I have a question for NevMet: Does a hotter afternoon always mean higher ETo?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 140,
@@ -2236,7 +3209,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How does dry air affect evaporative demand?",
+      "I’m trying to understand this: How does dry air affect evaporative demand?",
+      "For my notes: How does dry air affect evaporative demand?",
+      "I have a question for NevMet: How does dry air affect evaporative demand?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 141,
@@ -2252,7 +3232,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can ETo fall on a cloudy day?",
+      "I’m trying to understand this: Why can ETo fall on a cloudy day?",
+      "For my notes: Why can ETo fall on a cloudy day?",
+      "I have a question for NevMet: Why can ETo fall on a cloudy day?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 142,
@@ -2268,7 +3255,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why does the height of a wind sensor matter when calculating hourly ETo?",
+      "I’m trying to understand this: Why does the height of a wind sensor matter when calculating hourly ETo?",
+      "For my notes: Why does the height of a wind sensor matter when calculating hourly ETo?",
+      "I have a question for NevMet: Why does the height of a wind sensor matter when calculating hourly ETo?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 143,
@@ -2284,7 +3278,14 @@
         "Saher et al. · Landscape microclimates and irrigation",
         "https://doi.org/10.3390/hydrology9060104"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Do shaded and sunny landscape zones need separate schedules?",
+      "I’m trying to understand this: Do shaded and sunny landscape zones need separate schedules?",
+      "For my notes: Do shaded and sunny landscape zones need separate schedules?",
+      "I have a question for NevMet: Do shaded and sunny landscape zones need separate schedules?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 144,
@@ -2300,7 +3301,14 @@
         "Saher et al. · Landscape microclimates and irrigation",
         "https://doi.org/10.3390/hydrology9060104"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can surrounding hardscape change a planting bed’s water demand?",
+      "I’m trying to understand this: Can surrounding hardscape change a planting bed’s water demand?",
+      "For my notes: Can surrounding hardscape change a planting bed’s water demand?",
+      "I have a question for NevMet: Can surrounding hardscape change a planting bed’s water demand?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 145,
@@ -2316,7 +3324,14 @@
         "Saher et al. · Landscape microclimates and irrigation",
         "https://doi.org/10.3390/hydrology9060104"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why might an exposed slope dry faster than a sheltered bed?",
+      "I’m trying to understand this: Why might an exposed slope dry faster than a sheltered bed?",
+      "For my notes: Why might an exposed slope dry faster than a sheltered bed?",
+      "I have a question for NevMet: Why might an exposed slope dry faster than a sheltered bed?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 146,
@@ -2332,7 +3347,14 @@
         "Devitt et al. · Southwestern turfgrass climate assessment (reprint)",
         "https://archive.lib.msu.edu/tic/tgtre/article/1998dec7.pdf#page=2"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why should I compare irrigation-season ETo separately from annual ETo?",
+      "I’m trying to understand this: Why should I compare irrigation-season ETo separately from annual ETo?",
+      "For my notes: Why should I compare irrigation-season ETo separately from annual ETo?",
+      "I have a question for NevMet: Why should I compare irrigation-season ETo separately from annual ETo?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 147,
@@ -2348,7 +3370,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can humidity offset some of the effect of high air temperature on ETo?",
+      "I’m trying to understand this: Can humidity offset some of the effect of high air temperature on ETo?",
+      "For my notes: Can humidity offset some of the effect of high air temperature on ETo?",
+      "I have a question for NevMet: Can humidity offset some of the effect of high air temperature on ETo?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 148,
@@ -2364,7 +3393,14 @@
         "Baghzouz et al. · Vegetation phenology and NDVI",
         "https://doi.org/10.3390/rs2040990"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What does NDVI measure?",
+      "I’m trying to understand this: What does NDVI measure?",
+      "For my notes: What does NDVI measure?",
+      "I have a question for NevMet: What does NDVI measure?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 149,
@@ -2380,7 +3416,14 @@
         "Baghzouz et al. · Vegetation phenology and NDVI",
         "https://doi.org/10.3390/rs2040990"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Can a low reading on an NDVI map prove that the grass is under-watered?",
+      "Does a dark NDVI spot by itself justify running the sprinklers longer?",
+      "Quick question: Does a low NDVI reading prove a turf area needs water?",
+      "I’m trying to understand this: Does a low NDVI reading prove a turf area needs water?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 150,
@@ -2396,7 +3439,14 @@
         "Baghzouz et al. · Vegetation phenology and NDVI",
         "https://doi.org/10.3390/rs2040990"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How can I compare satellite images of the same fairway over time?",
+      "I’m trying to understand this: How can I compare satellite images of the same fairway over time?",
+      "For my notes: How can I compare satellite images of the same fairway over time?",
+      "I have a question for NevMet: How can I compare satellite images of the same fairway over time?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 151,
@@ -2412,7 +3462,14 @@
         "Baghzouz et al. · Vegetation phenology and NDVI",
         "https://doi.org/10.3390/rs2040990"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Can satellite pixels separate a narrow strip of grass from the parking lot beside it?",
+      "Will a small patch of lawn share an imagery pixel with pavement?",
+      "Quick question: Can a coarse satellite pixel isolate a small patch of lawn?",
+      "I’m trying to understand this: Can a coarse satellite pixel isolate a small patch of lawn?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 152,
@@ -2428,7 +3485,14 @@
         "Baghzouz et al. · Vegetation phenology and NDVI",
         "https://doi.org/10.3390/rs2040990"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why might NDVI change when turf is overseeded or goes dormant?",
+      "I’m trying to understand this: Why might NDVI change when turf is overseeded or goes dormant?",
+      "For my notes: Why might NDVI change when turf is overseeded or goes dormant?",
+      "I have a question for NevMet: Why might NDVI change when turf is overseeded or goes dormant?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 153,
@@ -2444,7 +3508,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why check the turf root depth before changing the sprinkler schedule?",
+      "I’m trying to understand this: Why check the turf root depth before changing the sprinkler schedule?",
+      "For my notes: Why check the turf root depth before changing the sprinkler schedule?",
+      "I have a question for NevMet: Why check the turf root depth before changing the sprinkler schedule?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 154,
@@ -2460,7 +3531,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Where should I check soil moisture in an uneven turf zone?",
+      "I’m trying to understand this: Where should I check soil moisture in an uneven turf zone?",
+      "For my notes: Where should I check soil moisture in an uneven turf zone?",
+      "I have a question for NevMet: Where should I check soil moisture in an uneven turf zone?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 155,
@@ -2476,7 +3554,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What can a footprint that stays visible in turf indicate?",
+      "I’m trying to understand this: What can a footprint that stays visible in turf indicate?",
+      "For my notes: What can a footprint that stays visible in turf indicate?",
+      "I have a question for NevMet: What can a footprint that stays visible in turf indicate?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 156,
@@ -2492,7 +3577,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What should I check if turf wilts while the soil is still wet?",
+      "I’m trying to understand this: What should I check if turf wilts while the soil is still wet?",
+      "For my notes: What should I check if turf wilts while the soil is still wet?",
+      "I have a question for NevMet: What should I check if turf wilts while the soil is still wet?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 157,
@@ -2508,7 +3600,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Should I mix surface soil with deep soil when measuring a salinity profile?",
+      "I’m trying to understand this: Should I mix surface soil with deep soil when measuring a salinity profile?",
+      "For my notes: Should I mix surface soil with deep soil when measuring a salinity profile?",
+      "I have a question for NevMet: Should I mix surface soil with deep soil when measuring a salinity profile?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 158,
@@ -2524,7 +3623,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What should I retest after flushing the root zone to see whether salt dropped?",
+      "How can I confirm that a leaching treatment removed salts?",
+      "Quick question: How can I tell whether a leaching event worked?",
+      "I’m trying to understand this: How can I tell whether a leaching event worked?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 159,
@@ -2540,7 +3646,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why repeat soil EC sampling in the same locations?",
+      "I’m trying to understand this: Why repeat soil EC sampling in the same locations?",
+      "For my notes: Why repeat soil EC sampling in the same locations?",
+      "I have a question for NevMet: Why repeat soil EC sampling in the same locations?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 160,
@@ -2556,7 +3669,14 @@
         "NMSU Extension · How to water your lawn",
         "https://pubs.nmsu.edu/_h/H504.pdf#page=3"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why pair a catch-can audit with field inspection?",
+      "I’m trying to understand this: Why pair a catch-can audit with field inspection?",
+      "For my notes: Why pair a catch-can audit with field inspection?",
+      "I have a question for NevMet: Why pair a catch-can audit with field inspection?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 161,
@@ -2572,7 +3692,14 @@
         "FAO 56 · Crop evapotranspiration",
         "https://www.fao.org/4/X0490E/X0490E00.htm"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What records make it easier to troubleshoot a water budget?",
+      "I’m trying to understand this: What records make it easier to troubleshoot a water budget?",
+      "For my notes: What records make it easier to troubleshoot a water budget?",
+      "I have a question for NevMet: What records make it easier to troubleshoot a water budget?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 162,
@@ -2588,7 +3715,14 @@
         "Devitt and Morris · Urban landscape water conservation",
         "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can extra nitrogen make irrigated turf grow faster?",
+      "I’m trying to understand this: Why can extra nitrogen make irrigated turf grow faster?",
+      "For my notes: Why can extra nitrogen make irrigated turf grow faster?",
+      "I have a question for NevMet: Why can extra nitrogen make irrigated turf grow faster?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 163,
@@ -2604,7 +3738,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Is every form of nitrogen in reclaimed water immediately usable by plants?",
+      "Can I treat total effluent nitrogen as fully plant-available fertilizer on application?",
+      "Quick question: Can I credit all the nitrogen measured in recycled water as immediately available fertilizer?",
+      "I’m trying to understand this: Can I credit all the nitrogen measured in recycled water as immediately available fertilizer?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 164,
@@ -2620,7 +3761,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Can the fertilizer credit from reclaimed water vary with the time of year?",
+      "Why would the effluent nutrient credit be higher in one season than another?",
+      "Quick question: Why can a reclaimed-water fertilizer credit change over a season?",
+      "I’m trying to understand this: Why can a reclaimed-water fertilizer credit change over a season?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 165,
@@ -2636,7 +3784,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "What is the difference between a lab nitrogen concentration and the total nitrogen I applied?",
+      "Why isn't a nitrogen result in milligrams per liter the same thing as a nutrient load?",
+      "Quick question: Why is nitrogen concentration different from total nitrogen applied?",
+      "I’m trying to understand this: Why is nitrogen concentration different from total nitrogen applied?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 166,
@@ -2652,7 +3807,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How do I convert irrigation nitrogen mass to pounds per acre?",
+      "I’m trying to understand this: How do I convert irrigation nitrogen mass to pounds per acre?",
+      "For my notes: How do I convert irrigation nitrogen mass to pounds per acre?",
+      "I have a question for NevMet: How do I convert irrigation nitrogen mass to pounds per acre?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 167,
@@ -2668,7 +3830,14 @@
         "Devitt and Morris · Urban landscape water conservation",
         "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why avoid reducing nitrogen below what healthy turf needs?",
+      "I’m trying to understand this: Why avoid reducing nitrogen below what healthy turf needs?",
+      "For my notes: Why avoid reducing nitrogen below what healthy turf needs?",
+      "I have a question for NevMet: Why avoid reducing nitrogen below what healthy turf needs?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 168,
@@ -2684,7 +3853,14 @@
         "Devitt and Morris · Urban landscape water conservation",
         "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can mowing and fertilization change how useful a published turf coefficient is?",
+      "I’m trying to understand this: Can mowing and fertilization change how useful a published turf coefficient is?",
+      "For my notes: Can mowing and fertilization change how useful a published turf coefficient is?",
+      "I have a question for NevMet: Can mowing and fertilization change how useful a published turf coefficient is?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 169,
@@ -2700,7 +3876,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does extra irrigation for leaching affect nutrient management?",
+      "I’m trying to understand this: Does extra irrigation for leaching affect nutrient management?",
+      "For my notes: Does extra irrigation for leaching affect nutrient management?",
+      "I have a question for NevMet: Does extra irrigation for leaching affect nutrient management?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 170,
@@ -2716,7 +3899,14 @@
         "UNR · Golf course irrigation with recycled water",
         "https://naes.agnt.unr.edu/PMS/Pubs/2026-8723.pdf#page=8"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Does nitrogen concentration alone tell me how saline reclaimed water is?",
+      "Can an effluent nitrogen lab result replace an EC test?",
+      "Quick question: Does a recycled water test for total nitrogen also tell me whether the water is salty?",
+      "I’m trying to understand this: Does a recycled water test for total nitrogen also tell me whether the water is salty?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 171,
@@ -2732,7 +3922,14 @@
         "Devitt and Morris · Urban landscape water conservation",
         "https://cast-science.org/wp-content/uploads/2008/03/CAST-SP27_Water-Quality-and-Quantity-Issues-in-Turfgrass.pdf#page=209"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How can a golf course manager track whether turf nitrogen is excessive?",
+      "I’m trying to understand this: How can a golf course manager track whether turf nitrogen is excessive?",
+      "For my notes: How can a golf course manager track whether turf nitrogen is excessive?",
+      "I have a question for NevMet: How can a golf course manager track whether turf nitrogen is excessive?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 172,
@@ -2748,7 +3945,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Should the dedicated tree irrigation go in before we shut off the lawn sprinklers?",
+      "When during grass removal should I install replacement watering for the trees?",
+      "Quick question: When should replacement tree irrigation be in place during lawn removal?",
+      "I’m trying to understand this: When should replacement tree irrigation be in place during lawn removal?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 173,
@@ -2764,7 +3968,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Where should new emitters go around a mature tree after turf conversion?",
+      "I’m trying to understand this: Where should new emitters go around a mature tree after turf conversion?",
+      "For my notes: Where should new emitters go around a mature tree after turf conversion?",
+      "I have a question for NevMet: Where should new emitters go around a mature tree after turf conversion?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 174,
@@ -2780,7 +3991,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why should mature trees and new shrubs be on separate valves?",
+      "I’m trying to understand this: Why should mature trees and new shrubs be on separate valves?",
+      "For my notes: Why should mature trees and new shrubs be on separate valves?",
+      "I have a question for NevMet: Why should mature trees and new shrubs be on separate valves?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 175,
@@ -2796,7 +4014,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I determine a mature tree’s irrigation depth from its trunk diameter alone?",
+      "I’m trying to understand this: Can I determine a mature tree’s irrigation depth from its trunk diameter alone?",
+      "For my notes: Can I determine a mature tree’s irrigation depth from its trunk diameter alone?",
+      "I have a question for NevMet: Can I determine a mature tree’s irrigation depth from its trunk diameter alone?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 176,
@@ -2812,7 +4037,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How can I tell whether drip reaches the roots of a converted landscape?",
+      "I’m trying to understand this: How can I tell whether drip reaches the roots of a converted landscape?",
+      "For my notes: How can I tell whether drip reaches the roots of a converted landscape?",
+      "I have a question for NevMet: How can I tell whether drip reaches the roots of a converted landscape?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 177,
@@ -2828,7 +4060,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What should I do to protect tree roots during turf removal?",
+      "I’m trying to understand this: What should I do to protect tree roots during turf removal?",
+      "For my notes: What should I do to protect tree roots during turf removal?",
+      "I have a question for NevMet: What should I do to protect tree roots during turf removal?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 178,
@@ -2844,7 +4083,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What signs should I track in a tree after lawn conversion?",
+      "I’m trying to understand this: What signs should I track in a tree after lawn conversion?",
+      "For my notes: What signs should I track in a tree after lawn conversion?",
+      "I have a question for NevMet: What signs should I track in a tree after lawn conversion?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 179,
@@ -2860,7 +4106,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can a layer of mulch replace irrigation after removing grass?",
+      "I’m trying to understand this: Can a layer of mulch replace irrigation after removing grass?",
+      "For my notes: Can a layer of mulch replace irrigation after removing grass?",
+      "I have a question for NevMet: Can a layer of mulch replace irrigation after removing grass?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 180,
@@ -2876,7 +4129,14 @@
         "Saher et al. · Landscape microclimates and irrigation",
         "https://doi.org/10.3390/hydrology9060104"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How can shade preserve landscape cooling without leaving all turf in place?",
+      "I’m trying to understand this: How can shade preserve landscape cooling without leaving all turf in place?",
+      "For my notes: How can shade preserve landscape cooling without leaving all turf in place?",
+      "I have a question for NevMet: How can shade preserve landscape cooling without leaving all turf in place?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 181,
@@ -2892,7 +4152,14 @@
         "Saher et al. · Landscape microclimates and irrigation",
         "https://doi.org/10.3390/hydrology9060104"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What should a water manager measure before comparing turf conversion savings?",
+      "I’m trying to understand this: What should a water manager measure before comparing turf conversion savings?",
+      "For my notes: What should a water manager measure before comparing turf conversion savings?",
+      "I have a question for NevMet: What should a water manager measure before comparing turf conversion savings?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 182,
@@ -2908,7 +4175,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why can changing soil grade around an established tree cause problems during conversion?",
+      "I’m trying to understand this: Why can changing soil grade around an established tree cause problems during conversion?",
+      "For my notes: Why can changing soil grade around an established tree cause problems during conversion?",
+      "I have a question for NevMet: Why can changing soil grade around an established tree cause problems during conversion?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 183,
@@ -2924,7 +4198,14 @@
         "Devitt and Morris · Selecting and maintaining desert trees",
         "https://forestry.nv.gov/uploads/missions/urbandeserttrees.pdf#page=124"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can a drought-tolerant tree live on residual lawn irrigation during conversion?",
+      "I’m trying to understand this: Can a drought-tolerant tree live on residual lawn irrigation during conversion?",
+      "For my notes: Can a drought-tolerant tree live on residual lawn irrigation during conversion?",
+      "I have a question for NevMet: Can a drought-tolerant tree live on residual lawn irrigation during conversion?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 184,
@@ -2940,7 +4221,14 @@
         "Saher et al. · Landscape microclimates and irrigation",
         "https://doi.org/10.3390/hydrology9060104"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why separate turf water savings from tree water savings in conversion accounting?",
+      "I’m trying to understand this: Why separate turf water savings from tree water savings in conversion accounting?",
+      "For my notes: Why separate turf water savings from tree water savings in conversion accounting?",
+      "I have a question for NevMet: Why separate turf water savings from tree water savings in conversion accounting?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 185,
@@ -2956,7 +4244,14 @@
         "Saher et al. · Landscape microclimates and irrigation",
         "https://doi.org/10.3390/hydrology9060104"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Does replacing irrigated lawn automatically preserve the same microclimate?",
+      "I’m trying to understand this: Does replacing irrigated lawn automatically preserve the same microclimate?",
+      "For my notes: Does replacing irrigated lawn automatically preserve the same microclimate?",
+      "I have a question for NevMet: Does replacing irrigated lawn automatically preserve the same microclimate?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 186,
@@ -2972,7 +4267,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What dates does a NevMet weekly history row cover?",
+      "I’m trying to understand this: What dates does a NevMet weekly history row cover?",
+      "For my notes: What dates does a NevMet weekly history row cover?",
+      "I have a question for NevMet: What dates does a NevMet weekly history row cover?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 187,
@@ -2988,7 +4290,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What dates does a NevMet monthly row cover?",
+      "I’m trying to understand this: What dates does a NevMet monthly row cover?",
+      "For my notes: What dates does a NevMet monthly row cover?",
+      "I have a question for NevMet: What dates does a NevMet monthly row cover?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 188,
@@ -3004,7 +4313,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "How do I read the received versus expected count in NevMet history?",
+      "What is the meaning of the archive's hours-recorded figure?",
+      "Quick question: What does the hours recorded column mean?",
+      "I’m trying to understand this: What does the hours recorded column mean?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 189,
@@ -3020,7 +4336,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why are wind hours different from recorded hours?",
+      "I’m trying to understand this: Why are wind hours different from recorded hours?",
+      "For my notes: Why are wind hours different from recorded hours?",
+      "I have a question for NevMet: Why are wind hours different from recorded hours?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 190,
@@ -3036,7 +4359,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Is a blank dash in the history table the same as a measured value of zero?",
+      "What does a dash instead of a number mean in a NevMet report?",
+      "Quick question: What does a dash in an archive table mean?",
+      "I’m trying to understand this: What does a dash in an archive table mean?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 191,
@@ -3052,7 +4382,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What does partial mean beside a station’s archive period?",
+      "I’m trying to understand this: What does partial mean beside a station’s archive period?",
+      "For my notes: What does partial mean beside a station’s archive period?",
+      "I have a question for NevMet: What does partial mean beside a station’s archive period?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 192,
@@ -3068,7 +4405,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What does a days-available label under ETo mean?",
+      "I’m trying to understand this: What does a days-available label under ETo mean?",
+      "For my notes: What does a days-available label under ETo mean?",
+      "I have a question for NevMet: What does a days-available label under ETo mean?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 193,
@@ -3084,7 +4428,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Why does the crop water need column show how many days were available?",
+      "What does the day count under the crop water need total indicate?",
+      "Quick question: What does a days-available label under crop water need mean?",
+      "I’m trying to understand this: What does a days-available label under crop water need mean?"
+    ],
+    "paraphraseCount": 2
   },
   {
     "id": 194,
@@ -3100,7 +4451,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How can I find a station report for a particular date?",
+      "I’m trying to understand this: How can I find a station report for a particular date?",
+      "For my notes: How can I find a station report for a particular date?",
+      "I have a question for NevMet: How can I find a station report for a particular date?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 195,
@@ -3116,7 +4474,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How many hourly observations does a complete NevMet week normally contain?",
+      "I’m trying to understand this: How many hourly observations does a complete NevMet week normally contain?",
+      "For my notes: How many hourly observations does a complete NevMet week normally contain?",
+      "I have a question for NevMet: How many hourly observations does a complete NevMet week normally contain?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 196,
@@ -3132,7 +4497,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: How many expected hourly records are in an archive month?",
+      "I’m trying to understand this: How many expected hourly records are in an archive month?",
+      "For my notes: How many expected hourly records are in an archive month?",
+      "I have a question for NevMet: How many expected hourly records are in an archive month?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 197,
@@ -3148,7 +4520,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Can I add overlapping archive periods to get a season total?",
+      "I’m trying to understand this: Can I add overlapping archive periods to get a season total?",
+      "For my notes: Can I add overlapping archive periods to get a season total?",
+      "I have a question for NevMet: Can I add overlapping archive periods to get a season total?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 198,
@@ -3164,7 +4543,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Is rainfall in NevMet the amount of irrigation my landscape received?",
+      "I’m trying to understand this: Is rainfall in NevMet the amount of irrigation my landscape received?",
+      "For my notes: Is rainfall in NevMet the amount of irrigation my landscape received?",
+      "I have a question for NevMet: Is rainfall in NevMet the amount of irrigation my landscape received?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 199,
@@ -3180,7 +4566,14 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: What does a battery voltage chart describe in the weekly archive?",
+      "I’m trying to understand this: What does a battery voltage chart describe in the weekly archive?",
+      "For my notes: What does a battery voltage chart describe in the weekly archive?",
+      "I have a question for NevMet: What does a battery voltage chart describe in the weekly archive?"
+    ],
+    "paraphraseCount": 0
   },
   {
     "id": 200,
@@ -3196,6 +4589,13 @@
         "NevMet · Historical Data",
         "/history"
       ]
-    ]
+    ],
+    "phrasings": [
+      "Quick question: Why compare the same station when looking at year-to-year weather totals?",
+      "I’m trying to understand this: Why compare the same station when looking at year-to-year weather totals?",
+      "For my notes: Why compare the same station when looking at year-to-year weather totals?",
+      "I have a question for NevMet: Why compare the same station when looking at year-to-year weather totals?"
+    ],
+    "paraphraseCount": 0
   }
 ]
