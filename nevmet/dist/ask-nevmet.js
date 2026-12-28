@@ -103,7 +103,8 @@ function questionButton(item, target) {
 function refreshLibrary() {
   const terms = librarySearch.value.toLowerCase().trim().split(/\s+/);
   const results = questions?.filter(item => {
-    const searchable = [item.question, item.category, ...(item.keywords ?? [])].join(' ').toLowerCase();
+    const paraphrases = (item.phrasings ?? []).slice(0, item.paraphraseCount ?? 0);
+    const searchable = [item.question, item.category, ...(item.keywords ?? []), ...paraphrases].join(' ').toLowerCase();
     return terms.every(term => searchable.includes(term));
   }) ?? [];
   libraryCount.textContent = questions ? `${results.length} of ${questions.length} questions` : 'Loading questions…';
