@@ -136,3 +136,28 @@ footer{background:var(--dark);color:#e2eee6;padding-block:2.5rem}
 .tech-sensors details,.tech-grid details{margin-top:.8rem}
 .tech-login{display:grid;gap:.8rem;max-width:420px;margin:auto}
 .tech-login input{min-width:0;padding:.65rem;border:1px solid var(--line);border-radius:.5rem}
+.coverage{margin-bottom:1.5rem}
+.coverage>summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer}
+.coverage>summary::-webkit-details-marker{display:none}
+.coverage>summary::after{content:"";width:.55rem;height:.55rem;border-right:2px solid var(--green);border-bottom:2px solid var(--green);transform:rotate(45deg);margin-right:.25rem}
+.coverage[open]>summary::after{transform:rotate(225deg)}
+.coverage>summary h2{margin:0}
+.coverage[open]>summary{margin-bottom:1rem}
+.coverage:not([open])>:not(summary){display:none}
+.coverage-grid{overflow-x:auto;margin:1rem 0;max-width:100%}
+.coverage-grid table{width:100%;min-width:55rem;border-collapse:separate;border-spacing:3px;font-size:.88rem}
+.coverage-grid th{padding:.45rem;text-align:center;white-space:nowrap}
+.coverage-grid th:first-child{position:sticky;left:0;background:#fff;text-align:left;white-space:normal;min-width:8.5rem}
+.coverage-grid td{padding:0;text-align:center;border-radius:.35rem}
+.coverage-grid button{width:100%;min-width:3.2rem;min-height:2.4rem;border:0;border-radius:.35rem;font:inherit;font-weight:700;cursor:pointer}
+.coverage-full{background:var(--green);color:white}
+.coverage-most{background:var(--accent);color:var(--dark)}
+.coverage-some{background:#e8f0e9;color:var(--ink)}
+.coverage-zero{background:#fff1df;color:#543411}
+.coverage-none{background:var(--paper);color:var(--muted)}
+.coverage-grid button:focus-visible{outline:2px solid var(--green);outline-offset:1px}
+.coverage-legend{display:flex;flex-wrap:wrap;gap:.35rem;font-size:.82rem}
+.coverage-legend span{padding:.15rem .45rem;border-radius:.25rem}
+.coverage-details{margin-top:1rem;padding:.85rem 1rem;background:var(--paper);border:1px solid var(--line);border-radius:.55rem}
+.coverage-details a{color:var(--green)}
+.coverage-details p{margin:.25rem 0}
