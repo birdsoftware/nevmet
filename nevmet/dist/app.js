@@ -237,7 +237,19 @@ function directory() {
 
 async function historyView() {
   page('Historical data', 'Browse weekly and monthly weather and water reports from NevMet stations.', `
-    <div class="shell page-body"><section class="directory" aria-labelledby="archive-title">
+    <div class="shell page-body"><details class="directory coverage" aria-labelledby="coverage-title">
+      <summary><h2 id="coverage-title">Station data coverage</h2></summary>
+      <div class="filters">
+        <label>Measurement<select id="coverage-metric"></select></label>
+        <label>Year<select id="coverage-year"></select></label>
+      </div>
+      <p class="muted">Compare the share of each calendar month with data. Select a month for counts, notes and the report.</p>
+      <div class="coverage-grid" tabindex="0" role="region" aria-label="Scrollable station coverage table">
+        <table aria-label="Monthly coverage by station"><thead></thead><tbody></tbody></table>
+      </div>
+      <p class="coverage-legend"><span class="coverage-full">95–100%</span><span class="coverage-most">75–94%</span><span class="coverage-some">1–74%</span><span class="coverage-zero">0%</span><span class="coverage-none">— No count</span><span>⚑ Review note</span></p>
+      <div class="coverage-details" aria-live="polite">Select a month to see its details.</div>
+    </details><section class="directory" aria-labelledby="archive-title">
       <h2 id="archive-title">Report archive</h2>
       <div class="filters" id="archive-filters" hidden>
         <label>Station<select id="archive-station"></select></label>
@@ -261,6 +273,7 @@ async function historyView() {
     const response = await fetch('/history-data/index.json');
     if (!response.ok) throw new Error('Archive unavailable');
     const archive = await response.json();
+    renderStationCoverage(archive);
     const picker = document.querySelector('#archive-station');
     const year = document.querySelector('#archive-year');
     const period = document.querySelector('#archive-period');
@@ -335,6 +348,96 @@ async function historyView() {
   }
 }
 
+function renderStationCoverage(archive) {
+  const panel = document.querySelector('.coverage');
+  const measurement = panel.querySelector('#coverage-metric');
+  const year = panel.querySelector('#coverage-year');
+  const details = panel.querySelector('.coverage-details');
+  const metrics = {
+    hours: 'Hourly records', temperature: 'Air temperature', rainHours: 'Rainfall', windHours: 'Wind speed',
+    solar: 'Solar radiation', eto: 'Reference ETo', crop: 'Crop water need',
+  };
+  let counts = {};
+  measurement.replaceChildren(...Object.entries(metrics).map(([key, label]) => new Option(label, key)));
+  const years = [...new Set(archive.flatMap(station => (station.months ?? []).map(month => month.from.slice(0, 4))))].sort().reverse();
+  year.replaceChildren(...years.map(value => new Option(value, value)));
+  if (years.includes(query.get('year'))) year.value = query.get('year');
+  const monthLabel = new Intl.DateTimeFormat('en-US', { month: 'short', timeZone: 'UTC' });
+  const dates = Array.from({ length: 12 }, (_, index) => new Date(Date.UTC(2000, index, 1)));
+  panel.querySelector('thead').innerHTML = '<tr><th scope="col">Station</th>' +
+    dates.map(date => `<th scope="col">${monthLabel.format(date)}</th>`).join('') + '</tr>';
+
+  function render() {
+    const key = measurement.value;
+    const daily = key === 'eto' || key === 'crop';
+    const units = daily ? 'days' : 'hours';
+    details.textContent = 'Select a month to see its details.';
+    const rows = archive.toSorted(alphabetical).map(station => {
+      const row = document.createElement('tr');
+      const name = document.createElement('th');
+      name.scope = 'row';
+      name.textContent = station.name;
+      row.append(name);
+      for (const [index, date] of dates.entries()) {
+        const monthKey = `${year.value}-${String(index + 1).padStart(2, '0')}`;
+        const month = station.months?.find(item => item.from.startsWith(monthKey));
+        const cell = document.createElement('td');
+        if (!month) {
+          cell.className = 'coverage-none';
+          cell.textContent = '—';
+          row.append(cell);
+          continue;
+        }
+        const expected = month.expectedHours / (daily ? 24 : 1);
+        const available = daily ? month.irrigation?.[key === 'eto' ? 0 : 1]?.days ?? 0
+          : key === 'temperature' || key === 'solar' ? counts[station.id]?.[monthKey]?.[key] : month[key];
+        const percent = Number.isFinite(available) && expected > 0
+          ? available === 0 ? 0 : available === expected ? 100 : Math.max(1, Math.min(99, Math.round(100 * available / expected))) : null;
+        const notes = [];
+        if (key === 'temperature' && month.min <= -39 && month.min != null) notes.push(`Monthly low of ${month.min.toFixed(1)} °F merits review.`);
+        if (daily && available && month.irrigationPartialDates?.length) notes.push('The archive includes one or more partial irrigation days.');
+        if (month.weatherSummaryDays && ['hours', 'temperature', 'solar'].includes(key)) {
+          notes.push(`Daily weather summaries are available for ${month.weatherSummaryDays} days with incomplete hourly data in this month.`);
+        }
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = percent == null ? 'coverage-none' : percent === 0 ? 'coverage-zero'
+          : percent >= 95 ? 'coverage-full' : percent >= 75 ? 'coverage-most' : 'coverage-some';
+        button.textContent = `${percent == null ? '—' : percent + '%'}${notes.length ? ' ⚑' : ''}`;
+        const title = `${station.name} · ${monthLabel.format(date)} ${year.value} · ${metrics[key]}`;
+        button.setAttribute('aria-label', `${title}, ${percent == null ? 'count unavailable' : percent + '% coverage'}${notes.length ? ', review note' : ''}`);
+        button.addEventListener('click', () => {
+          const heading = document.createElement('strong');
+          heading.textContent = title;
+          const summary = document.createElement('p');
+          summary.textContent = percent == null ? 'The archive does not have a count for this measurement.'
+            : `${available} of ${expected} ${units} available (${percent}%).`;
+          const note = document.createElement('p');
+          note.textContent = notes.join(' ') || 'No review note from the coverage checks.';
+          const link = document.createElement('a');
+          link.href = month.report;
+          link.textContent = 'Open monthly report';
+          details.replaceChildren(heading, summary, note, link);
+          if (innerWidth < 700) details.scrollIntoView({ block: 'nearest' });
+        });
+        cell.append(button);
+        row.append(cell);
+      }
+      return row;
+    });
+    panel.querySelector('tbody').replaceChildren(...rows);
+  }
+  measurement.addEventListener('change', render);
+  year.addEventListener('change', render);
+  render();
+  fetch('/history-data/coverage.json').then(response => {
+    if (!response.ok) throw new Error('Coverage counts unavailable');
+    return response.json();
+  }).then(data => {
+    counts = data;
+    if (['temperature', 'solar'].includes(measurement.value)) render();
+  }).catch(() => {});
+}
 function guide() {
   const pdf = '/assets/documents/NevMet21826.pdf';
   page('NevMet guide', 'Learn how the Southern Nevada weather station network measures weather and water use.', `
